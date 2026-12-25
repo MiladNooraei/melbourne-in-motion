@@ -1,5 +1,7 @@
 # Visualization specification — Phase 4
 
+Phase 5 implementation: all 16 views are present in the local application; see [implementation_review.md](implementation_review.md). Calendar heatmaps retain an annual overview and add a large-target month inspector. Dense charts have bounded horizontal viewports on mobile. This document remains the approved analytical contract.
+
 Sixteen distinct analytical views are selected. V03 and the 3D mode of V04 are the two planned 3D visualizations; both have equivalent 2D/table access. Their data grids and bounded geometry are feasible with the documented Plotly `mesh3d`/`scatter3d` support. This phase validates data suitability, not an unbuilt WebGL implementation.
 
 Asset IDs below resolve through `website/public/data/v1/manifest.json`. Full fields, units, nullability, source fingerprints and load sizes are in `frontend_data_dictionary.md`. A chart must show its active period/cohort/unit in its caption. No cross-chart state may silently change a denominator.

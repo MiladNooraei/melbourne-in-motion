@@ -41,4 +41,7 @@ node_modules/
 data/analysis/
 analysis/charts/
 .mplconfig/
+website/dist/
+website/test-results/
+website/playwright-report/
 !analysis/tables/*.csv

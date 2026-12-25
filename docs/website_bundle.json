@@ -1,0 +1,101 @@
+{
+  "status": "passed",
+  "application": {
+    "initial_js": {
+      "name": "index-PULSfds_.js",
+      "bytes": 278404,
+      "gzip_bytes": 90369,
+      "sha256": "fe71fe65e5b0d1a9f555a97e3034a9b008df00d97c02eb34454e14a324f31525"
+    },
+    "optional_3d": {
+      "name": "Plot3D-NOctVmOO.js",
+      "bytes": 1696164,
+      "gzip_bytes": 536296,
+      "sha256": "e2ebf4a69114470cc6e8a998853af79194431b19c0928753c10a1ee906cd4a8a"
+    },
+    "css": {
+      "name": "index-CeUqjQdA.css",
+      "bytes": 17346,
+      "gzip_bytes": 4531,
+      "sha256": "4be496caedd335bd05478eaeab9dfae49b9d9bbb45ff43f10d417c5a431d9c79"
+    },
+    "html": {
+      "bytes": 2630,
+      "gzip_bytes": 1170
+    },
+    "assets": [
+      {
+        "name": "Calendars-9vOsLUrU.js",
+        "bytes": 8328,
+        "gzip_bytes": 3533,
+        "sha256": "0a0a1e1c3ac8f235c7e14ced1d6a0733d07839bb94551e6a8173284b08c6f766"
+      },
+      {
+        "name": "City-kUdLlIq_.js",
+        "bytes": 4567,
+        "gzip_bytes": 2032,
+        "sha256": "12b2cc5002f5fdbdbd91194b71b0ea66b51030ee837fdfbb069b8b58011d9920"
+      },
+      {
+        "name": "Commercial-1fLEXnbp.js",
+        "bytes": 8552,
+        "gzip_bytes": 3502,
+        "sha256": "8faebbab6ee511c2e11a68ab7d2f6fde11c342bae310537c8d5f6d72693a8bb2"
+      },
+      {
+        "name": "History-VnMKtKwQ.js",
+        "bytes": 5827,
+        "gzip_bytes": 2530,
+        "sha256": "0180a0d3c6ad3378412885f75fb724f5299f1797cb01c5780b102edb5feb8731"
+      },
+      {
+        "name": "Methods-Dn5RAqep.js",
+        "bytes": 7290,
+        "gzip_bytes": 3131,
+        "sha256": "695baf268b049f1d17eba3d9d01e6166e5282b2f7599a7c76599ff797e8dce99"
+      },
+      {
+        "name": "Night-P8hQCK1H.js",
+        "bytes": 3046,
+        "gzip_bytes": 1457,
+        "sha256": "9fd6d3cd82e7a1a7462b799551888174eab02a7a1816a1d0985d18f668bb4a4c"
+      },
+      {
+        "name": "Plot3D-NOctVmOO.js",
+        "bytes": 1696164,
+        "gzip_bytes": 536296,
+        "sha256": "e2ebf4a69114470cc6e8a998853af79194431b19c0928753c10a1ee906cd4a8a"
+      },
+      {
+        "name": "Rhythms-B0lYNlZl.js",
+        "bytes": 4219,
+        "gzip_bytes": 1982,
+        "sha256": "7ce89850bb74d87697d5ddaa898337b375c36c17ef8377105be6be0ee55f3b22"
+      },
+      {
+        "name": "index-CeUqjQdA.css",
+        "bytes": 17346,
+        "gzip_bytes": 4531,
+        "sha256": "4be496caedd335bd05478eaeab9dfae49b9d9bbb45ff43f10d417c5a431d9c79"
+      },
+      {
+        "name": "index-PULSfds_.js",
+        "bytes": 278404,
+        "gzip_bytes": 90369,
+        "sha256": "fe71fe65e5b0d1a9f555a97e3034a9b008df00d97c02eb34454e14a324f31525"
+      }
+    ]
+  },
+  "data": {
+    "initial_bytes": 20060,
+    "total_bytes": 2119220,
+    "initial_limit_bytes": 1000000,
+    "total_limit_bytes": 10000000
+  },
+  "software_notices_bytes": 552765,
+  "notes": [
+    "Gzip sizes are deterministic local estimates; hosting Content-Encoding is not assumed.",
+    "Optional Plotly loads only on explicit 3D activation; other chapter chunks load near their sections.",
+    "No deployment has been performed."
+  ]
+}

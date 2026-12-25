@@ -1,14 +1,14 @@
 {
-  "status": "specification-only",
+  "status": "implemented-phase-5",
   "colors": {
-    "background": "#0B0F14",
-    "surface": "#141B24",
-    "text": "#F4F7FB",
-    "mutedText": "#A6B3C2",
-    "electricBlue": "#56B6FF",
-    "violet": "#B69CFF",
-    "amber": "#FFC266",
-    "criticalOutline": "#7C8AA3"
+    "background": "#090C13",
+    "surface": "#151B28",
+    "text": "#F4F5FA",
+    "mutedText": "#A4ACBE",
+    "electricBlue": "#6EAAFF",
+    "violet": "#BBA5FF",
+    "amber": "#F5B85A",
+    "criticalOutline": "#8998B2"
   },
   "typography": {
     "display": "Georgia, 'Times New Roman', serif",

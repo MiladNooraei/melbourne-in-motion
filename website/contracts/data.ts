@@ -1,4 +1,4 @@
-/** Data contracts only. No application or rendering code is implemented. */
+/** Frozen evidence contracts consumed by the Phase 5 static application. */
 export type Cell = number | string | boolean | null;
 export type PrimitiveType = 'integer' | 'number' | 'string' | 'boolean';
 export interface EvidenceTable {

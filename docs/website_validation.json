@@ -1,0 +1,119 @@
+{
+  "phase": 5,
+  "status": "passed",
+  "deployment": "not published; no deployment workflow created",
+  "commands_passed": [
+    "npm run typecheck",
+    "npm run lint",
+    "npm run format:check",
+    "npm test",
+    "npm run check:reproducibility",
+    "npm run report:bundle",
+    ".venv/bin/python scripts/validate_processed.py",
+    ".venv/bin/python scripts/validate_eda.py",
+    ".venv/bin/python scripts/validate_frontend.py",
+    ".venv/bin/python -m unittest discover -s tests -v"
+  ],
+  "frontend_unit_tests": 6,
+  "existing_python_tests": 13,
+  "frontend_data_contract_checks": 90,
+  "browser": {
+    "status": "passed",
+    "checks": [
+      "Production page loads at repository base",
+      "3D engine not loaded initially",
+      "Anomaly detail not loaded initially",
+      "Clock day filter updates caption",
+      "Clock linear alternative renders actual profile",
+      "Weekly location selection updates denominator",
+      "Weekly stepped 3D WebGL scene rendered",
+      "Linked geography hour filter updates caption",
+      "Only one WebGL scene mounted",
+      "Modern source locks unsupported sensitivity thresholds",
+      "Modern source updates effect cohort",
+      "Historical sensitivity displays actual cohort size",
+      "Location historical comparison uses approved cohort",
+      "Night window control updates definition",
+      "Insufficient spatial blocks visibly withhold CI",
+      "Industry-code detail locks citywide scope",
+      "Full year shard reproduces selected unusual-day concurrence",
+      "Candidate threshold uses full loaded score shard",
+      "All sixteen approved visualizations mounted",
+      "Coverage year changes independently",
+      "Semantic table alternative opens",
+      "No external runtime data, map, font or CDN requests",
+      "Desktop console and page errors absent",
+      "Mobile pulse: no page-wide horizontal overflow",
+      "Mobile city: no page-wide horizontal overflow",
+      "Mobile plateau: no page-wide horizontal overflow",
+      "Mobile rhythms: no page-wide horizontal overflow",
+      "Mobile night: no page-wide horizontal overflow",
+      "Mobile commercial: no page-wide horizontal overflow",
+      "Mobile extraordinary: no page-wide horizontal overflow",
+      "Mobile methods: no page-wide horizontal overflow",
+      "Reduced-motion preference disables smooth scroll",
+      "Keyboard focus reaches native interactive controls",
+      "Mobile console and page errors absent",
+      "Data acquisition error is visible",
+      "Retry recovers a failed data asset",
+      "Unavailable WebGL automatically returns to the equivalent 2D view",
+      "Direct chapter anchor activates its navigation entry",
+      "Explicit playback advances between real hourly observations",
+      "Playback stops when its chart leaves the viewport"
+    ],
+    "check_count": 40,
+    "errors": [],
+    "external_requests": [],
+    "browser": "159.0.8154.113",
+    "viewports": [
+      "1440\u00d71000",
+      "390\u00d7844"
+    ],
+    "note": "Local production build only; no deployed-site or assistive-technology audit."
+  },
+  "accessibility": {
+    "status": "passed",
+    "chapter_viewport_scans": 18,
+    "reported_violations": 0,
+    "manual_review_rules": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ],
+    "scope": "Automated axe checks on local Chrome at 1440\u00d71000 and 390\u00d7844. This does not replace assistive-technology or real-device testing."
+  },
+  "dependency_advisories": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "build_reproducibility": {
+    "status": "passed",
+    "consecutive_builds": 2,
+    "files": 33,
+    "tree_sha256": "31687b754f56a3f4a7b589bd4e436281b09988399bc8f05a6b723b93dc3b105a",
+    "node": "v24.14.0",
+    "scope": "All static dist files, including hashed application chunks, original frontend data and software notices; same locked environment."
+  },
+  "data_budgets": {
+    "initial_bytes": 20060,
+    "total_bytes": 2119220,
+    "initial_limit_bytes": 1000000,
+    "total_limit_bytes": 10000000
+  },
+  "application_budgets_gzip_estimate": {
+    "initial_js": 90369,
+    "optional_3d": 536296,
+    "css": 4531,
+    "html": 1170
+  },
+  "immutable_data_manifest_sha256": "6958f47a5374cad18a5832b4e6b5a7a65867e3245530208b2d2d96ca86f8730b",
+  "limitations": [
+    "Chrome desktop and emulated mobile only; Safari, Firefox and real mobile hardware not tested.",
+    "Automated accessibility scans are not full WCAG conformance or assistive-technology testing.",
+    "Low-end-device frame/memory performance and live GitHub Pages hosting remain untested.",
+    "Provisional geography, matched cohorts, partial 2026, conditional uncertainty and exploratory commercial relationships remain analytical limitations."
+  ]
+}

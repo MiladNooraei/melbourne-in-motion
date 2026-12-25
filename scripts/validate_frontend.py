@@ -204,11 +204,11 @@ def validate():
             value=contrast(tokens[color],tokens[surface]); assert value>=4.5
             contrasts.append({'foreground':color,'background':surface,'contrast':round(value,3)})
     check('specified text / accent colors meet 4.5:1 on both dark surfaces')
-    # These checks validate contracts, not an unbuilt browser implementation.
-    check('no website implementation or deployment was created',not (ROOT/'website/index.html').exists() and not (ROOT/'website/package.json').exists())
+    # Phase 5 authorizes an application; the immutable data/evidence checks above remain intact.
+    check('no deployment workflow was created',not (ROOT/'.github/workflows/deploy.yml').exists() and not (ROOT/'.github/workflows/pages.yml').exists())
     report={'status':'passed','checks':CHECKS,'check_count':len(CHECKS),'budgets':manifest['budgets'],
             'manifest_sha256':hashlib.sha256((OUT/'manifest.json').read_bytes()).hexdigest(),
-            'contrast_checks':contrasts,'implementation_status':'specification and data only; frontend runtime, accessibility and bundle-size acceptance tests remain for implementation'}
+            'contrast_checks':contrasts,'implementation_status':'Data and design contracts validated independently of runtime; Phase 5 browser/build results are in docs/implementation_review.md'}
     (DOCS/'frontend_validation.json').write_text(json.dumps(report,indent=2)+'\n')
     print(f"PASS {len(CHECKS)} frontend data / design-contract checks; initial {initial:,} bytes; total {total:,} bytes")
     return report

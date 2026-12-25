@@ -1,5 +1,7 @@
 # Melbourne in Motion — storytelling specification
 
+Phase 5 implementation is complete locally for review; see [implementation_review.md](implementation_review.md). The Phase 4 specification below remains the narrative/analytical contract. No website deployment has been performed.
+
 **Subtitle:** Discovering the Hidden Rhythm of a City
 
 **Phase:** 4, specification and data preparation only

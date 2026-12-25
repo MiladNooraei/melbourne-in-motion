@@ -90,7 +90,7 @@
     "coverage shards retain missing/DST statuses without activity imputation",
     "unsupported neighbourhood classification not exported",
     "specified text / accent colors meet 4.5:1 on both dark surfaces",
-    "no website implementation or deployment was created"
+    "no deployment workflow was created"
   ],
   "check_count": 90,
   "budgets": {
@@ -104,63 +104,63 @@
     {
       "foreground": "text",
       "background": "background",
-      "contrast": 17.887
+      "contrast": 17.966
     },
     {
       "foreground": "mutedText",
       "background": "background",
-      "contrast": 9.013
+      "contrast": 8.591
     },
     {
       "foreground": "electricBlue",
       "background": "background",
-      "contrast": 8.723
+      "contrast": 8.25
     },
     {
       "foreground": "violet",
       "background": "background",
-      "contrast": 8.409
+      "contrast": 9.258
     },
     {
       "foreground": "amber",
       "background": "background",
-      "contrast": 12.045
+      "contrast": 11.071
     },
     {
       "foreground": "criticalOutline",
       "background": "background",
-      "contrast": 5.511
+      "contrast": 6.704
     },
     {
       "foreground": "text",
       "background": "surface",
-      "contrast": 16.125
+      "contrast": 15.819
     },
     {
       "foreground": "mutedText",
       "background": "surface",
-      "contrast": 8.126
+      "contrast": 7.564
     },
     {
       "foreground": "electricBlue",
       "background": "surface",
-      "contrast": 7.864
+      "contrast": 7.264
     },
     {
       "foreground": "violet",
       "background": "surface",
-      "contrast": 7.581
+      "contrast": 8.151
     },
     {
       "foreground": "amber",
       "background": "surface",
-      "contrast": 10.859
+      "contrast": 9.748
     },
     {
       "foreground": "criticalOutline",
       "background": "surface",
-      "contrast": 4.968
+      "contrast": 5.903
     }
   ],
-  "implementation_status": "specification and data only; frontend runtime, accessibility and bundle-size acceptance tests remain for implementation"
+  "implementation_status": "Data and design contracts validated independently of runtime; Phase 5 browser/build results are in docs/implementation_review.md"
 }

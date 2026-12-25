@@ -1,6 +1,8 @@
 # Frontend architecture decision record — Phase 4
 
-Status: **recommended, not implemented**. Official documentation/licence checks made 26 December 2026. Phase 4 ships contracts and static data only; no npm project, frontend bundle, React UI, deployment workflow or live site exists yet.
+Phase 5 update: this architecture is now implemented locally. See [implementation_review.md](implementation_review.md) and [website_bundle.json](website_bundle.json) for the actual locked versions, browser checks and measured budgets. Node 24 is the implementation toolchain. Deployment remains deferred. The remaining text records the approved Phase 4 design and its original validation boundary.
+
+Original Phase 4 status: **recommended, not implemented**. Official documentation/licence checks made 26 December 2026. Phase 4 shipped contracts and static data only.
 
 ## Decision
 
