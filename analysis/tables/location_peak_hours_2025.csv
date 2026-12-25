@@ -1,0 +1,53 @@
+sensor_id,is_weekend,hour,movements_per_hour,observations,profile_percent,sensor_description
+2,False,13,1760.945525,257,12.10260834,Bourke Street Mall (South)
+2,True,15,1892.176471,102,11.55240578,Bourke Street Mall (South)
+3,False,17,2330.318008,261,9.288352118,Melbourne Central
+3,True,14,2529.401961,102,8.851423815,Melbourne Central
+4,False,13,3355.773946,261,9.345276754,Town Hall (West)
+4,True,13,3828.696078,102,9.434951894,Town Hall (West)
+9,False,8,2666.195833,240,16.07946973,Southern Cross Station
+9,True,18,182.2376238,101,7.685337898,Southern Cross Station
+24,False,17,2791.581395,258,11.60854267,Spencer St-Collins St (North)
+24,True,16,1174.32,100,7.490083446,Spencer St-Collins St (North)
+25,False,17,1552.371542,253,9.815999066,Melbourne Convention Exhibition Centre
+25,True,15,1993.118812,101,9.534348853,Melbourne Convention Exhibition Centre
+27,False,12,294.7764228,246,8.663710862,QV Market-Peel St
+27,True,12,512.04,100,10.83496797,QV Market-Peel St
+41,False,17,3545.666667,261,9.214947226,Flinders La-Swanston St (West)
+41,True,13,3364.861386,101,8.608957647,Flinders La-Swanston St (West)
+54,False,17,480.2411067,253,9.99351866,Lincoln-Swanston (West)
+54,True,14,250.02,100,7.858878408,Lincoln-Swanston (West)
+58,False,17,1902.923077,260,10.76541594,Bourke St - Spencer St (North)
+58,True,17,1034.019608,102,7.729480636,Bourke St - Spencer St (North)
+62,False,17,571.0421456,261,8.512949745,La Trobe St (North)
+62,True,14,527.2941176,102,7.95968655,La Trobe St (North)
+63,False,12,1095.233766,231,11.00371692,231 Bourke St
+63,True,14,961.0612245,98,9.592298785,231 Bourke St
+67,False,12,1243.617188,256,10.04270181,Flinders Ln -Degraves St (South)
+67,True,15,943.0990099,101,8.753020961,Flinders Ln -Degraves St (South)
+72,False,17,1043.696581,234,12.89403424,Flinders St- ACMI
+72,True,16,694.8712871,101,9.457802262,Flinders St- ACMI
+79,False,17,1263.911877,261,9.745511976,Flinders St (South)
+79,True,14,1120.529412,102,8.08535413,Flinders St (South)
+84,False,17,3085.996154,260,10.33649031,Elizabeth St - Flinders St (East) - New footpath
+84,True,16,2327.372549,102,8.481757176,Elizabeth St - Flinders St (East) - New footpath
+107,False,13,414.0682731,249,10.07478183,Royal Mint 280 William St
+107,True,13,242.8823529,102,7.877415785,Royal Mint 280 William St
+109,False,8,567.4726562,256,11.11272602,La Trobe St- William St (South)
+109,True,18,201.3431373,102,7.590384601,La Trobe St- William St (South)
+117,False,17,653.3598326,239,11.38826189,114 Flinders Street Car Park Footpath
+117,True,18,482.1020408,98,8.744805886,114 Flinders Street Car Park Footpath
+132,False,17,347.0769231,260,8.119503544,I-Hub Corner of King Street and Latrobe Street (317-335 King)
+132,True,14,280.9411765,102,6.94751542,I-Hub Corner of King Street and Latrobe Street (317-335 King)
+133,False,17,1333.237548,261,8.395210237,I-Hub Southern Cross Station - Lonsdale Street Entrance - South
+133,True,18,1168.107843,102,8.513303309,I-Hub Southern Cross Station - Lonsdale Street Entrance - South
+134,False,17,1109.272031,261,8.86522271,I-Hub Southern Cross Station - Bourke Street Entrance - North
+134,True,18,896.4803922,102,7.768130963,I-Hub Southern Cross Station - Bourke Street Entrance - North
+135,False,17,1094.976923,260,9.537289343,I-Hub Southern Cross Station - Bourke Street Entrance - South
+135,True,16,946.8529412,102,8.382676895,I-Hub Southern Cross Station - Bourke Street Entrance - South
+141,False,12,355.9166667,240,8.341544348,Awning of Nationwide Parking 474 Flinders Street
+141,True,13,358.5,94,7.15564304,Awning of Nationwide Parking 474 Flinders Street
+143,False,17,535.9492188,256,8.927720878,"Mounted on Toilet - Spencer Street, Batman Park"
+143,True,18,575.96,100,7.118069287,"Mounted on Toilet - Spencer Street, Batman Park"
+162,False,12,1219.286822,258,11.32825048,iHub 489 Elizabeth Street
+162,True,13,1720.401961,102,12.47122602,iHub 489 Elizabeth Street

@@ -1,0 +1,233 @@
+{
+  "run_time": "2026-12-26T04:31:13+11:00",
+  "versions": {
+    "pandas": "3.1.2",
+    "duckdb": "2.0.1",
+    "scipy": "1.18.1",
+    "sklearn": "1.10.0"
+  },
+  "seed": 2026,
+  "processed_sha256": {
+    "sensor_metadata_review.parquet": "dc07a0751f86075b683d6fd4045eb98e14460ea32229edb9eebe878f1bee4ffe",
+    "clue_businesses.parquet": "25a5e1204a2d6e9abe78b5c0fa289ca62030057ee0bbf35a15b33cf8be0e0bfb",
+    "sensor_year_coverage.parquet": "ac747de1564b9a157ffc6fd3b839f38e79171a9c3bea80c53f34dd2c2917546a",
+    "pedestrian_observation_lineage.parquet": "214af19a1413990f43e2d297b181dc8ca3d0ed57f9f94cc69bd2a9c1a7610d2a",
+    "pedestrian_overlap_review.parquet": "db6b2b785dd3cd6ca6a86e62c19f63fcbbedd5553c078b63dd6aee43561b5025",
+    "hospitality_seating.parquet": "3325c08871b9cb25c144536ff9cde862eca1ec4276834a4e16ef0204dc212b9c",
+    "legacy_duplicate_review.parquet": "59ff21a178cde83165d31a627aedb209ba1b75be44b4d9645d60400614e916a6",
+    "hospitality_business_links.parquet": "cd723dd09548a3a07657b4c38cfcdf5e0d3b3d4f30a6b7d6e3670474fafcf1bb",
+    "pedestrian_issues.parquet": "d37e14cf9d09e4197290afbaf4003e46bc59b3cb621c2e2a1a421c4b9264962d",
+    "pedestrian_hourly.parquet": "d93431506a6573857ba30a898111f0ca05ef349ba2910e0b9a1539b1fafada8d",
+    "sensor_change_evidence.parquet": "e911364f38cf1084d911a77246e91515611dda3434f84ac0281a42c03d35f722",
+    "pedestrian_duplicate_groups.parquet": "c95a089d74347bed00e0da845162f3d47d5b26fa5941b40c368024c3e879ecea",
+    "sensor_outage_intervals.parquet": "7eba36ddc44248764cf3c2f9dd85985d674142f65cc578885cf9928a895b865b",
+    "sensor_daily_completeness.parquet": "2b00415296b131b7dc8bc860938e0b7c52f30a3358abfa4ecb5042a1dcc1a87a",
+    "sensors.parquet": "93beb8d8c0187bdcaf747aef1167396e4cfa0ad4039dd70e876becb858f9dd95"
+  },
+  "modern_source_comparison": {
+    "target": 2026,
+    "baseline": 2023,
+    "sensors": 14,
+    "change_percent": -1.2310084641798478,
+    "ci_low": -3.818912853063665,
+    "ci_high": 1.4073611556248964
+  },
+  "modern_source_ids": [
+    2,
+    3,
+    4,
+    9,
+    24,
+    41,
+    54,
+    58,
+    62,
+    67,
+    72,
+    79,
+    84,
+    117
+  ],
+  "cohorts": {
+    "longitudinal_ids": [
+      2,
+      3,
+      9,
+      24,
+      41,
+      54,
+      58,
+      62,
+      67,
+      72
+    ],
+    "longitudinal_n": 10,
+    "contemporary_ids": [
+      2,
+      3,
+      4,
+      9,
+      24,
+      25,
+      27,
+      41,
+      54,
+      58,
+      62,
+      63,
+      67,
+      72,
+      79,
+      84,
+      107,
+      109,
+      117,
+      132,
+      133,
+      134,
+      135,
+      141,
+      143,
+      162
+    ],
+    "contemporary_n": 26
+  },
+  "temporal": {
+    "weekend_weekday_median_ratio": 0.9723819790053448,
+    "weekend_ratio_iqr": [
+      0.8655147321923562,
+      1.1289876327644521
+    ],
+    "weekday_peak_hour": 17,
+    "weekend_peak_hour": 14,
+    "monthly_max_month": 3,
+    "monthly_min_month": 6
+  },
+  "historical_intervals": [
+    {
+      "target": 2025,
+      "baseline": 2021,
+      "sensors": 10,
+      "change_percent": 158.35805344611083,
+      "ci_low": 114.68747278541886,
+      "ci_high": 228.82731506320513
+    },
+    {
+      "target": 2026,
+      "baseline": 2025,
+      "sensors": 10,
+      "change_percent": -0.6576487875490682,
+      "ci_low": -3.1851119516414914,
+      "ci_high": 2.3390266911057465
+    },
+    {
+      "target": 2026,
+      "baseline": 2021,
+      "sensors": 10,
+      "change_percent": 155.986830533583,
+      "ci_low": 114.96304551064489,
+      "ci_high": 228.20065937800646
+    }
+  ],
+  "night": {
+    "friday_saturday_vs_mon_thu_median_rate_ratio_2025": 1.834210930272912,
+    "paired_locations": 10
+  },
+  "commercial_model": {
+    "spatial_cv_log_rate_r2": -0.4820251191338605,
+    "n": 25,
+    "groups": 5,
+    "features": [
+      "occupied_density",
+      "seats_density",
+      "retail_share",
+      "vacancy_share"
+    ],
+    "warning": "Fixed exploratory model; no tuned causal or revenue interpretation"
+  },
+  "commercial": {
+    "sites": 26,
+    "allocation": "Each CLUE record assigned to one nearest eligible sensor within radius; no overlap fanout",
+    "projection": "Local equirectangular metres around 37.81S,144.96E; 10m quadrature for capped Voronoi areas",
+    "boundary_limit": "No official municipality polygon used; outer buffers can cross CLUE coverage. Densities refer only to observed CLUE inventory."
+  },
+  "clustering": {
+    "sites": 26,
+    "selected_k": 2,
+    "robust_segmentation_supported": false,
+    "passes_initial_separation_mean_stability_screen": true,
+    "replication_warning": "Initial screen is insufficient when Ward agreement or the 10th-percentile bootstrap ARI is below 0.65; numeric groups stay exploratory",
+    "initial_screen": "silhouette>=0.20, mean week-block bootstrap ARI>=0.70, minimum group>=3",
+    "pca_2d_variance_explained": 0.7176658088185777,
+    "selected_quality": {
+      "k": 2,
+      "silhouette": 0.36472533354651354,
+      "davies_bouldin": 0.990524422740995,
+      "minimum_cluster_size": 4,
+      "bootstrap_ari_mean": 0.9653132250580047,
+      "bootstrap_ari_p10": 1.0,
+      "ward_agreement_ari": 0.3062645011600928,
+      "half_year_ari": 1.0
+    }
+  },
+  "anomalies": {
+    "scored_sensor_days": 18091,
+    "scored_sensor_hours": 398596,
+    "day_abs_z_over4": 603,
+    "day_abs_z_over5": 361,
+    "hour_abs_z_over4": 13772,
+    "hour_abs_z_over5": 8764,
+    "warning": "Screening candidates, not calibrated p-values; no event attribution; reported zeros may include unflagged device faults"
+  },
+  "input_files_unchanged": true,
+  "summary_tables": {
+    "location_calendar_indices.csv": 1242,
+    "unusual_days.csv": 3171,
+    "contemporary_threshold_sensitivity.csv": 114,
+    "fixed_cohort_day_threshold_sensitivity.csv": 443,
+    "cluster_quality.csv": 488,
+    "commercial_catchments.csv": 37947,
+    "night_of_week_profile.csv": 3818,
+    "hourly_weekday_weekend.csv": 1757,
+    "modern_source_indices.csv": 100,
+    "longitudinal_cohort.csv": 1043,
+    "historical_indices.csv": 140,
+    "unusual_hours.csv": 3527,
+    "commercial_small_area_annual.csv": 2689,
+    "location_peak_hours_2025.csv": 3889,
+    "historical_threshold_sensitivity.csv": 1471,
+    "source_boundary_review.csv": 643,
+    "location_matched_changes.csv": 4099,
+    "weekend_location_ratios.csv": 2006,
+    "monitored_location_ranks_2025.csv": 2743,
+    "commercial_industry_annual.csv": 87085,
+    "daily_week_profile.csv": 121,
+    "source_zero_count_audit.csv": 164,
+    "nighttime_share_sensitivity.csv": 576,
+    "cluster_hour_week_profiles.csv": 5565,
+    "location_hour_profiles_2025.csv": 90839,
+    "modern_source_location_changes.csv": 2168,
+    "seasonal_profile_2025.csv": 144,
+    "network_coverage_context.csv": 215,
+    "location_clusters.csv": 1993,
+    "matched_change_intervals.csv": 204,
+    "weekly_profile.csv": 2943,
+    "monthly_profile_2025.csv": 195,
+    "seating_small_area_annual.csv": 4735,
+    "commercial_associations.csv": 1751,
+    "anomaly_reporting_review.csv": 397,
+    "unusual_network_days.csv": 1693
+  },
+  "chart_files": [
+    "01_hourly_rhythms.png",
+    "02_weekly_heatmap.png",
+    "03_historical_index.png",
+    "04_monthly_profile.png",
+    "05_location_day_night.png",
+    "06_nighttime_definitions.png",
+    "07_commercial_associations.png",
+    "08_monitored_point_map.png",
+    "09_cluster_diagnostics.png",
+    "10_unusual_days.png"
+  ]
+}

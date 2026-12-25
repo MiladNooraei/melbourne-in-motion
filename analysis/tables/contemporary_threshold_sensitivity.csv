@@ -1,0 +1,4 @@
+annual_threshold,sensors,median_weekend_weekday_ratio
+0.8,29,0.9875722271
+0.9,26,0.972381979
+0.95,21,0.9838294028

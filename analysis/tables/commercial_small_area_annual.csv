@@ -1,0 +1,66 @@
+census_year,clue_small_area,clue_records,vacant_records,occupied_establishment_records,retail_records,accommodation_food_records
+2021,Carlton,1338,313,1025,108,307
+2021,Docklands,1671,645,1026,149,267
+2021,East Melbourne,638,109,529,13,63
+2021,Kensington,563,147,416,28,54
+2021,Melbourne (CBD),10979,2905,8074,1143,1705
+2021,Melbourne (Remainder),353,61,292,16,50
+2021,North Melbourne,1299,415,884,78,132
+2021,Parkville,448,75,373,20,85
+2021,Port Melbourne,675,213,462,25,17
+2021,South Yarra,58,6,52,4,11
+2021,Southbank,1144,279,865,217,220
+2021,West Melbourne (Industrial),192,60,132,3,4
+2021,West Melbourne (Residential),554,173,381,34,60
+2022,Carlton,1332,387,945,101,300
+2022,Docklands,1671,645,1026,149,267
+2022,East Melbourne,630,141,489,12,60
+2022,Kensington,563,147,416,28,54
+2022,Melbourne (CBD),10766,3122,7644,1112,1591
+2022,Melbourne (Remainder),353,61,292,16,50
+2022,North Melbourne,1275,453,822,77,132
+2022,Parkville,437,100,337,14,72
+2022,Port Melbourne,675,213,462,25,17
+2022,South Yarra,58,6,52,4,11
+2022,Southbank,1144,279,865,217,220
+2022,West Melbourne (Industrial),193,56,137,7,3
+2022,West Melbourne (Residential),562,221,341,31,53
+2023,Carlton,1336,305,1031,109,322
+2023,Docklands,1714,655,1059,164,249
+2023,East Melbourne,624,134,490,14,57
+2023,Kensington,557,129,428,36,56
+2023,Melbourne (CBD),10766,3122,7644,1112,1591
+2023,Melbourne (Remainder),344,63,281,16,49
+2023,North Melbourne,1260,396,864,77,141
+2023,Parkville,430,78,352,14,83
+2023,Port Melbourne,681,179,502,30,19
+2023,South Yarra,57,5,52,4,11
+2023,Southbank,1139,280,859,213,210
+2023,West Melbourne (Industrial),200,62,138,6,4
+2023,West Melbourne (Residential),563,165,398,39,68
+2024,Carlton,1336,305,1031,109,322
+2024,Docklands,1714,655,1059,164,249
+2024,East Melbourne,624,134,490,14,57
+2024,Kensington,557,129,428,36,56
+2024,Melbourne (CBD),10767,2884,7883,1148,1764
+2024,Melbourne (Remainder),344,63,281,16,49
+2024,North Melbourne,1260,396,864,77,141
+2024,Parkville,430,78,352,14,83
+2024,Port Melbourne,681,179,502,30,19
+2024,South Yarra,57,5,52,4,11
+2024,Southbank,1139,280,859,213,210
+2024,West Melbourne (Industrial),200,62,138,6,4
+2024,West Melbourne (Residential),563,165,398,39,68
+2025,Carlton,1306,286,1020,108,350
+2025,Docklands,1748,624,1124,161,287
+2025,East Melbourne,626,140,486,13,64
+2025,Kensington,547,134,413,31,54
+2025,Melbourne (CBD),10767,2884,7883,1148,1764
+2025,Melbourne (Remainder),324,79,245,17,41
+2025,North Melbourne,1248,383,865,78,151
+2025,Parkville,451,86,365,16,89
+2025,Port Melbourne,678,200,478,25,21
+2025,South Yarra,59,8,51,4,12
+2025,Southbank,1135,282,853,215,221
+2025,West Melbourne (Industrial),197,59,138,6,4
+2025,West Melbourne (Residential),566,169,397,37,71

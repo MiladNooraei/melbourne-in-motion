@@ -1,0 +1,131 @@
+census_year,clue_small_area,seating_type,seats,capacity_rows
+2021,Carlton,indoor,11868,203
+2021,Carlton,outdoor,3309,149
+2021,Docklands,indoor,13020,203
+2021,Docklands,outdoor,4707,123
+2021,East Melbourne,indoor,6362,43
+2021,East Melbourne,outdoor,819,33
+2021,Kensington,indoor,5017,35
+2021,Kensington,outdoor,503,20
+2021,Melbourne (CBD),indoor,75828,1236
+2021,Melbourne (CBD),outdoor,13444,498
+2021,Melbourne (Remainder),indoor,7485,44
+2021,Melbourne (Remainder),outdoor,1384,35
+2021,North Melbourne,indoor,4121,85
+2021,North Melbourne,outdoor,678,48
+2021,Parkville,indoor,2647,33
+2021,Parkville,outdoor,1248,29
+2021,Port Melbourne,indoor,675,16
+2021,Port Melbourne,outdoor,312,12
+2021,South Yarra,indoor,564,9
+2021,South Yarra,outdoor,118,6
+2021,Southbank,indoor,15707,149
+2021,Southbank,outdoor,4295,74
+2021,West Melbourne (Industrial),indoor,60,3
+2021,West Melbourne (Industrial),outdoor,8,1
+2021,West Melbourne (Residential),indoor,2394,49
+2021,West Melbourne (Residential),outdoor,479,31
+2022,Carlton,indoor,11464,201
+2022,Carlton,outdoor,3854,155
+2022,Docklands,indoor,13020,203
+2022,Docklands,outdoor,4707,123
+2022,East Melbourne,indoor,6001,36
+2022,East Melbourne,outdoor,747,28
+2022,Kensington,indoor,5017,35
+2022,Kensington,outdoor,503,20
+2022,Melbourne (CBD),indoor,72387,1155
+2022,Melbourne (CBD),outdoor,12709,453
+2022,Melbourne (Remainder),indoor,7485,44
+2022,Melbourne (Remainder),outdoor,1384,35
+2022,North Melbourne,indoor,4227,91
+2022,North Melbourne,outdoor,964,57
+2022,Parkville,indoor,2499,29
+2022,Parkville,outdoor,1166,28
+2022,Port Melbourne,indoor,675,16
+2022,Port Melbourne,outdoor,312,12
+2022,South Yarra,indoor,564,9
+2022,South Yarra,outdoor,118,6
+2022,Southbank,indoor,15707,149
+2022,Southbank,outdoor,4295,74
+2022,West Melbourne (Industrial),indoor,45,1
+2022,West Melbourne (Industrial),outdoor,24,2
+2022,West Melbourne (Residential),indoor,1939,43
+2022,West Melbourne (Residential),outdoor,528,26
+2023,Carlton,indoor,12227,224
+2023,Carlton,outdoor,3845,161
+2023,Docklands,indoor,12401,186
+2023,Docklands,outdoor,4220,110
+2023,East Melbourne,indoor,6011,37
+2023,East Melbourne,outdoor,740,29
+2023,Kensington,indoor,5313,36
+2023,Kensington,outdoor,502,18
+2023,Melbourne (CBD),indoor,72387,1155
+2023,Melbourne (CBD),outdoor,12709,453
+2023,Melbourne (Remainder),indoor,7366,41
+2023,Melbourne (Remainder),outdoor,1318,36
+2023,North Melbourne,indoor,4524,100
+2023,North Melbourne,outdoor,1212,64
+2023,Parkville,indoor,2311,32
+2023,Parkville,outdoor,1094,26
+2023,Port Melbourne,indoor,654,18
+2023,Port Melbourne,outdoor,323,14
+2023,South Yarra,indoor,575,9
+2023,South Yarra,outdoor,189,7
+2023,Southbank,indoor,15563,148
+2023,Southbank,outdoor,4482,79
+2023,West Melbourne (Industrial),indoor,45,1
+2023,West Melbourne (Industrial),outdoor,24,2
+2023,West Melbourne (Residential),indoor,2360,53
+2023,West Melbourne (Residential),outdoor,430,27
+2024,Carlton,indoor,12227,224
+2024,Carlton,outdoor,3845,161
+2024,Docklands,indoor,12401,186
+2024,Docklands,outdoor,4220,110
+2024,East Melbourne,indoor,6011,37
+2024,East Melbourne,outdoor,740,29
+2024,Kensington,indoor,5313,36
+2024,Kensington,outdoor,502,18
+2024,Melbourne (CBD),indoor,81024,1290
+2024,Melbourne (CBD),outdoor,12619,501
+2024,Melbourne (Remainder),indoor,7366,41
+2024,Melbourne (Remainder),outdoor,1318,36
+2024,North Melbourne,indoor,4524,100
+2024,North Melbourne,outdoor,1212,64
+2024,Parkville,indoor,2311,32
+2024,Parkville,outdoor,1094,26
+2024,Port Melbourne,indoor,654,18
+2024,Port Melbourne,outdoor,323,14
+2024,South Yarra,indoor,575,9
+2024,South Yarra,outdoor,189,7
+2024,Southbank,indoor,15563,148
+2024,Southbank,outdoor,4482,79
+2024,West Melbourne (Industrial),indoor,45,1
+2024,West Melbourne (Industrial),outdoor,24,2
+2024,West Melbourne (Residential),indoor,2360,53
+2024,West Melbourne (Residential),outdoor,430,27
+2025,Carlton,indoor,12340,232
+2025,Carlton,outdoor,3374,137
+2025,Docklands,indoor,14041,208
+2025,Docklands,outdoor,4599,118
+2025,East Melbourne,indoor,6145,43
+2025,East Melbourne,outdoor,739,29
+2025,Kensington,indoor,5294,38
+2025,Kensington,outdoor,459,17
+2025,Melbourne (CBD),indoor,81024,1290
+2025,Melbourne (CBD),outdoor,12619,501
+2025,Melbourne (Remainder),indoor,6748,32
+2025,Melbourne (Remainder),outdoor,844,26
+2025,North Melbourne,indoor,4548,103
+2025,North Melbourne,outdoor,1157,57
+2025,Parkville,indoor,2193,30
+2025,Parkville,outdoor,1100,26
+2025,Port Melbourne,indoor,630,18
+2025,Port Melbourne,outdoor,330,13
+2025,South Yarra,indoor,575,9
+2025,South Yarra,outdoor,189,7
+2025,Southbank,indoor,14973,149
+2025,Southbank,outdoor,3996,72
+2025,West Melbourne (Industrial),indoor,45,1
+2025,West Melbourne (Industrial),outdoor,24,2
+2025,West Melbourne (Residential),indoor,2310,54
+2025,West Melbourne (Residential),outdoor,430,27

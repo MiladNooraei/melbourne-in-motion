@@ -1,0 +1,1892 @@
+census_year,industry_code,industry_description,establishments
+2021,0000,Vacant Space,5401
+2021,0131,Grape Growing,1
+2021,0149,Other Grain Growing,1
+2021,0191,Horse Farming,1
+2021,0301,Forestry,2
+2021,0302,Logging,2
+2021,0419,Other Fishing,1
+2021,0510,Forestry Support Services,1
+2021,0529,Other Agriculture and Fishing Support Services,3
+2021,0600,Coal Mining,2
+2021,0700,Oil and Gas Extraction,2
+2021,0801,Iron Ore Mining,2
+2021,0802,Bauxite Mining,1
+2021,0803,Copper Ore Mining,1
+2021,0804,Gold Ore Mining,4
+2021,0807,Silver-Lead-Zinc Ore Mining,2
+2021,0809,Other Metal Ore Mining,1
+2021,1011,Petroleum Exploration,5
+2021,1012,Mineral Exploration,3
+2021,1090,Other Mining Support Services,4
+2021,1111,Meat Processing,3
+2021,1113,Cured Meat and Smallgoods Manufacturing,1
+2021,1120,Seafood Processing,1
+2021,1131,Milk and Cream Processing,1
+2021,1133,Cheese and Other Dairy Product Manufacturing,2
+2021,1140,Fruit and Vegetable Processing,2
+2021,1161,Grain Mill Product Manufacturing,2
+2021,1162,"Cereal, Pasta and Baking Mix Manufacturing",2
+2021,1171,Bread Manufacturing (Factory based),1
+2021,1172,Cake and Pastry Manufacturing (Factory based),3
+2021,1174,Bakery Product Manufacturing (Non-factory based),26
+2021,1182,Confectionery Manufacturing,1
+2021,1191,"Potato, Corn and Other Crisp Manufacturing",1
+2021,1192,Prepared Animal and Bird Feed Manufacturing,2
+2021,1199,Other Food Product Manufacturing n.e.c.,7
+2021,1212,Beer Manufacturing,1
+2021,1214,Wine and Other Alcoholic Beverage Manufacturing,7
+2021,1220,Cigarette and Tobacco Product Manufacturing,1
+2021,1332,"Rope, Cordage and Twine Manufacturing",1
+2021,1333,Cut and Sewn Textile Product Manufacturing,6
+2021,1334,Textile Finishing and Other Textile Product Manufacturing,1
+2021,1351,Clothing Manufacturing,38
+2021,1352,Footwear Manufacturing,3
+2021,1492,Wooden Structural Fitting and Component Manufacturing,1
+2021,1510,"Pulp, Paper and Paperboard Manufacturing",2
+2021,1529,Other Converted Paper Product Manufacturing,1
+2021,1611,Printing,49
+2021,1612,Printing Support Services,3
+2021,1620,Reproduction of Recorded Media,4
+2021,1812,Basic Organic Chemical Manufacturing,2
+2021,1813,Basic Inorganic Chemical Manufacturing,1
+2021,1831,Fertiliser Manufacturing,2
+2021,1841,Human Pharmaceutical and Medicinal Product Manufacturing,4
+2021,1852,Cosmetic and Toiletry Preparation Manufacturing,1
+2021,1911,Polymer Film and Sheet Packaging Material Manufacturing,2
+2021,2010,Glass and Glass Product Manufacturing,1
+2021,2029,Other Ceramic Product Manufacturing,1
+2021,2031,Cement and Lime Manufacturing,2
+2021,2032,Plaster Product Manufacturing,2
+2021,2033,Ready-Mixed Concrete Manufacturing,7
+2021,2034,Concrete Product Manufacturing,2
+2021,2090,Other Non-Metallic Mineral Product Manufacturing,1
+2021,2110,Iron Smelting and Steel Manufacturing,3
+2021,2223,Architectural Aluminium Product Manufacturing,1
+2021,2229,Other Structural Metal Product Manufacturing,1
+2021,2240,Other Sheet Metal Product Manufacturing,1
+2021,2293,Metal Coating and Finishing,1
+2021,2299,Other Fabricated Metal Product Manufacturing n.e.c.,2
+2021,2312,Motor Vehicle Body and Trailer Manufacturing,1
+2021,2319,Other Motor Vehicle Parts Manufacturing,2
+2021,2392,Boatbuilding and Repair Services,2
+2021,2393,Railway Rolling Stock Manufacturing and Repair Services,4
+2021,2394,Aircraft Manufacturing and Repair Services,1
+2021,2411,"Photographic, Optical and Ophthalmic Equipment Manufacturing",3
+2021,2412,Medical and Surgical Equipment Manufacturing,21
+2021,2419,Other Professional and Scientific Equipment Manufacturing,10
+2021,2421,Computer and Electronic Office Equipment Manufacturing,7
+2021,2422,Communications Equipment Manufacturing,3
+2021,2429,Other Electronic Equipment Manufacturing,6
+2021,2432,Electric Lighting Equipment Manufacturing,2
+2021,2439,Other Electrical Equipment Manufacturing,2
+2021,2469,Other Specialised Machinery and Equipment Manufacturing,9
+2021,2491,Lifting and Material Handling Equipment Manufacturing,2
+2021,2511,Wooden Furniture and Upholstered Seat Manufacturing,5
+2021,2512,Metal Furniture Manufacturing,2
+2021,2519,Other Furniture Manufacturing,1
+2021,2591,Jewellery and Silverware Manufacturing,114
+2021,2592,"Toy, Sporting and Recreational Product Manufacturing",1
+2021,2599,Other Manufacturing n.e.c.,3
+2021,2619,Other Electricity Generation,11
+2021,2620,Electricity Transmission,126
+2021,2630,Electricity Distribution,24
+2021,2640,On Selling Electricity and Electricity Market Operation,18
+2021,2700,Gas Supply,3
+2021,2811,Water Supply,1
+2021,2812,Sewerage and Drainage Services,5
+2021,2911,Solid Waste Collection Services,5
+2021,2919,Other Waste Collection Services,1
+2021,2922,Waste Remediation and Materials Recovery Services,2
+2021,3011,House Construction,35
+2021,3019,Other Residential Building Construction,68
+2021,3020,Non-Residential Building Construction,70
+2021,3101,Road and Bridge Construction,7
+2021,3109,Other Heavy and Civil Engineering Construction,17
+2021,3211,Land Development and Subdivision,27
+2021,3212,Site Preparation Services,1
+2021,3221,Concreting Services,5
+2021,3223,Roofing Services,1
+2021,3224,Structural Steel Erection Services,2
+2021,3231,Plumbing Services,10
+2021,3232,Electrical Services,25
+2021,3233,Air Conditioning and Heating Services,4
+2021,3234,Fire and Security Alarm Installation Services,3
+2021,3239,Other Building Installation Services,10
+2021,3241,Plastering and Ceiling Services,3
+2021,3242,Carpentry Services,1
+2021,3243,Tiling and Carpeting Services,1
+2021,3244,Painting and Decorating Services,2
+2021,3291,Landscape Construction Services,6
+2021,3292,Hire of Construction Machinery with Operator,1
+2021,3299,Other Construction Services n.e.c.,13
+2021,3312,Cereal Grain Wholesaling,1
+2021,3319,Other Agricultural Product Wholesaling,3
+2021,3321,Petroleum Product Wholesaling,2
+2021,3322,Metal and Mineral Wholesaling,4
+2021,3323,Industrial and Agricultural Chemical Product Wholesaling,9
+2021,3331,Timber Wholesaling,2
+2021,3332,Plumbing Good Wholesaling,3
+2021,3339,Other Hardware Good Wholesaling,8
+2021,3419,Other Specialised Industrial Machinery and Equipment Wholesaling,13
+2021,3491,Professional and Scientific Goods Wholesaling,12
+2021,3492,Computer and Computer Peripheral Wholesaling,3
+2021,3493,Telecommunication Goods Wholesaling,7
+2021,3494,Other Electrical and Electronic Good Wholesaling,29
+2021,3499,Other Machinery and Equipment Wholesaling n.e.c.,4
+2021,3501,Car Wholesaling,1
+2021,3502,Commercial Vehicle Wholesaling,1
+2021,3504,Motor Vehicle New Part Wholesaling,3
+2021,3505,Motor Vehicle Dismantling and Used Part Wholesaling,1
+2021,3602,"Meat, Poultry and Smallgoods Wholesaling",3
+2021,3603,Dairy Produce Wholesaling,9
+2021,3604,Fish and Seafood Wholesaling,18
+2021,3605,Fruit and Vegetable Wholesaling,6
+2021,3606,Liquor and Tobacco Product Wholesaling,10
+2021,3609,Other Grocery Wholesaling,20
+2021,3711,Textile Product Wholesaling,4
+2021,3712,Clothing and Footwear Wholesaling,16
+2021,3720,Pharmaceutical and Toiletry Goods Wholesaling,15
+2021,3731,Furniture and Floor Covering Wholesaling,7
+2021,3732,Jewellery and Watch Wholesaling,50
+2021,3733,Kitchen and Diningware Wholesaling,3
+2021,3734,Toy and Sporting Goods Wholesaling,4
+2021,3735,Book and Magazine Wholesaling,1
+2021,3736,Paper Product Wholesaling,5
+2021,3739,Other Goods Wholesaling n.e.c.,10
+2021,3800,Commission-Based Wholesaling,29
+2021,3911,Car Retailing,15
+2021,3912,Motor Cycle Retailing,6
+2021,3921,Motor Vehicle Parts Retailing,3
+2021,3922,Tyre Retailing,7
+2021,4000,Fuel Retailing,18
+2021,4110,Supermarket and Grocery Stores,94
+2021,4111,Convenience Store,95
+2021,4121,"Fresh Meat, Fish and Poultry Retailing",45
+2021,4122,Fruit and Vegetable Retailing,11
+2021,4123,Liquor Retailing,47
+2021,4129,Other Specialised Food Retailing,94
+2021,4211,Furniture Retailing,40
+2021,4212,Floor Coverings Retailing,2
+2021,4213,Houseware Retailing,36
+2021,4214,Manchester and Other Textile Goods Retailing,10
+2021,4221,"Electrical, Electronic and Gas Appliance Retailing",36
+2021,4222,Computer and Computer Peripheral Retailing,13
+2021,4229,Other Electrical and Electronic Goods Retailing,14
+2021,4231,Hardware and Building Supplies Retailing,6
+2021,4232,Garden Supplies Retailing,1
+2021,4241,Sport and Camping Equipment Retailing,40
+2021,4242,Entertainment Media Retailing,14
+2021,4243,Toy and Game Retailing,14
+2021,4244,Newspaper and Book Retailing,63
+2021,4245,Marine Equipment Retailing,3
+2021,4251,Clothing Retailing,248
+2021,4252,Footwear Retailing,88
+2021,4253,Watch and Jewellery Retailing,118
+2021,4254,Mens Clothing Retailing,59
+2021,4255,Womens Clothing Retailing,142
+2021,4256,Childrens Clothing Retailing,7
+2021,4257,Mens Footwear Retailing,3
+2021,4258,Womens Footwear Retailing,23
+2021,4259,Other Personal Accessory Retailing,69
+2021,4260,Department Stores,9
+2021,4271,"Pharmaceutical, Cosmetic and Toiletry Goods Retailing",116
+2021,4272,Stationery Goods Retailing,19
+2021,4273,Antique and Used Goods Retailing,23
+2021,4274,Flower Retailing,32
+2021,4279,Other Store-Based Retailing n.e.c.,139
+2021,4310,Non-Store Retailing,14
+2021,4320,Retail Commission-Based Buying and/or Selling,2
+2021,4400,Accommodation,336
+2021,4511,Cafes and Restaurants,1658
+2021,4512,Takeaway Food Services,685
+2021,4513,Catering Services,36
+2021,4520,"Pubs, Taverns and Bars",242
+2021,4530,Clubs (Hospitality),18
+2021,4610,Road Freight Transport,21
+2021,4621,Interurban and Rural Bus Transport,6
+2021,4622,Urban Bus Transport (Including Tramway),4
+2021,4623,Taxi and Other Road Transport,6
+2021,4710,Rail Freight Transport,10
+2021,4720,Rail Passenger Transport,18
+2021,4810,Water Freight Transport,18
+2021,4900,Air and Space Transport,11
+2021,5010,Scenic and Sightseeing Transport,14
+2021,5021,Pipeline Transport,2
+2021,5029,Other Transport n.e.c.,6
+2021,5101,Postal Services,26
+2021,5102,Courier Pick-up and Delivery Services,5
+2021,5211,Stevedoring Services,6
+2021,5212,Port and Water Transport Terminal Operations,13
+2021,5219,Other Water Transport Support Services,15
+2021,5220,Airport Operations and Other Air Transport Support Services,4
+2021,5291,Customs Agency Services,7
+2021,5292,Freight Forwarding Services,22
+2021,5299,Other Transport Support Services n.e.c.,15
+2021,5301,Grain Storage Services,1
+2021,5309,Other Warehousing and Storage Services,30
+2021,5411,Newspaper Publishing,7
+2021,5412,Magazine and Other Periodical Publishing,5
+2021,5413,Book Publishing,14
+2021,5419,"Other Publishing (except Software, Music and Internet)",2
+2021,5420,Software Publishing,20
+2021,5511,Motion Picture and Video Production,9
+2021,5512,Motion Picture and Video Distribution,1
+2021,5513,Motion Picture Exhibition,9
+2021,5514,Post-production Services and Other Motion Picture and Video Activities,2
+2021,5521,Music Publishing,2
+2021,5522,Music and Other Sound Recording Activities,10
+2021,5610,Radio Broadcasting,7
+2021,5621,Free-to-Air Television Broadcasting,6
+2021,5622,Cable and Other Subscription Broadcasting,3
+2021,5700,Internet Publishing and Broadcasting,4
+2021,5801,Wired Telecommunications Network Operation,30
+2021,5802,Other Telecommunications Network Operation,19
+2021,5809,Other Telecommunications Services,22
+2021,5910,Internet Service Providers and Web Search Portals,17
+2021,5921,Data Processing and Web Hosting Services,7
+2021,5922,Electronic Information Storage Services,5
+2021,6010,Libraries and Archives,14
+2021,6020,Other Information Services,2
+2021,6210,Central Banking,1
+2021,6221,Banking,98
+2021,6223,Credit Union Operation,5
+2021,6229,Other Depository Financial Intermediation,19
+2021,6230,Non-Depository Financing,16
+2021,6240,Financial Asset Investing,76
+2021,6310,Life Insurance,3
+2021,6321,Health Insurance,10
+2021,6322,General Insurance,56
+2021,6330,Superannuation Funds,27
+2021,6411,Financial Asset Broking Services,50
+2021,6419,Other Auxiliary Finance and Investment Services,425
+2021,6420,Auxiliary Insurance Services,27
+2021,6611,Passenger Car Rental and Hiring,15
+2021,6619,Other Motor Vehicle and Transport Equipment Rental and Hiring,1
+2021,6620,Farm Animals and Bloodstock Leasing,1
+2021,6631,Heavy Machinery and Scaffolding Rental and Hiring,2
+2021,6639,Other Goods and Equipment Rental and Hiring n.e.c.,24
+2021,6711,Residential Property Operators,13
+2021,6712,Non-Residential Property Operators,86
+2021,6720,Real Estate Services,261
+2021,6910,Scientific Research Services,52
+2021,6921,Architectural Services,203
+2021,6922,Surveying and Mapping Services,16
+2021,6923,Engineering Design and Engineering Consulting Services,175
+2021,6924,Other Specialised Design Services,81
+2021,6925,Scientific Testing and Analysis Services,15
+2021,6931,Legal Services,595
+2021,6932,Accounting Services,230
+2021,6940,Advertising Services,57
+2021,6950,Market Research and Statistical Services,22
+2021,6961,Corporate Head Office Management Services,8
+2021,6962,Management Advice and Other Consulting Services,323
+2021,6970,Veterinary Services,9
+2021,6991,Professional Photographic Services,22
+2021,6999,"Other Professional, Scientific and Technical Services n.e.c.",13
+2021,7000,Computer System Design and Related Services,478
+2021,7211,Employment Placement and Recruitment Services,185
+2021,7212,Labour Supply Services,4
+2021,7220,Travel Agency and Tour Arrangement Services,84
+2021,7291,Office Administrative Services,38
+2021,7292,Document Preparation Services,4
+2021,7293,Credit Reporting and Debt Collection Services,14
+2021,7294,Call Centre Operation,8
+2021,7299,Other Administrative Services n.e.c.,82
+2021,7311,Building and Other Industrial Cleaning Services,29
+2021,7313,Gardening Services,2
+2021,7320,Packaging Services,9
+2021,7510,Central Government Administration,52
+2021,7520,State Government Administration,96
+2021,7530,Local Government Administration,23
+2021,7540,Justice,20
+2021,7551,Domestic Government Representation,1
+2021,7552,Foreign Government Representation,25
+2021,7600,Defence,4
+2021,7711,Police Services,13
+2021,7712,Investigation and Security Services,23
+2021,7713,Fire Protection and Other Emergency Services,9
+2021,7714,Correctional and Detention Services,5
+2021,7719,Other Public Order and Safety Services,2
+2021,7720,Regulatory Services,9
+2021,8010,Pre-school Education,5
+2021,8021,Primary Education,9
+2021,8022,Secondary Education,14
+2021,8023,Combined Primary and Secondary Education,7
+2021,8101,Technical and Vocational Education and Training,211
+2021,8102,Higher Education,228
+2021,8211,Sports and Physical Recreation Instruction,27
+2021,8212,Arts Education,14
+2021,8219,"Adult, Community and Other Education n.e.c.",62
+2021,8220,Educational Support Services,44
+2021,8401,Hospitals (except Psychiatric Hospitals),25
+2021,8402,Psychiatric Hospitals,1
+2021,8511,General Practice Medical Services,59
+2021,8512,Specialist Medical Services,341
+2021,8520,Pathology and Diagnostic Imaging Services,40
+2021,8531,Dental Services,112
+2021,8532,Optometry and Optical Dispensing,33
+2021,8533,Physiotherapy Services,33
+2021,8534,Chiropractic and Osteopathic Services,22
+2021,8537,Alternative Health Services,23
+2021,8539,Other Allied Health Services,118
+2021,8591,Ambulance Services,2
+2021,8599,Other Health Care Services n.e.c.,36
+2021,8601,Aged Care Residential Services,11
+2021,8609,Other Residential Care Services,12
+2021,8710,Child Care Services,39
+2021,8790,Other Social Assistance Services,114
+2021,8910,Museum Operation,42
+2021,8921,Zoological and Botanical Gardens Operation,5
+2021,8922,Nature Reserves and Conservation Parks Operation,195
+2021,9001,Performing Arts Operation,30
+2021,9002,"Creative Artists, Musicians, Writers and Performers",57
+2021,9003,Performing Arts Venue Operation,27
+2021,9111,Health and Fitness Centres and Gymnasia Operation,77
+2021,9112,Sports and Physical Recreation Clubs and Sports Professionals,37
+2021,9113,"Sports and Physical Recreation Venues, Grounds and Facilities Operation",54
+2021,9114,Sport and Physical Recreation Administrative Service,15
+2021,9121,Horse and Dog Racing Administration and Track Operation,7
+2021,9129,Other Horse and Dog Racing Activities,7
+2021,9131,Amusement Parks and Centres Operation,20
+2021,9139,Amusement and Other Recreational Activities n.e.c.,17
+2021,9201,Casino Operation,3
+2021,9202,Lottery Operation,6
+2021,9209,Other Gambling Activities,21
+2021,9411,Automotive Electrical Services,12
+2021,9412,"Automotive Body, Paint and Interior Repair",24
+2021,9419,Other Automotive Repair and Maintenance,33
+2021,9422,Electronic (except Domestic Appliance) and Precision Equipment Repair and Maint,18
+2021,9429,Other Machinery and Equipment Repair and Maintenance,7
+2021,9491,Clothing and Footwear Repair,28
+2021,9499,Other Repair and Maintenance n.e.c.,15
+2021,9511,Hairdressing and Beauty Services,390
+2021,9520,"Funeral, Crematorium and Cemetery Services",5
+2021,9531,Laundry and Dry-Cleaning Services,31
+2021,9532,Photographic Film Processing,1
+2021,9533,Parking Services,147
+2021,9534,Brothel Keeping and Prostitution Services,8
+2021,9539,Other Personal Services n.e.c.,285
+2021,9540,Religious Services,91
+2021,9551,Business and Professional Association Services,106
+2021,9552,Labour Association Services,37
+2021,9559,Other Interest Group Services n.e.c.,191
+2022,0000,Vacant Space,5831
+2022,0111,Nursery Production (Under Cover),1
+2022,0131,Grape Growing,1
+2022,0142,Beef Cattle Farming (Specialised),1
+2022,0149,Other Grain Growing,1
+2022,0191,Horse Farming,1
+2022,0301,Forestry,2
+2022,0302,Logging,2
+2022,0419,Other Fishing,1
+2022,0510,Forestry Support Services,1
+2022,0529,Other Agriculture and Fishing Support Services,1
+2022,0600,Coal Mining,2
+2022,0700,Oil and Gas Extraction,1
+2022,0801,Iron Ore Mining,2
+2022,0802,Bauxite Mining,1
+2022,0804,Gold Ore Mining,4
+2022,0807,Silver-Lead-Zinc Ore Mining,2
+2022,0809,Other Metal Ore Mining,4
+2022,0919,Other Construction Material Mining,2
+2022,1011,Petroleum Exploration,5
+2022,1012,Mineral Exploration,3
+2022,1090,Other Mining Support Services,4
+2022,1111,Meat Processing,3
+2022,1113,Cured Meat and Smallgoods Manufacturing,1
+2022,1120,Seafood Processing,1
+2022,1131,Milk and Cream Processing,1
+2022,1133,Cheese and Other Dairy Product Manufacturing,2
+2022,1140,Fruit and Vegetable Processing,2
+2022,1161,Grain Mill Product Manufacturing,2
+2022,1162,"Cereal, Pasta and Baking Mix Manufacturing",2
+2022,1171,Bread Manufacturing (Factory based),1
+2022,1172,Cake and Pastry Manufacturing (Factory based),3
+2022,1174,Bakery Product Manufacturing (Non-factory based),29
+2022,1182,Confectionery Manufacturing,1
+2022,1191,"Potato, Corn and Other Crisp Manufacturing",1
+2022,1192,Prepared Animal and Bird Feed Manufacturing,2
+2022,1199,Other Food Product Manufacturing n.e.c.,14
+2022,1212,Beer Manufacturing,1
+2022,1214,Wine and Other Alcoholic Beverage Manufacturing,8
+2022,1220,Cigarette and Tobacco Product Manufacturing,1
+2022,1332,"Rope, Cordage and Twine Manufacturing",1
+2022,1333,Cut and Sewn Textile Product Manufacturing,5
+2022,1351,Clothing Manufacturing,39
+2022,1352,Footwear Manufacturing,3
+2022,1492,Wooden Structural Fitting and Component Manufacturing,1
+2022,1494,Reconstituted Wood Product Manufacturing,1
+2022,1499,Other Wood Product Manufacturing n.e.c.,1
+2022,1510,"Pulp, Paper and Paperboard Manufacturing",2
+2022,1611,Printing,48
+2022,1612,Printing Support Services,2
+2022,1620,Reproduction of Recorded Media,4
+2022,1701,Petroleum Refining and Petroleum Fuel Manufacturing,2
+2022,1812,Basic Organic Chemical Manufacturing,2
+2022,1813,Basic Inorganic Chemical Manufacturing,1
+2022,1831,Fertiliser Manufacturing,1
+2022,1841,Human Pharmaceutical and Medicinal Product Manufacturing,6
+2022,1852,Cosmetic and Toiletry Preparation Manufacturing,2
+2022,1899,Other Basic Chemical Product Manufacturing n.e.c.,1
+2022,1911,Polymer Film and Sheet Packaging Material Manufacturing,2
+2022,1912,Rigid and Semi-Rigid Polymer Product Manufacturing,1
+2022,1919,Other Polymer Product Manufacturing,1
+2022,2010,Glass and Glass Product Manufacturing,1
+2022,2031,Cement and Lime Manufacturing,2
+2022,2032,Plaster Product Manufacturing,2
+2022,2033,Ready-Mixed Concrete Manufacturing,7
+2022,2034,Concrete Product Manufacturing,2
+2022,2090,Other Non-Metallic Mineral Product Manufacturing,1
+2022,2110,Iron Smelting and Steel Manufacturing,2
+2022,2223,Architectural Aluminium Product Manufacturing,1
+2022,2229,Other Structural Metal Product Manufacturing,1
+2022,2240,Other Sheet Metal Product Manufacturing,1
+2022,2293,Metal Coating and Finishing,1
+2022,2299,Other Fabricated Metal Product Manufacturing n.e.c.,2
+2022,2312,Motor Vehicle Body and Trailer Manufacturing,1
+2022,2319,Other Motor Vehicle Parts Manufacturing,2
+2022,2392,Boatbuilding and Repair Services,2
+2022,2393,Railway Rolling Stock Manufacturing and Repair Services,4
+2022,2394,Aircraft Manufacturing and Repair Services,1
+2022,2411,"Photographic, Optical and Ophthalmic Equipment Manufacturing",3
+2022,2412,Medical and Surgical Equipment Manufacturing,18
+2022,2419,Other Professional and Scientific Equipment Manufacturing,10
+2022,2421,Computer and Electronic Office Equipment Manufacturing,5
+2022,2422,Communications Equipment Manufacturing,2
+2022,2429,Other Electronic Equipment Manufacturing,6
+2022,2432,Electric Lighting Equipment Manufacturing,2
+2022,2439,Other Electrical Equipment Manufacturing,2
+2022,2469,Other Specialised Machinery and Equipment Manufacturing,9
+2022,2491,Lifting and Material Handling Equipment Manufacturing,2
+2022,2511,Wooden Furniture and Upholstered Seat Manufacturing,3
+2022,2512,Metal Furniture Manufacturing,2
+2022,2519,Other Furniture Manufacturing,1
+2022,2591,Jewellery and Silverware Manufacturing,112
+2022,2592,"Toy, Sporting and Recreational Product Manufacturing",1
+2022,2599,Other Manufacturing n.e.c.,2
+2022,2619,Other Electricity Generation,17
+2022,2620,Electricity Transmission,126
+2022,2630,Electricity Distribution,27
+2022,2640,On Selling Electricity and Electricity Market Operation,17
+2022,2700,Gas Supply,3
+2022,2811,Water Supply,2
+2022,2812,Sewerage and Drainage Services,5
+2022,2911,Solid Waste Collection Services,5
+2022,2919,Other Waste Collection Services,1
+2022,2922,Waste Remediation and Materials Recovery Services,2
+2022,3011,House Construction,31
+2022,3019,Other Residential Building Construction,67
+2022,3020,Non-Residential Building Construction,62
+2022,3101,Road and Bridge Construction,6
+2022,3109,Other Heavy and Civil Engineering Construction,20
+2022,3211,Land Development and Subdivision,31
+2022,3212,Site Preparation Services,1
+2022,3221,Concreting Services,5
+2022,3224,Structural Steel Erection Services,2
+2022,3231,Plumbing Services,8
+2022,3232,Electrical Services,24
+2022,3233,Air Conditioning and Heating Services,5
+2022,3234,Fire and Security Alarm Installation Services,5
+2022,3239,Other Building Installation Services,11
+2022,3241,Plastering and Ceiling Services,2
+2022,3242,Carpentry Services,1
+2022,3243,Tiling and Carpeting Services,1
+2022,3244,Painting and Decorating Services,1
+2022,3245,Glazing Services,1
+2022,3291,Landscape Construction Services,6
+2022,3292,Hire of Construction Machinery with Operator,2
+2022,3299,Other Construction Services n.e.c.,14
+2022,3312,Cereal Grain Wholesaling,1
+2022,3319,Other Agricultural Product Wholesaling,2
+2022,3321,Petroleum Product Wholesaling,2
+2022,3322,Metal and Mineral Wholesaling,3
+2022,3323,Industrial and Agricultural Chemical Product Wholesaling,9
+2022,3331,Timber Wholesaling,2
+2022,3332,Plumbing Good Wholesaling,4
+2022,3339,Other Hardware Good Wholesaling,6
+2022,3419,Other Specialised Industrial Machinery and Equipment Wholesaling,13
+2022,3491,Professional and Scientific Goods Wholesaling,12
+2022,3492,Computer and Computer Peripheral Wholesaling,4
+2022,3493,Telecommunication Goods Wholesaling,10
+2022,3494,Other Electrical and Electronic Good Wholesaling,29
+2022,3499,Other Machinery and Equipment Wholesaling n.e.c.,4
+2022,3501,Car Wholesaling,1
+2022,3502,Commercial Vehicle Wholesaling,1
+2022,3504,Motor Vehicle New Part Wholesaling,3
+2022,3505,Motor Vehicle Dismantling and Used Part Wholesaling,1
+2022,3602,"Meat, Poultry and Smallgoods Wholesaling",2
+2022,3603,Dairy Produce Wholesaling,6
+2022,3604,Fish and Seafood Wholesaling,18
+2022,3605,Fruit and Vegetable Wholesaling,4
+2022,3606,Liquor and Tobacco Product Wholesaling,9
+2022,3609,Other Grocery Wholesaling,20
+2022,3711,Textile Product Wholesaling,4
+2022,3712,Clothing and Footwear Wholesaling,9
+2022,3720,Pharmaceutical and Toiletry Goods Wholesaling,18
+2022,3731,Furniture and Floor Covering Wholesaling,5
+2022,3732,Jewellery and Watch Wholesaling,47
+2022,3733,Kitchen and Diningware Wholesaling,3
+2022,3734,Toy and Sporting Goods Wholesaling,3
+2022,3735,Book and Magazine Wholesaling,1
+2022,3736,Paper Product Wholesaling,5
+2022,3739,Other Goods Wholesaling n.e.c.,10
+2022,3800,Commission-Based Wholesaling,28
+2022,3911,Car Retailing,15
+2022,3912,Motor Cycle Retailing,6
+2022,3921,Motor Vehicle Parts Retailing,2
+2022,3922,Tyre Retailing,8
+2022,4000,Fuel Retailing,18
+2022,4110,Supermarket and Grocery Stores,102
+2022,4111,Convenience Store,89
+2022,4121,"Fresh Meat, Fish and Poultry Retailing",45
+2022,4122,Fruit and Vegetable Retailing,9
+2022,4123,Liquor Retailing,51
+2022,4129,Other Specialised Food Retailing,90
+2022,4211,Furniture Retailing,41
+2022,4212,Floor Coverings Retailing,3
+2022,4213,Houseware Retailing,29
+2022,4214,Manchester and Other Textile Goods Retailing,11
+2022,4221,"Electrical, Electronic and Gas Appliance Retailing",22
+2022,4222,Computer and Computer Peripheral Retailing,17
+2022,4229,Other Electrical and Electronic Goods Retailing,16
+2022,4231,Hardware and Building Supplies Retailing,5
+2022,4232,Garden Supplies Retailing,2
+2022,4241,Sport and Camping Equipment Retailing,44
+2022,4242,Entertainment Media Retailing,10
+2022,4243,Toy and Game Retailing,16
+2022,4244,Newspaper and Book Retailing,51
+2022,4245,Marine Equipment Retailing,3
+2022,4251,Clothing Retailing,255
+2022,4252,Footwear Retailing,75
+2022,4253,Watch and Jewellery Retailing,134
+2022,4254,Mens Clothing Retailing,57
+2022,4255,Womens Clothing Retailing,131
+2022,4256,Childrens Clothing Retailing,8
+2022,4257,Mens Footwear Retailing,4
+2022,4258,Womens Footwear Retailing,21
+2022,4259,Other Personal Accessory Retailing,68
+2022,4260,Department Stores,11
+2022,4271,"Pharmaceutical, Cosmetic and Toiletry Goods Retailing",107
+2022,4272,Stationery Goods Retailing,20
+2022,4273,Antique and Used Goods Retailing,21
+2022,4274,Flower Retailing,30
+2022,4279,Other Store-Based Retailing n.e.c.,127
+2022,4310,Non-Store Retailing,18
+2022,4320,Retail Commission-Based Buying and/or Selling,1
+2022,4400,Accommodation,326
+2022,4511,Cafes and Restaurants,1583
+2022,4512,Takeaway Food Services,617
+2022,4513,Catering Services,34
+2022,4520,"Pubs, Taverns and Bars",253
+2022,4530,Clubs (Hospitality),17
+2022,4610,Road Freight Transport,22
+2022,4621,Interurban and Rural Bus Transport,7
+2022,4622,Urban Bus Transport (Including Tramway),4
+2022,4623,Taxi and Other Road Transport,5
+2022,4710,Rail Freight Transport,11
+2022,4720,Rail Passenger Transport,19
+2022,4810,Water Freight Transport,17
+2022,4900,Air and Space Transport,11
+2022,5010,Scenic and Sightseeing Transport,12
+2022,5021,Pipeline Transport,2
+2022,5029,Other Transport n.e.c.,6
+2022,5101,Postal Services,22
+2022,5102,Courier Pick-up and Delivery Services,5
+2022,5211,Stevedoring Services,6
+2022,5212,Port and Water Transport Terminal Operations,15
+2022,5219,Other Water Transport Support Services,14
+2022,5220,Airport Operations and Other Air Transport Support Services,2
+2022,5291,Customs Agency Services,6
+2022,5292,Freight Forwarding Services,16
+2022,5299,Other Transport Support Services n.e.c.,12
+2022,5301,Grain Storage Services,1
+2022,5309,Other Warehousing and Storage Services,31
+2022,5411,Newspaper Publishing,7
+2022,5412,Magazine and Other Periodical Publishing,3
+2022,5413,Book Publishing,12
+2022,5419,"Other Publishing (except Software, Music and Internet)",2
+2022,5420,Software Publishing,22
+2022,5511,Motion Picture and Video Production,8
+2022,5512,Motion Picture and Video Distribution,1
+2022,5513,Motion Picture Exhibition,8
+2022,5514,Post-production Services and Other Motion Picture and Video Activities,1
+2022,5521,Music Publishing,2
+2022,5522,Music and Other Sound Recording Activities,10
+2022,5610,Radio Broadcasting,7
+2022,5621,Free-to-Air Television Broadcasting,6
+2022,5622,Cable and Other Subscription Broadcasting,3
+2022,5700,Internet Publishing and Broadcasting,5
+2022,5801,Wired Telecommunications Network Operation,28
+2022,5802,Other Telecommunications Network Operation,15
+2022,5809,Other Telecommunications Services,20
+2022,5910,Internet Service Providers and Web Search Portals,12
+2022,5921,Data Processing and Web Hosting Services,9
+2022,5922,Electronic Information Storage Services,5
+2022,6010,Libraries and Archives,15
+2022,6020,Other Information Services,2
+2022,6221,Banking,89
+2022,6223,Credit Union Operation,5
+2022,6229,Other Depository Financial Intermediation,17
+2022,6230,Non-Depository Financing,15
+2022,6240,Financial Asset Investing,80
+2022,6310,Life Insurance,4
+2022,6321,Health Insurance,9
+2022,6322,General Insurance,58
+2022,6330,Superannuation Funds,29
+2022,6411,Financial Asset Broking Services,41
+2022,6419,Other Auxiliary Finance and Investment Services,371
+2022,6420,Auxiliary Insurance Services,31
+2022,6611,Passenger Car Rental and Hiring,13
+2022,6619,Other Motor Vehicle and Transport Equipment Rental and Hiring,1
+2022,6620,Farm Animals and Bloodstock Leasing,1
+2022,6631,Heavy Machinery and Scaffolding Rental and Hiring,3
+2022,6632,Video and Other Electronic Media Rental,1
+2022,6639,Other Goods and Equipment Rental and Hiring n.e.c.,22
+2022,6711,Residential Property Operators,13
+2022,6712,Non-Residential Property Operators,83
+2022,6720,Real Estate Services,242
+2022,6910,Scientific Research Services,48
+2022,6921,Architectural Services,193
+2022,6922,Surveying and Mapping Services,15
+2022,6923,Engineering Design and Engineering Consulting Services,172
+2022,6924,Other Specialised Design Services,65
+2022,6925,Scientific Testing and Analysis Services,15
+2022,6931,Legal Services,592
+2022,6932,Accounting Services,219
+2022,6940,Advertising Services,58
+2022,6950,Market Research and Statistical Services,19
+2022,6961,Corporate Head Office Management Services,7
+2022,6962,Management Advice and Other Consulting Services,320
+2022,6970,Veterinary Services,9
+2022,6991,Professional Photographic Services,18
+2022,6999,"Other Professional, Scientific and Technical Services n.e.c.",13
+2022,7000,Computer System Design and Related Services,395
+2022,7211,Employment Placement and Recruitment Services,163
+2022,7212,Labour Supply Services,3
+2022,7220,Travel Agency and Tour Arrangement Services,49
+2022,7291,Office Administrative Services,40
+2022,7292,Document Preparation Services,3
+2022,7293,Credit Reporting and Debt Collection Services,10
+2022,7294,Call Centre Operation,6
+2022,7299,Other Administrative Services n.e.c.,78
+2022,7311,Building and Other Industrial Cleaning Services,29
+2022,7313,Gardening Services,2
+2022,7320,Packaging Services,9
+2022,7510,Central Government Administration,56
+2022,7520,State Government Administration,107
+2022,7530,Local Government Administration,23
+2022,7540,Justice,18
+2022,7552,Foreign Government Representation,22
+2022,7600,Defence,3
+2022,7711,Police Services,12
+2022,7712,Investigation and Security Services,22
+2022,7713,Fire Protection and Other Emergency Services,8
+2022,7714,Correctional and Detention Services,5
+2022,7719,Other Public Order and Safety Services,3
+2022,7720,Regulatory Services,7
+2022,8010,Pre-school Education,6
+2022,8021,Primary Education,9
+2022,8022,Secondary Education,14
+2022,8023,Combined Primary and Secondary Education,7
+2022,8101,Technical and Vocational Education and Training,221
+2022,8102,Higher Education,203
+2022,8211,Sports and Physical Recreation Instruction,22
+2022,8212,Arts Education,15
+2022,8219,"Adult, Community and Other Education n.e.c.",64
+2022,8220,Educational Support Services,36
+2022,8401,Hospitals (except Psychiatric Hospitals),25
+2022,8511,General Practice Medical Services,61
+2022,8512,Specialist Medical Services,334
+2022,8520,Pathology and Diagnostic Imaging Services,38
+2022,8531,Dental Services,107
+2022,8532,Optometry and Optical Dispensing,35
+2022,8533,Physiotherapy Services,28
+2022,8534,Chiropractic and Osteopathic Services,16
+2022,8537,Alternative Health Services,23
+2022,8539,Other Allied Health Services,125
+2022,8591,Ambulance Services,2
+2022,8599,Other Health Care Services n.e.c.,31
+2022,8601,Aged Care Residential Services,11
+2022,8609,Other Residential Care Services,11
+2022,8710,Child Care Services,40
+2022,8790,Other Social Assistance Services,104
+2022,8910,Museum Operation,44
+2022,8921,Zoological and Botanical Gardens Operation,5
+2022,8922,Nature Reserves and Conservation Parks Operation,197
+2022,9001,Performing Arts Operation,28
+2022,9002,"Creative Artists, Musicians, Writers and Performers",46
+2022,9003,Performing Arts Venue Operation,26
+2022,9111,Health and Fitness Centres and Gymnasia Operation,77
+2022,9112,Sports and Physical Recreation Clubs and Sports Professionals,37
+2022,9113,"Sports and Physical Recreation Venues, Grounds and Facilities Operation",54
+2022,9114,Sport and Physical Recreation Administrative Service,12
+2022,9121,Horse and Dog Racing Administration and Track Operation,7
+2022,9129,Other Horse and Dog Racing Activities,7
+2022,9131,Amusement Parks and Centres Operation,19
+2022,9139,Amusement and Other Recreational Activities n.e.c.,21
+2022,9201,Casino Operation,3
+2022,9202,Lottery Operation,6
+2022,9209,Other Gambling Activities,21
+2022,9411,Automotive Electrical Services,11
+2022,9412,"Automotive Body, Paint and Interior Repair",23
+2022,9419,Other Automotive Repair and Maintenance,31
+2022,9422,Electronic (except Domestic Appliance) and Precision Equipment Repair and Maint,16
+2022,9429,Other Machinery and Equipment Repair and Maintenance,8
+2022,9491,Clothing and Footwear Repair,27
+2022,9499,Other Repair and Maintenance n.e.c.,17
+2022,9511,Hairdressing and Beauty Services,361
+2022,9520,"Funeral, Crematorium and Cemetery Services",6
+2022,9531,Laundry and Dry-Cleaning Services,32
+2022,9532,Photographic Film Processing,2
+2022,9533,Parking Services,147
+2022,9534,Brothel Keeping and Prostitution Services,8
+2022,9539,Other Personal Services n.e.c.,251
+2022,9540,Religious Services,91
+2022,9551,Business and Professional Association Services,94
+2022,9552,Labour Association Services,33
+2022,9559,Other Interest Group Services n.e.c.,170
+2023,0000,Vacant Space,5573
+2023,0131,Grape Growing,1
+2023,0142,Beef Cattle Farming (Specialised),1
+2023,0149,Other Grain Growing,1
+2023,0191,Horse Farming,1
+2023,0301,Forestry,2
+2023,0302,Logging,2
+2023,0419,Other Fishing,1
+2023,0510,Forestry Support Services,1
+2023,0529,Other Agriculture and Fishing Support Services,1
+2023,0600,Coal Mining,1
+2023,0700,Oil and Gas Extraction,1
+2023,0801,Iron Ore Mining,2
+2023,0802,Bauxite Mining,1
+2023,0804,Gold Ore Mining,4
+2023,0807,Silver-Lead-Zinc Ore Mining,2
+2023,0809,Other Metal Ore Mining,4
+2023,0919,Other Construction Material Mining,2
+2023,1011,Petroleum Exploration,5
+2023,1012,Mineral Exploration,3
+2023,1090,Other Mining Support Services,4
+2023,1111,Meat Processing,3
+2023,1113,Cured Meat and Smallgoods Manufacturing,1
+2023,1120,Seafood Processing,1
+2023,1131,Milk and Cream Processing,1
+2023,1133,Cheese and Other Dairy Product Manufacturing,2
+2023,1140,Fruit and Vegetable Processing,2
+2023,1161,Grain Mill Product Manufacturing,2
+2023,1162,"Cereal, Pasta and Baking Mix Manufacturing",2
+2023,1171,Bread Manufacturing (Factory based),1
+2023,1172,Cake and Pastry Manufacturing (Factory based),4
+2023,1173,Biscuit Manufacturing (Factory based),1
+2023,1174,Bakery Product Manufacturing (Non-factory based),31
+2023,1182,Confectionery Manufacturing,1
+2023,1191,"Potato, Corn and Other Crisp Manufacturing",1
+2023,1192,Prepared Animal and Bird Feed Manufacturing,3
+2023,1199,Other Food Product Manufacturing n.e.c.,14
+2023,1211,"Soft Drink, Cordial and Syrup Manufacturing",2
+2023,1214,Wine and Other Alcoholic Beverage Manufacturing,8
+2023,1220,Cigarette and Tobacco Product Manufacturing,1
+2023,1320,"Leather Tanning, Fur Dressing and Leather Product Manufacturing",1
+2023,1332,"Rope, Cordage and Twine Manufacturing",1
+2023,1333,Cut and Sewn Textile Product Manufacturing,5
+2023,1340,Knitted Product Manufacturing,1
+2023,1351,Clothing Manufacturing,39
+2023,1352,Footwear Manufacturing,3
+2023,1492,Wooden Structural Fitting and Component Manufacturing,1
+2023,1494,Reconstituted Wood Product Manufacturing,1
+2023,1499,Other Wood Product Manufacturing n.e.c.,2
+2023,1510,"Pulp, Paper and Paperboard Manufacturing",2
+2023,1611,Printing,45
+2023,1612,Printing Support Services,2
+2023,1620,Reproduction of Recorded Media,5
+2023,1701,Petroleum Refining and Petroleum Fuel Manufacturing,2
+2023,1812,Basic Organic Chemical Manufacturing,2
+2023,1813,Basic Inorganic Chemical Manufacturing,1
+2023,1831,Fertiliser Manufacturing,1
+2023,1841,Human Pharmaceutical and Medicinal Product Manufacturing,5
+2023,1842,Veterinary Pharmaceutical and Medicinal Product Manufacturing,1
+2023,1852,Cosmetic and Toiletry Preparation Manufacturing,2
+2023,1899,Other Basic Chemical Product Manufacturing n.e.c.,1
+2023,1911,Polymer Film and Sheet Packaging Material Manufacturing,2
+2023,1912,Rigid and Semi-Rigid Polymer Product Manufacturing,1
+2023,1919,Other Polymer Product Manufacturing,1
+2023,2010,Glass and Glass Product Manufacturing,1
+2023,2029,Other Ceramic Product Manufacturing,1
+2023,2031,Cement and Lime Manufacturing,2
+2023,2032,Plaster Product Manufacturing,3
+2023,2033,Ready-Mixed Concrete Manufacturing,8
+2023,2034,Concrete Product Manufacturing,2
+2023,2090,Other Non-Metallic Mineral Product Manufacturing,1
+2023,2110,Iron Smelting and Steel Manufacturing,2
+2023,2223,Architectural Aluminium Product Manufacturing,1
+2023,2229,Other Structural Metal Product Manufacturing,1
+2023,2293,Metal Coating and Finishing,1
+2023,2299,Other Fabricated Metal Product Manufacturing n.e.c.,2
+2023,2311,Motor Vehicle Manufacturing,1
+2023,2312,Motor Vehicle Body and Trailer Manufacturing,1
+2023,2319,Other Motor Vehicle Parts Manufacturing,2
+2023,2392,Boatbuilding and Repair Services,2
+2023,2393,Railway Rolling Stock Manufacturing and Repair Services,4
+2023,2394,Aircraft Manufacturing and Repair Services,1
+2023,2411,"Photographic, Optical and Ophthalmic Equipment Manufacturing",4
+2023,2412,Medical and Surgical Equipment Manufacturing,20
+2023,2419,Other Professional and Scientific Equipment Manufacturing,10
+2023,2421,Computer and Electronic Office Equipment Manufacturing,5
+2023,2422,Communications Equipment Manufacturing,1
+2023,2429,Other Electronic Equipment Manufacturing,6
+2023,2432,Electric Lighting Equipment Manufacturing,1
+2023,2439,Other Electrical Equipment Manufacturing,4
+2023,2461,Agricultural Machinery and Equipment Manufacturing,2
+2023,2469,Other Specialised Machinery and Equipment Manufacturing,8
+2023,2491,Lifting and Material Handling Equipment Manufacturing,1
+2023,2511,Wooden Furniture and Upholstered Seat Manufacturing,2
+2023,2512,Metal Furniture Manufacturing,2
+2023,2519,Other Furniture Manufacturing,2
+2023,2591,Jewellery and Silverware Manufacturing,112
+2023,2592,"Toy, Sporting and Recreational Product Manufacturing",1
+2023,2599,Other Manufacturing n.e.c.,3
+2023,2611,Fossil Fuel Electricity Generation,1
+2023,2619,Other Electricity Generation,21
+2023,2620,Electricity Transmission,126
+2023,2630,Electricity Distribution,26
+2023,2640,On Selling Electricity and Electricity Market Operation,17
+2023,2700,Gas Supply,3
+2023,2811,Water Supply,3
+2023,2812,Sewerage and Drainage Services,6
+2023,2911,Solid Waste Collection Services,6
+2023,2921,Waste Treatment and Disposal Services,1
+2023,2922,Waste Remediation and Materials Recovery Services,4
+2023,3011,House Construction,35
+2023,3019,Other Residential Building Construction,61
+2023,3020,Non-Residential Building Construction,67
+2023,3101,Road and Bridge Construction,6
+2023,3109,Other Heavy and Civil Engineering Construction,26
+2023,3211,Land Development and Subdivision,33
+2023,3221,Concreting Services,6
+2023,3224,Structural Steel Erection Services,2
+2023,3231,Plumbing Services,9
+2023,3232,Electrical Services,30
+2023,3233,Air Conditioning and Heating Services,6
+2023,3234,Fire and Security Alarm Installation Services,6
+2023,3239,Other Building Installation Services,15
+2023,3241,Plastering and Ceiling Services,4
+2023,3242,Carpentry Services,3
+2023,3243,Tiling and Carpeting Services,1
+2023,3244,Painting and Decorating Services,2
+2023,3245,Glazing Services,2
+2023,3291,Landscape Construction Services,4
+2023,3292,Hire of Construction Machinery with Operator,4
+2023,3299,Other Construction Services n.e.c.,15
+2023,3312,Cereal Grain Wholesaling,1
+2023,3319,Other Agricultural Product Wholesaling,3
+2023,3321,Petroleum Product Wholesaling,2
+2023,3322,Metal and Mineral Wholesaling,4
+2023,3323,Industrial and Agricultural Chemical Product Wholesaling,9
+2023,3331,Timber Wholesaling,2
+2023,3332,Plumbing Good Wholesaling,5
+2023,3339,Other Hardware Good Wholesaling,5
+2023,3419,Other Specialised Industrial Machinery and Equipment Wholesaling,13
+2023,3491,Professional and Scientific Goods Wholesaling,11
+2023,3492,Computer and Computer Peripheral Wholesaling,4
+2023,3493,Telecommunication Goods Wholesaling,10
+2023,3494,Other Electrical and Electronic Good Wholesaling,29
+2023,3499,Other Machinery and Equipment Wholesaling n.e.c.,3
+2023,3501,Car Wholesaling,2
+2023,3502,Commercial Vehicle Wholesaling,1
+2023,3504,Motor Vehicle New Part Wholesaling,3
+2023,3602,"Meat, Poultry and Smallgoods Wholesaling",2
+2023,3603,Dairy Produce Wholesaling,6
+2023,3604,Fish and Seafood Wholesaling,18
+2023,3605,Fruit and Vegetable Wholesaling,5
+2023,3606,Liquor and Tobacco Product Wholesaling,8
+2023,3609,Other Grocery Wholesaling,20
+2023,3711,Textile Product Wholesaling,5
+2023,3712,Clothing and Footwear Wholesaling,15
+2023,3720,Pharmaceutical and Toiletry Goods Wholesaling,21
+2023,3731,Furniture and Floor Covering Wholesaling,6
+2023,3732,Jewellery and Watch Wholesaling,48
+2023,3733,Kitchen and Diningware Wholesaling,3
+2023,3734,Toy and Sporting Goods Wholesaling,5
+2023,3735,Book and Magazine Wholesaling,1
+2023,3736,Paper Product Wholesaling,3
+2023,3739,Other Goods Wholesaling n.e.c.,11
+2023,3800,Commission-Based Wholesaling,24
+2023,3911,Car Retailing,13
+2023,3912,Motor Cycle Retailing,8
+2023,3921,Motor Vehicle Parts Retailing,2
+2023,3922,Tyre Retailing,6
+2023,4000,Fuel Retailing,18
+2023,4110,Supermarket and Grocery Stores,104
+2023,4111,Convenience Store,94
+2023,4121,"Fresh Meat, Fish and Poultry Retailing",43
+2023,4122,Fruit and Vegetable Retailing,10
+2023,4123,Liquor Retailing,55
+2023,4129,Other Specialised Food Retailing,88
+2023,4211,Furniture Retailing,42
+2023,4212,Floor Coverings Retailing,4
+2023,4213,Houseware Retailing,31
+2023,4214,Manchester and Other Textile Goods Retailing,10
+2023,4221,"Electrical, Electronic and Gas Appliance Retailing",22
+2023,4222,Computer and Computer Peripheral Retailing,16
+2023,4229,Other Electrical and Electronic Goods Retailing,17
+2023,4231,Hardware and Building Supplies Retailing,6
+2023,4232,Garden Supplies Retailing,4
+2023,4241,Sport and Camping Equipment Retailing,45
+2023,4242,Entertainment Media Retailing,9
+2023,4243,Toy and Game Retailing,16
+2023,4244,Newspaper and Book Retailing,50
+2023,4245,Marine Equipment Retailing,4
+2023,4251,Clothing Retailing,260
+2023,4252,Footwear Retailing,76
+2023,4253,Watch and Jewellery Retailing,133
+2023,4254,Mens Clothing Retailing,56
+2023,4255,Womens Clothing Retailing,139
+2023,4256,Childrens Clothing Retailing,8
+2023,4257,Mens Footwear Retailing,4
+2023,4258,Womens Footwear Retailing,20
+2023,4259,Other Personal Accessory Retailing,66
+2023,4260,Department Stores,10
+2023,4271,"Pharmaceutical, Cosmetic and Toiletry Goods Retailing",108
+2023,4272,Stationery Goods Retailing,21
+2023,4273,Antique and Used Goods Retailing,23
+2023,4274,Flower Retailing,31
+2023,4279,Other Store-Based Retailing n.e.c.,140
+2023,4310,Non-Store Retailing,21
+2023,4320,Retail Commission-Based Buying and/or Selling,1
+2023,4400,Accommodation,327
+2023,4511,Cafes and Restaurants,1600
+2023,4512,Takeaway Food Services,624
+2023,4513,Catering Services,36
+2023,4520,"Pubs, Taverns and Bars",257
+2023,4530,Clubs (Hospitality),16
+2023,4610,Road Freight Transport,25
+2023,4621,Interurban and Rural Bus Transport,6
+2023,4622,Urban Bus Transport (Including Tramway),4
+2023,4623,Taxi and Other Road Transport,5
+2023,4710,Rail Freight Transport,12
+2023,4720,Rail Passenger Transport,17
+2023,4810,Water Freight Transport,16
+2023,4820,Water Passenger Transport,1
+2023,4900,Air and Space Transport,11
+2023,5010,Scenic and Sightseeing Transport,11
+2023,5021,Pipeline Transport,1
+2023,5029,Other Transport n.e.c.,6
+2023,5101,Postal Services,24
+2023,5102,Courier Pick-up and Delivery Services,5
+2023,5211,Stevedoring Services,8
+2023,5212,Port and Water Transport Terminal Operations,12
+2023,5219,Other Water Transport Support Services,17
+2023,5220,Airport Operations and Other Air Transport Support Services,2
+2023,5291,Customs Agency Services,6
+2023,5292,Freight Forwarding Services,18
+2023,5299,Other Transport Support Services n.e.c.,12
+2023,5301,Grain Storage Services,1
+2023,5309,Other Warehousing and Storage Services,29
+2023,5411,Newspaper Publishing,6
+2023,5412,Magazine and Other Periodical Publishing,3
+2023,5413,Book Publishing,11
+2023,5419,"Other Publishing (except Software, Music and Internet)",2
+2023,5420,Software Publishing,25
+2023,5511,Motion Picture and Video Production,7
+2023,5513,Motion Picture Exhibition,8
+2023,5514,Post-production Services and Other Motion Picture and Video Activities,1
+2023,5521,Music Publishing,2
+2023,5522,Music and Other Sound Recording Activities,9
+2023,5610,Radio Broadcasting,7
+2023,5621,Free-to-Air Television Broadcasting,5
+2023,5622,Cable and Other Subscription Broadcasting,3
+2023,5700,Internet Publishing and Broadcasting,6
+2023,5801,Wired Telecommunications Network Operation,27
+2023,5802,Other Telecommunications Network Operation,18
+2023,5809,Other Telecommunications Services,18
+2023,5910,Internet Service Providers and Web Search Portals,13
+2023,5921,Data Processing and Web Hosting Services,10
+2023,5922,Electronic Information Storage Services,4
+2023,6010,Libraries and Archives,15
+2023,6020,Other Information Services,2
+2023,6221,Banking,84
+2023,6223,Credit Union Operation,5
+2023,6229,Other Depository Financial Intermediation,17
+2023,6230,Non-Depository Financing,15
+2023,6240,Financial Asset Investing,76
+2023,6310,Life Insurance,4
+2023,6321,Health Insurance,9
+2023,6322,General Insurance,57
+2023,6330,Superannuation Funds,31
+2023,6411,Financial Asset Broking Services,40
+2023,6419,Other Auxiliary Finance and Investment Services,367
+2023,6420,Auxiliary Insurance Services,30
+2023,6611,Passenger Car Rental and Hiring,10
+2023,6619,Other Motor Vehicle and Transport Equipment Rental and Hiring,2
+2023,6620,Farm Animals and Bloodstock Leasing,1
+2023,6631,Heavy Machinery and Scaffolding Rental and Hiring,2
+2023,6632,Video and Other Electronic Media Rental,1
+2023,6639,Other Goods and Equipment Rental and Hiring n.e.c.,25
+2023,6711,Residential Property Operators,12
+2023,6712,Non-Residential Property Operators,100
+2023,6720,Real Estate Services,253
+2023,6910,Scientific Research Services,45
+2023,6921,Architectural Services,194
+2023,6922,Surveying and Mapping Services,17
+2023,6923,Engineering Design and Engineering Consulting Services,179
+2023,6924,Other Specialised Design Services,63
+2023,6925,Scientific Testing and Analysis Services,16
+2023,6931,Legal Services,600
+2023,6932,Accounting Services,224
+2023,6940,Advertising Services,53
+2023,6950,Market Research and Statistical Services,16
+2023,6961,Corporate Head Office Management Services,6
+2023,6962,Management Advice and Other Consulting Services,330
+2023,6970,Veterinary Services,9
+2023,6991,Professional Photographic Services,21
+2023,6999,"Other Professional, Scientific and Technical Services n.e.c.",15
+2023,7000,Computer System Design and Related Services,391
+2023,7211,Employment Placement and Recruitment Services,158
+2023,7212,Labour Supply Services,4
+2023,7220,Travel Agency and Tour Arrangement Services,45
+2023,7291,Office Administrative Services,36
+2023,7292,Document Preparation Services,3
+2023,7293,Credit Reporting and Debt Collection Services,10
+2023,7294,Call Centre Operation,5
+2023,7299,Other Administrative Services n.e.c.,80
+2023,7311,Building and Other Industrial Cleaning Services,28
+2023,7313,Gardening Services,2
+2023,7320,Packaging Services,9
+2023,7510,Central Government Administration,52
+2023,7520,State Government Administration,104
+2023,7530,Local Government Administration,23
+2023,7540,Justice,18
+2023,7552,Foreign Government Representation,23
+2023,7600,Defence,4
+2023,7711,Police Services,11
+2023,7712,Investigation and Security Services,25
+2023,7713,Fire Protection and Other Emergency Services,8
+2023,7714,Correctional and Detention Services,5
+2023,7719,Other Public Order and Safety Services,3
+2023,7720,Regulatory Services,7
+2023,8010,Pre-school Education,7
+2023,8021,Primary Education,10
+2023,8022,Secondary Education,14
+2023,8023,Combined Primary and Secondary Education,8
+2023,8101,Technical and Vocational Education and Training,225
+2023,8102,Higher Education,203
+2023,8211,Sports and Physical Recreation Instruction,25
+2023,8212,Arts Education,18
+2023,8219,"Adult, Community and Other Education n.e.c.",70
+2023,8220,Educational Support Services,33
+2023,8401,Hospitals (except Psychiatric Hospitals),25
+2023,8511,General Practice Medical Services,62
+2023,8512,Specialist Medical Services,361
+2023,8520,Pathology and Diagnostic Imaging Services,39
+2023,8531,Dental Services,112
+2023,8532,Optometry and Optical Dispensing,34
+2023,8533,Physiotherapy Services,30
+2023,8534,Chiropractic and Osteopathic Services,17
+2023,8537,Alternative Health Services,19
+2023,8539,Other Allied Health Services,154
+2023,8591,Ambulance Services,3
+2023,8599,Other Health Care Services n.e.c.,30
+2023,8601,Aged Care Residential Services,11
+2023,8609,Other Residential Care Services,9
+2023,8710,Child Care Services,41
+2023,8790,Other Social Assistance Services,110
+2023,8910,Museum Operation,44
+2023,8921,Zoological and Botanical Gardens Operation,5
+2023,8922,Nature Reserves and Conservation Parks Operation,196
+2023,9001,Performing Arts Operation,28
+2023,9002,"Creative Artists, Musicians, Writers and Performers",51
+2023,9003,Performing Arts Venue Operation,26
+2023,9111,Health and Fitness Centres and Gymnasia Operation,81
+2023,9112,Sports and Physical Recreation Clubs and Sports Professionals,36
+2023,9113,"Sports and Physical Recreation Venues, Grounds and Facilities Operation",54
+2023,9114,Sport and Physical Recreation Administrative Service,10
+2023,9121,Horse and Dog Racing Administration and Track Operation,7
+2023,9129,Other Horse and Dog Racing Activities,7
+2023,9131,Amusement Parks and Centres Operation,20
+2023,9139,Amusement and Other Recreational Activities n.e.c.,24
+2023,9201,Casino Operation,4
+2023,9202,Lottery Operation,6
+2023,9209,Other Gambling Activities,20
+2023,9411,Automotive Electrical Services,10
+2023,9412,"Automotive Body, Paint and Interior Repair",21
+2023,9419,Other Automotive Repair and Maintenance,35
+2023,9422,Electronic (except Domestic Appliance) and Precision Equipment Repair and Maint,18
+2023,9429,Other Machinery and Equipment Repair and Maintenance,7
+2023,9491,Clothing and Footwear Repair,26
+2023,9499,Other Repair and Maintenance n.e.c.,18
+2023,9511,Hairdressing and Beauty Services,373
+2023,9520,"Funeral, Crematorium and Cemetery Services",6
+2023,9531,Laundry and Dry-Cleaning Services,35
+2023,9532,Photographic Film Processing,3
+2023,9533,Parking Services,147
+2023,9534,Brothel Keeping and Prostitution Services,9
+2023,9539,Other Personal Services n.e.c.,255
+2023,9540,Religious Services,93
+2023,9551,Business and Professional Association Services,93
+2023,9552,Labour Association Services,32
+2023,9559,Other Interest Group Services n.e.c.,173
+2024,0000,Vacant Space,5335
+2024,0131,Grape Growing,1
+2024,0142,Beef Cattle Farming (Specialised),1
+2024,0149,Other Grain Growing,1
+2024,0191,Horse Farming,1
+2024,0301,Forestry,2
+2024,0302,Logging,1
+2024,0419,Other Fishing,1
+2024,0510,Forestry Support Services,1
+2024,0529,Other Agriculture and Fishing Support Services,1
+2024,0700,Oil and Gas Extraction,2
+2024,0801,Iron Ore Mining,2
+2024,0803,Copper Ore Mining,1
+2024,0804,Gold Ore Mining,5
+2024,0806,Nickel Ore Mining,1
+2024,0807,Silver-Lead-Zinc Ore Mining,1
+2024,0809,Other Metal Ore Mining,2
+2024,0919,Other Construction Material Mining,1
+2024,0990,Other Non-Metallic Mineral Mining and Quarrying,2
+2024,1011,Petroleum Exploration,5
+2024,1012,Mineral Exploration,2
+2024,1090,Other Mining Support Services,3
+2024,1111,Meat Processing,3
+2024,1113,Cured Meat and Smallgoods Manufacturing,1
+2024,1120,Seafood Processing,1
+2024,1131,Milk and Cream Processing,1
+2024,1133,Cheese and Other Dairy Product Manufacturing,2
+2024,1140,Fruit and Vegetable Processing,3
+2024,1161,Grain Mill Product Manufacturing,2
+2024,1162,"Cereal, Pasta and Baking Mix Manufacturing",2
+2024,1171,Bread Manufacturing (Factory based),1
+2024,1172,Cake and Pastry Manufacturing (Factory based),4
+2024,1173,Biscuit Manufacturing (Factory based),1
+2024,1174,Bakery Product Manufacturing (Non-factory based),33
+2024,1182,Confectionery Manufacturing,1
+2024,1191,"Potato, Corn and Other Crisp Manufacturing",1
+2024,1192,Prepared Animal and Bird Feed Manufacturing,2
+2024,1199,Other Food Product Manufacturing n.e.c.,13
+2024,1211,"Soft Drink, Cordial and Syrup Manufacturing",2
+2024,1214,Wine and Other Alcoholic Beverage Manufacturing,8
+2024,1220,Cigarette and Tobacco Product Manufacturing,1
+2024,1320,"Leather Tanning, Fur Dressing and Leather Product Manufacturing",1
+2024,1331,Textile Floor Covering Manufacturing,1
+2024,1332,"Rope, Cordage and Twine Manufacturing",1
+2024,1333,Cut and Sewn Textile Product Manufacturing,5
+2024,1340,Knitted Product Manufacturing,1
+2024,1351,Clothing Manufacturing,42
+2024,1352,Footwear Manufacturing,3
+2024,1494,Reconstituted Wood Product Manufacturing,1
+2024,1499,Other Wood Product Manufacturing n.e.c.,2
+2024,1510,"Pulp, Paper and Paperboard Manufacturing",2
+2024,1611,Printing,40
+2024,1612,Printing Support Services,2
+2024,1620,Reproduction of Recorded Media,6
+2024,1701,Petroleum Refining and Petroleum Fuel Manufacturing,2
+2024,1811,Industrial Gas Manufacturing,1
+2024,1812,Basic Organic Chemical Manufacturing,2
+2024,1813,Basic Inorganic Chemical Manufacturing,1
+2024,1831,Fertiliser Manufacturing,1
+2024,1841,Human Pharmaceutical and Medicinal Product Manufacturing,6
+2024,1842,Veterinary Pharmaceutical and Medicinal Product Manufacturing,1
+2024,1852,Cosmetic and Toiletry Preparation Manufacturing,2
+2024,1899,Other Basic Chemical Product Manufacturing n.e.c.,1
+2024,1911,Polymer Film and Sheet Packaging Material Manufacturing,2
+2024,1912,Rigid and Semi-Rigid Polymer Product Manufacturing,1
+2024,2010,Glass and Glass Product Manufacturing,1
+2024,2029,Other Ceramic Product Manufacturing,1
+2024,2031,Cement and Lime Manufacturing,2
+2024,2032,Plaster Product Manufacturing,3
+2024,2033,Ready-Mixed Concrete Manufacturing,8
+2024,2034,Concrete Product Manufacturing,3
+2024,2090,Other Non-Metallic Mineral Product Manufacturing,1
+2024,2110,Iron Smelting and Steel Manufacturing,1
+2024,2210,Iron and Steel Forging,1
+2024,2223,Architectural Aluminium Product Manufacturing,1
+2024,2229,Other Structural Metal Product Manufacturing,1
+2024,2293,Metal Coating and Finishing,1
+2024,2299,Other Fabricated Metal Product Manufacturing n.e.c.,2
+2024,2311,Motor Vehicle Manufacturing,1
+2024,2312,Motor Vehicle Body and Trailer Manufacturing,1
+2024,2319,Other Motor Vehicle Parts Manufacturing,2
+2024,2392,Boatbuilding and Repair Services,2
+2024,2393,Railway Rolling Stock Manufacturing and Repair Services,4
+2024,2394,Aircraft Manufacturing and Repair Services,1
+2024,2411,"Photographic, Optical and Ophthalmic Equipment Manufacturing",4
+2024,2412,Medical and Surgical Equipment Manufacturing,19
+2024,2419,Other Professional and Scientific Equipment Manufacturing,9
+2024,2421,Computer and Electronic Office Equipment Manufacturing,5
+2024,2429,Other Electronic Equipment Manufacturing,6
+2024,2432,Electric Lighting Equipment Manufacturing,1
+2024,2439,Other Electrical Equipment Manufacturing,4
+2024,2461,Agricultural Machinery and Equipment Manufacturing,2
+2024,2462,Mining and Construction Machinery Manufacturing,1
+2024,2469,Other Specialised Machinery and Equipment Manufacturing,8
+2024,2491,Lifting and Material Handling Equipment Manufacturing,1
+2024,2511,Wooden Furniture and Upholstered Seat Manufacturing,4
+2024,2512,Metal Furniture Manufacturing,2
+2024,2519,Other Furniture Manufacturing,2
+2024,2591,Jewellery and Silverware Manufacturing,118
+2024,2592,"Toy, Sporting and Recreational Product Manufacturing",1
+2024,2599,Other Manufacturing n.e.c.,3
+2024,2611,Fossil Fuel Electricity Generation,1
+2024,2619,Other Electricity Generation,25
+2024,2620,Electricity Transmission,125
+2024,2630,Electricity Distribution,25
+2024,2640,On Selling Electricity and Electricity Market Operation,15
+2024,2700,Gas Supply,2
+2024,2811,Water Supply,3
+2024,2812,Sewerage and Drainage Services,6
+2024,2911,Solid Waste Collection Services,6
+2024,2919,Other Waste Collection Services,1
+2024,2921,Waste Treatment and Disposal Services,1
+2024,2922,Waste Remediation and Materials Recovery Services,4
+2024,3011,House Construction,36
+2024,3019,Other Residential Building Construction,47
+2024,3020,Non-Residential Building Construction,70
+2024,3101,Road and Bridge Construction,8
+2024,3109,Other Heavy and Civil Engineering Construction,24
+2024,3211,Land Development and Subdivision,24
+2024,3221,Concreting Services,6
+2024,3224,Structural Steel Erection Services,2
+2024,3231,Plumbing Services,10
+2024,3232,Electrical Services,29
+2024,3233,Air Conditioning and Heating Services,6
+2024,3234,Fire and Security Alarm Installation Services,6
+2024,3239,Other Building Installation Services,15
+2024,3241,Plastering and Ceiling Services,3
+2024,3242,Carpentry Services,4
+2024,3243,Tiling and Carpeting Services,1
+2024,3244,Painting and Decorating Services,2
+2024,3245,Glazing Services,2
+2024,3291,Landscape Construction Services,5
+2024,3292,Hire of Construction Machinery with Operator,4
+2024,3299,Other Construction Services n.e.c.,18
+2024,3312,Cereal Grain Wholesaling,1
+2024,3319,Other Agricultural Product Wholesaling,3
+2024,3321,Petroleum Product Wholesaling,1
+2024,3322,Metal and Mineral Wholesaling,10
+2024,3323,Industrial and Agricultural Chemical Product Wholesaling,10
+2024,3331,Timber Wholesaling,2
+2024,3332,Plumbing Good Wholesaling,5
+2024,3339,Other Hardware Good Wholesaling,5
+2024,3419,Other Specialised Industrial Machinery and Equipment Wholesaling,13
+2024,3491,Professional and Scientific Goods Wholesaling,12
+2024,3492,Computer and Computer Peripheral Wholesaling,3
+2024,3493,Telecommunication Goods Wholesaling,9
+2024,3494,Other Electrical and Electronic Good Wholesaling,29
+2024,3499,Other Machinery and Equipment Wholesaling n.e.c.,3
+2024,3501,Car Wholesaling,2
+2024,3502,Commercial Vehicle Wholesaling,1
+2024,3504,Motor Vehicle New Part Wholesaling,3
+2024,3602,"Meat, Poultry and Smallgoods Wholesaling",2
+2024,3603,Dairy Produce Wholesaling,5
+2024,3604,Fish and Seafood Wholesaling,19
+2024,3605,Fruit and Vegetable Wholesaling,5
+2024,3606,Liquor and Tobacco Product Wholesaling,7
+2024,3609,Other Grocery Wholesaling,21
+2024,3711,Textile Product Wholesaling,5
+2024,3712,Clothing and Footwear Wholesaling,15
+2024,3720,Pharmaceutical and Toiletry Goods Wholesaling,21
+2024,3731,Furniture and Floor Covering Wholesaling,5
+2024,3732,Jewellery and Watch Wholesaling,41
+2024,3733,Kitchen and Diningware Wholesaling,3
+2024,3734,Toy and Sporting Goods Wholesaling,5
+2024,3735,Book and Magazine Wholesaling,1
+2024,3736,Paper Product Wholesaling,3
+2024,3739,Other Goods Wholesaling n.e.c.,12
+2024,3800,Commission-Based Wholesaling,23
+2024,3911,Car Retailing,14
+2024,3912,Motor Cycle Retailing,7
+2024,3921,Motor Vehicle Parts Retailing,2
+2024,3922,Tyre Retailing,6
+2024,4000,Fuel Retailing,18
+2024,4110,Supermarket and Grocery Stores,108
+2024,4111,Convenience Store,94
+2024,4121,"Fresh Meat, Fish and Poultry Retailing",42
+2024,4122,Fruit and Vegetable Retailing,11
+2024,4123,Liquor Retailing,57
+2024,4129,Other Specialised Food Retailing,89
+2024,4211,Furniture Retailing,42
+2024,4212,Floor Coverings Retailing,4
+2024,4213,Houseware Retailing,28
+2024,4214,Manchester and Other Textile Goods Retailing,9
+2024,4221,"Electrical, Electronic and Gas Appliance Retailing",24
+2024,4222,Computer and Computer Peripheral Retailing,15
+2024,4229,Other Electrical and Electronic Goods Retailing,16
+2024,4231,Hardware and Building Supplies Retailing,7
+2024,4232,Garden Supplies Retailing,4
+2024,4241,Sport and Camping Equipment Retailing,42
+2024,4242,Entertainment Media Retailing,11
+2024,4243,Toy and Game Retailing,26
+2024,4244,Newspaper and Book Retailing,47
+2024,4245,Marine Equipment Retailing,4
+2024,4251,Clothing Retailing,284
+2024,4252,Footwear Retailing,78
+2024,4253,Watch and Jewellery Retailing,141
+2024,4254,Mens Clothing Retailing,46
+2024,4255,Womens Clothing Retailing,124
+2024,4256,Childrens Clothing Retailing,6
+2024,4257,Mens Footwear Retailing,5
+2024,4258,Womens Footwear Retailing,18
+2024,4259,Other Personal Accessory Retailing,65
+2024,4260,Department Stores,9
+2024,4271,"Pharmaceutical, Cosmetic and Toiletry Goods Retailing",112
+2024,4272,Stationery Goods Retailing,21
+2024,4273,Antique and Used Goods Retailing,20
+2024,4274,Flower Retailing,33
+2024,4279,Other Store-Based Retailing n.e.c.,163
+2024,4310,Non-Store Retailing,17
+2024,4320,Retail Commission-Based Buying and/or Selling,1
+2024,4400,Accommodation,333
+2024,4511,Cafes and Restaurants,1677
+2024,4512,Takeaway Food Services,707
+2024,4513,Catering Services,39
+2024,4520,"Pubs, Taverns and Bars",262
+2024,4530,Clubs (Hospitality),15
+2024,4610,Road Freight Transport,25
+2024,4621,Interurban and Rural Bus Transport,5
+2024,4622,Urban Bus Transport (Including Tramway),5
+2024,4623,Taxi and Other Road Transport,5
+2024,4710,Rail Freight Transport,12
+2024,4720,Rail Passenger Transport,18
+2024,4810,Water Freight Transport,16
+2024,4820,Water Passenger Transport,1
+2024,4900,Air and Space Transport,9
+2024,5010,Scenic and Sightseeing Transport,12
+2024,5021,Pipeline Transport,1
+2024,5029,Other Transport n.e.c.,9
+2024,5101,Postal Services,22
+2024,5102,Courier Pick-up and Delivery Services,5
+2024,5211,Stevedoring Services,8
+2024,5212,Port and Water Transport Terminal Operations,12
+2024,5219,Other Water Transport Support Services,15
+2024,5220,Airport Operations and Other Air Transport Support Services,2
+2024,5291,Customs Agency Services,5
+2024,5292,Freight Forwarding Services,17
+2024,5299,Other Transport Support Services n.e.c.,12
+2024,5301,Grain Storage Services,1
+2024,5309,Other Warehousing and Storage Services,23
+2024,5411,Newspaper Publishing,7
+2024,5412,Magazine and Other Periodical Publishing,3
+2024,5413,Book Publishing,11
+2024,5419,"Other Publishing (except Software, Music and Internet)",1
+2024,5420,Software Publishing,48
+2024,5511,Motion Picture and Video Production,8
+2024,5513,Motion Picture Exhibition,9
+2024,5514,Post-production Services and Other Motion Picture and Video Activities,1
+2024,5521,Music Publishing,2
+2024,5522,Music and Other Sound Recording Activities,6
+2024,5610,Radio Broadcasting,7
+2024,5621,Free-to-Air Television Broadcasting,5
+2024,5622,Cable and Other Subscription Broadcasting,2
+2024,5700,Internet Publishing and Broadcasting,5
+2024,5801,Wired Telecommunications Network Operation,23
+2024,5802,Other Telecommunications Network Operation,18
+2024,5809,Other Telecommunications Services,17
+2024,5910,Internet Service Providers and Web Search Portals,14
+2024,5921,Data Processing and Web Hosting Services,10
+2024,5922,Electronic Information Storage Services,3
+2024,6010,Libraries and Archives,11
+2024,6020,Other Information Services,1
+2024,6221,Banking,79
+2024,6223,Credit Union Operation,3
+2024,6229,Other Depository Financial Intermediation,17
+2024,6230,Non-Depository Financing,15
+2024,6240,Financial Asset Investing,78
+2024,6310,Life Insurance,1
+2024,6321,Health Insurance,10
+2024,6322,General Insurance,50
+2024,6330,Superannuation Funds,29
+2024,6411,Financial Asset Broking Services,43
+2024,6419,Other Auxiliary Finance and Investment Services,363
+2024,6420,Auxiliary Insurance Services,33
+2024,6611,Passenger Car Rental and Hiring,11
+2024,6619,Other Motor Vehicle and Transport Equipment Rental and Hiring,3
+2024,6620,Farm Animals and Bloodstock Leasing,1
+2024,6631,Heavy Machinery and Scaffolding Rental and Hiring,2
+2024,6639,Other Goods and Equipment Rental and Hiring n.e.c.,25
+2024,6711,Residential Property Operators,15
+2024,6712,Non-Residential Property Operators,91
+2024,6720,Real Estate Services,259
+2024,6910,Scientific Research Services,45
+2024,6921,Architectural Services,200
+2024,6922,Surveying and Mapping Services,17
+2024,6923,Engineering Design and Engineering Consulting Services,191
+2024,6924,Other Specialised Design Services,56
+2024,6925,Scientific Testing and Analysis Services,17
+2024,6931,Legal Services,585
+2024,6932,Accounting Services,224
+2024,6940,Advertising Services,60
+2024,6950,Market Research and Statistical Services,16
+2024,6961,Corporate Head Office Management Services,3
+2024,6962,Management Advice and Other Consulting Services,333
+2024,6970,Veterinary Services,9
+2024,6991,Professional Photographic Services,25
+2024,6999,"Other Professional, Scientific and Technical Services n.e.c.",14
+2024,7000,Computer System Design and Related Services,339
+2024,7211,Employment Placement and Recruitment Services,139
+2024,7212,Labour Supply Services,5
+2024,7220,Travel Agency and Tour Arrangement Services,46
+2024,7291,Office Administrative Services,31
+2024,7292,Document Preparation Services,3
+2024,7293,Credit Reporting and Debt Collection Services,11
+2024,7294,Call Centre Operation,3
+2024,7299,Other Administrative Services n.e.c.,79
+2024,7311,Building and Other Industrial Cleaning Services,29
+2024,7313,Gardening Services,2
+2024,7320,Packaging Services,9
+2024,7510,Central Government Administration,49
+2024,7520,State Government Administration,106
+2024,7530,Local Government Administration,25
+2024,7540,Justice,18
+2024,7552,Foreign Government Representation,22
+2024,7600,Defence,4
+2024,7711,Police Services,12
+2024,7712,Investigation and Security Services,21
+2024,7713,Fire Protection and Other Emergency Services,8
+2024,7714,Correctional and Detention Services,5
+2024,7719,Other Public Order and Safety Services,3
+2024,7720,Regulatory Services,6
+2024,8010,Pre-school Education,6
+2024,8021,Primary Education,10
+2024,8022,Secondary Education,15
+2024,8023,Combined Primary and Secondary Education,8
+2024,8024,Special School Education,1
+2024,8101,Technical and Vocational Education and Training,264
+2024,8102,Higher Education,196
+2024,8211,Sports and Physical Recreation Instruction,24
+2024,8212,Arts Education,23
+2024,8219,"Adult, Community and Other Education n.e.c.",88
+2024,8220,Educational Support Services,26
+2024,8401,Hospitals (except Psychiatric Hospitals),25
+2024,8511,General Practice Medical Services,62
+2024,8512,Specialist Medical Services,359
+2024,8520,Pathology and Diagnostic Imaging Services,37
+2024,8531,Dental Services,108
+2024,8532,Optometry and Optical Dispensing,33
+2024,8533,Physiotherapy Services,32
+2024,8534,Chiropractic and Osteopathic Services,17
+2024,8537,Alternative Health Services,17
+2024,8539,Other Allied Health Services,163
+2024,8591,Ambulance Services,3
+2024,8599,Other Health Care Services n.e.c.,29
+2024,8601,Aged Care Residential Services,11
+2024,8609,Other Residential Care Services,9
+2024,8710,Child Care Services,40
+2024,8790,Other Social Assistance Services,108
+2024,8910,Museum Operation,47
+2024,8921,Zoological and Botanical Gardens Operation,5
+2024,8922,Nature Reserves and Conservation Parks Operation,196
+2024,9001,Performing Arts Operation,29
+2024,9002,"Creative Artists, Musicians, Writers and Performers",65
+2024,9003,Performing Arts Venue Operation,27
+2024,9111,Health and Fitness Centres and Gymnasia Operation,76
+2024,9112,Sports and Physical Recreation Clubs and Sports Professionals,36
+2024,9113,"Sports and Physical Recreation Venues, Grounds and Facilities Operation",53
+2024,9114,Sport and Physical Recreation Administrative Service,11
+2024,9121,Horse and Dog Racing Administration and Track Operation,7
+2024,9129,Other Horse and Dog Racing Activities,7
+2024,9131,Amusement Parks and Centres Operation,24
+2024,9139,Amusement and Other Recreational Activities n.e.c.,29
+2024,9201,Casino Operation,4
+2024,9202,Lottery Operation,5
+2024,9209,Other Gambling Activities,16
+2024,9411,Automotive Electrical Services,10
+2024,9412,"Automotive Body, Paint and Interior Repair",21
+2024,9419,Other Automotive Repair and Maintenance,35
+2024,9421,Domestic Appliance Repair and Maintenance,1
+2024,9422,Electronic (except Domestic Appliance) and Precision Equipment Repair and Maint,22
+2024,9429,Other Machinery and Equipment Repair and Maintenance,7
+2024,9491,Clothing and Footwear Repair,28
+2024,9499,Other Repair and Maintenance n.e.c.,18
+2024,9511,Hairdressing and Beauty Services,425
+2024,9520,"Funeral, Crematorium and Cemetery Services",6
+2024,9531,Laundry and Dry-Cleaning Services,32
+2024,9532,Photographic Film Processing,4
+2024,9533,Parking Services,146
+2024,9534,Brothel Keeping and Prostitution Services,9
+2024,9539,Other Personal Services n.e.c.,279
+2024,9540,Religious Services,93
+2024,9551,Business and Professional Association Services,89
+2024,9552,Labour Association Services,33
+2024,9559,Other Interest Group Services n.e.c.,161
+2025,0000,Vacant Space,5334
+2025,0131,Grape Growing,1
+2025,0142,Beef Cattle Farming (Specialised),1
+2025,0149,Other Grain Growing,1
+2025,0191,Horse Farming,1
+2025,0301,Forestry,1
+2025,0302,Logging,1
+2025,0419,Other Fishing,1
+2025,0510,Forestry Support Services,1
+2025,0529,Other Agriculture and Fishing Support Services,1
+2025,0700,Oil and Gas Extraction,2
+2025,0801,Iron Ore Mining,2
+2025,0803,Copper Ore Mining,1
+2025,0804,Gold Ore Mining,5
+2025,0806,Nickel Ore Mining,1
+2025,0807,Silver-Lead-Zinc Ore Mining,1
+2025,0809,Other Metal Ore Mining,2
+2025,0919,Other Construction Material Mining,1
+2025,0990,Other Non-Metallic Mineral Mining and Quarrying,2
+2025,1011,Petroleum Exploration,5
+2025,1012,Mineral Exploration,2
+2025,1090,Other Mining Support Services,3
+2025,1111,Meat Processing,3
+2025,1113,Cured Meat and Smallgoods Manufacturing,2
+2025,1120,Seafood Processing,1
+2025,1131,Milk and Cream Processing,1
+2025,1133,Cheese and Other Dairy Product Manufacturing,1
+2025,1140,Fruit and Vegetable Processing,3
+2025,1161,Grain Mill Product Manufacturing,2
+2025,1162,"Cereal, Pasta and Baking Mix Manufacturing",1
+2025,1172,Cake and Pastry Manufacturing (Factory based),3
+2025,1173,Biscuit Manufacturing (Factory based),1
+2025,1174,Bakery Product Manufacturing (Non-factory based),33
+2025,1182,Confectionery Manufacturing,1
+2025,1191,"Potato, Corn and Other Crisp Manufacturing",1
+2025,1192,Prepared Animal and Bird Feed Manufacturing,2
+2025,1199,Other Food Product Manufacturing n.e.c.,12
+2025,1211,"Soft Drink, Cordial and Syrup Manufacturing",1
+2025,1214,Wine and Other Alcoholic Beverage Manufacturing,8
+2025,1220,Cigarette and Tobacco Product Manufacturing,1
+2025,1313,Synthetic Textile Manufacturing,1
+2025,1320,"Leather Tanning, Fur Dressing and Leather Product Manufacturing",1
+2025,1331,Textile Floor Covering Manufacturing,1
+2025,1332,"Rope, Cordage and Twine Manufacturing",1
+2025,1333,Cut and Sewn Textile Product Manufacturing,3
+2025,1340,Knitted Product Manufacturing,1
+2025,1351,Clothing Manufacturing,42
+2025,1352,Footwear Manufacturing,3
+2025,1491,Prefabricated Wooden Building Manufacturing,1
+2025,1494,Reconstituted Wood Product Manufacturing,1
+2025,1499,Other Wood Product Manufacturing n.e.c.,2
+2025,1510,"Pulp, Paper and Paperboard Manufacturing",2
+2025,1523,Paper Stationery Manufacturing,1
+2025,1611,Printing,31
+2025,1612,Printing Support Services,1
+2025,1620,Reproduction of Recorded Media,5
+2025,1701,Petroleum Refining and Petroleum Fuel Manufacturing,2
+2025,1811,Industrial Gas Manufacturing,1
+2025,1812,Basic Organic Chemical Manufacturing,2
+2025,1813,Basic Inorganic Chemical Manufacturing,1
+2025,1831,Fertiliser Manufacturing,1
+2025,1841,Human Pharmaceutical and Medicinal Product Manufacturing,8
+2025,1842,Veterinary Pharmaceutical and Medicinal Product Manufacturing,1
+2025,1851,Cleaning Compound Manufacturing,1
+2025,1852,Cosmetic and Toiletry Preparation Manufacturing,1
+2025,1899,Other Basic Chemical Product Manufacturing n.e.c.,1
+2025,1911,Polymer Film and Sheet Packaging Material Manufacturing,2
+2025,1912,Rigid and Semi-Rigid Polymer Product Manufacturing,1
+2025,1915,Adhesive Manufacturing,1
+2025,2029,Other Ceramic Product Manufacturing,2
+2025,2031,Cement and Lime Manufacturing,2
+2025,2032,Plaster Product Manufacturing,3
+2025,2033,Ready-Mixed Concrete Manufacturing,9
+2025,2034,Concrete Product Manufacturing,3
+2025,2110,Iron Smelting and Steel Manufacturing,1
+2025,2210,Iron and Steel Forging,1
+2025,2223,Architectural Aluminium Product Manufacturing,1
+2025,2229,Other Structural Metal Product Manufacturing,1
+2025,2293,Metal Coating and Finishing,1
+2025,2299,Other Fabricated Metal Product Manufacturing n.e.c.,3
+2025,2311,Motor Vehicle Manufacturing,1
+2025,2319,Other Motor Vehicle Parts Manufacturing,2
+2025,2392,Boatbuilding and Repair Services,1
+2025,2393,Railway Rolling Stock Manufacturing and Repair Services,3
+2025,2394,Aircraft Manufacturing and Repair Services,1
+2025,2411,"Photographic, Optical and Ophthalmic Equipment Manufacturing",4
+2025,2412,Medical and Surgical Equipment Manufacturing,16
+2025,2419,Other Professional and Scientific Equipment Manufacturing,7
+2025,2421,Computer and Electronic Office Equipment Manufacturing,3
+2025,2429,Other Electronic Equipment Manufacturing,4
+2025,2432,Electric Lighting Equipment Manufacturing,1
+2025,2439,Other Electrical Equipment Manufacturing,5
+2025,2441,Whiteware Appliance Manufacturing,1
+2025,2461,Agricultural Machinery and Equipment Manufacturing,2
+2025,2462,Mining and Construction Machinery Manufacturing,1
+2025,2469,Other Specialised Machinery and Equipment Manufacturing,8
+2025,2491,Lifting and Material Handling Equipment Manufacturing,4
+2025,2511,Wooden Furniture and Upholstered Seat Manufacturing,4
+2025,2512,Metal Furniture Manufacturing,2
+2025,2519,Other Furniture Manufacturing,2
+2025,2591,Jewellery and Silverware Manufacturing,118
+2025,2592,"Toy, Sporting and Recreational Product Manufacturing",1
+2025,2599,Other Manufacturing n.e.c.,4
+2025,2611,Fossil Fuel Electricity Generation,1
+2025,2619,Other Electricity Generation,24
+2025,2620,Electricity Transmission,125
+2025,2630,Electricity Distribution,27
+2025,2640,On Selling Electricity and Electricity Market Operation,16
+2025,2700,Gas Supply,2
+2025,2811,Water Supply,4
+2025,2812,Sewerage and Drainage Services,5
+2025,2911,Solid Waste Collection Services,6
+2025,2919,Other Waste Collection Services,1
+2025,2921,Waste Treatment and Disposal Services,1
+2025,2922,Waste Remediation and Materials Recovery Services,4
+2025,3011,House Construction,32
+2025,3019,Other Residential Building Construction,46
+2025,3020,Non-Residential Building Construction,67
+2025,3101,Road and Bridge Construction,10
+2025,3109,Other Heavy and Civil Engineering Construction,24
+2025,3211,Land Development and Subdivision,26
+2025,3221,Concreting Services,6
+2025,3231,Plumbing Services,11
+2025,3232,Electrical Services,22
+2025,3233,Air Conditioning and Heating Services,6
+2025,3234,Fire and Security Alarm Installation Services,5
+2025,3239,Other Building Installation Services,16
+2025,3241,Plastering and Ceiling Services,2
+2025,3242,Carpentry Services,5
+2025,3243,Tiling and Carpeting Services,1
+2025,3244,Painting and Decorating Services,1
+2025,3245,Glazing Services,2
+2025,3291,Landscape Construction Services,6
+2025,3292,Hire of Construction Machinery with Operator,4
+2025,3299,Other Construction Services n.e.c.,23
+2025,3312,Cereal Grain Wholesaling,1
+2025,3319,Other Agricultural Product Wholesaling,3
+2025,3321,Petroleum Product Wholesaling,1
+2025,3322,Metal and Mineral Wholesaling,10
+2025,3323,Industrial and Agricultural Chemical Product Wholesaling,9
+2025,3331,Timber Wholesaling,2
+2025,3332,Plumbing Good Wholesaling,6
+2025,3339,Other Hardware Good Wholesaling,3
+2025,3419,Other Specialised Industrial Machinery and Equipment Wholesaling,11
+2025,3491,Professional and Scientific Goods Wholesaling,10
+2025,3492,Computer and Computer Peripheral Wholesaling,2
+2025,3493,Telecommunication Goods Wholesaling,8
+2025,3494,Other Electrical and Electronic Good Wholesaling,27
+2025,3499,Other Machinery and Equipment Wholesaling n.e.c.,3
+2025,3502,Commercial Vehicle Wholesaling,1
+2025,3504,Motor Vehicle New Part Wholesaling,2
+2025,3505,Motor Vehicle Dismantling and Used Part Wholesaling,1
+2025,3602,"Meat, Poultry and Smallgoods Wholesaling",2
+2025,3603,Dairy Produce Wholesaling,9
+2025,3604,Fish and Seafood Wholesaling,19
+2025,3605,Fruit and Vegetable Wholesaling,3
+2025,3606,Liquor and Tobacco Product Wholesaling,7
+2025,3609,Other Grocery Wholesaling,19
+2025,3711,Textile Product Wholesaling,5
+2025,3712,Clothing and Footwear Wholesaling,13
+2025,3720,Pharmaceutical and Toiletry Goods Wholesaling,22
+2025,3731,Furniture and Floor Covering Wholesaling,3
+2025,3732,Jewellery and Watch Wholesaling,41
+2025,3733,Kitchen and Diningware Wholesaling,3
+2025,3734,Toy and Sporting Goods Wholesaling,3
+2025,3735,Book and Magazine Wholesaling,1
+2025,3736,Paper Product Wholesaling,3
+2025,3739,Other Goods Wholesaling n.e.c.,11
+2025,3800,Commission-Based Wholesaling,23
+2025,3911,Car Retailing,14
+2025,3912,Motor Cycle Retailing,6
+2025,3921,Motor Vehicle Parts Retailing,3
+2025,3922,Tyre Retailing,6
+2025,4000,Fuel Retailing,17
+2025,4110,Supermarket and Grocery Stores,116
+2025,4111,Convenience Store,91
+2025,4121,"Fresh Meat, Fish and Poultry Retailing",42
+2025,4122,Fruit and Vegetable Retailing,9
+2025,4123,Liquor Retailing,55
+2025,4129,Other Specialised Food Retailing,95
+2025,4211,Furniture Retailing,40
+2025,4212,Floor Coverings Retailing,4
+2025,4213,Houseware Retailing,25
+2025,4214,Manchester and Other Textile Goods Retailing,10
+2025,4221,"Electrical, Electronic and Gas Appliance Retailing",24
+2025,4222,Computer and Computer Peripheral Retailing,14
+2025,4229,Other Electrical and Electronic Goods Retailing,16
+2025,4231,Hardware and Building Supplies Retailing,6
+2025,4232,Garden Supplies Retailing,3
+2025,4241,Sport and Camping Equipment Retailing,39
+2025,4242,Entertainment Media Retailing,10
+2025,4243,Toy and Game Retailing,28
+2025,4244,Newspaper and Book Retailing,47
+2025,4245,Marine Equipment Retailing,4
+2025,4251,Clothing Retailing,283
+2025,4252,Footwear Retailing,77
+2025,4253,Watch and Jewellery Retailing,137
+2025,4254,Mens Clothing Retailing,48
+2025,4255,Womens Clothing Retailing,116
+2025,4256,Childrens Clothing Retailing,7
+2025,4257,Mens Footwear Retailing,5
+2025,4258,Womens Footwear Retailing,20
+2025,4259,Other Personal Accessory Retailing,65
+2025,4260,Department Stores,8
+2025,4271,"Pharmaceutical, Cosmetic and Toiletry Goods Retailing",119
+2025,4272,Stationery Goods Retailing,20
+2025,4273,Antique and Used Goods Retailing,19
+2025,4274,Flower Retailing,31
+2025,4279,Other Store-Based Retailing n.e.c.,164
+2025,4310,Non-Store Retailing,15
+2025,4320,Retail Commission-Based Buying and/or Selling,1
+2025,4400,Accommodation,337
+2025,4511,Cafes and Restaurants,1692
+2025,4512,Takeaway Food Services,770
+2025,4513,Catering Services,45
+2025,4520,"Pubs, Taverns and Bars",269
+2025,4530,Clubs (Hospitality),16
+2025,4610,Road Freight Transport,24
+2025,4621,Interurban and Rural Bus Transport,5
+2025,4622,Urban Bus Transport (Including Tramway),5
+2025,4623,Taxi and Other Road Transport,5
+2025,4710,Rail Freight Transport,9
+2025,4720,Rail Passenger Transport,30
+2025,4810,Water Freight Transport,15
+2025,4900,Air and Space Transport,9
+2025,5010,Scenic and Sightseeing Transport,12
+2025,5021,Pipeline Transport,1
+2025,5029,Other Transport n.e.c.,10
+2025,5101,Postal Services,21
+2025,5102,Courier Pick-up and Delivery Services,6
+2025,5211,Stevedoring Services,9
+2025,5212,Port and Water Transport Terminal Operations,12
+2025,5219,Other Water Transport Support Services,15
+2025,5220,Airport Operations and Other Air Transport Support Services,1
+2025,5291,Customs Agency Services,4
+2025,5292,Freight Forwarding Services,16
+2025,5299,Other Transport Support Services n.e.c.,12
+2025,5301,Grain Storage Services,1
+2025,5309,Other Warehousing and Storage Services,23
+2025,5411,Newspaper Publishing,7
+2025,5412,Magazine and Other Periodical Publishing,3
+2025,5413,Book Publishing,7
+2025,5419,"Other Publishing (except Software, Music and Internet)",1
+2025,5420,Software Publishing,44
+2025,5511,Motion Picture and Video Production,7
+2025,5513,Motion Picture Exhibition,9
+2025,5514,Post-production Services and Other Motion Picture and Video Activities,1
+2025,5521,Music Publishing,2
+2025,5522,Music and Other Sound Recording Activities,6
+2025,5610,Radio Broadcasting,4
+2025,5621,Free-to-Air Television Broadcasting,5
+2025,5622,Cable and Other Subscription Broadcasting,3
+2025,5700,Internet Publishing and Broadcasting,6
+2025,5801,Wired Telecommunications Network Operation,21
+2025,5802,Other Telecommunications Network Operation,16
+2025,5809,Other Telecommunications Services,15
+2025,5910,Internet Service Providers and Web Search Portals,12
+2025,5921,Data Processing and Web Hosting Services,9
+2025,5922,Electronic Information Storage Services,3
+2025,6010,Libraries and Archives,11
+2025,6221,Banking,75
+2025,6223,Credit Union Operation,4
+2025,6229,Other Depository Financial Intermediation,15
+2025,6230,Non-Depository Financing,15
+2025,6240,Financial Asset Investing,77
+2025,6310,Life Insurance,1
+2025,6321,Health Insurance,11
+2025,6322,General Insurance,49
+2025,6330,Superannuation Funds,30
+2025,6411,Financial Asset Broking Services,44
+2025,6419,Other Auxiliary Finance and Investment Services,362
+2025,6420,Auxiliary Insurance Services,33
+2025,6611,Passenger Car Rental and Hiring,12
+2025,6619,Other Motor Vehicle and Transport Equipment Rental and Hiring,4
+2025,6631,Heavy Machinery and Scaffolding Rental and Hiring,2
+2025,6639,Other Goods and Equipment Rental and Hiring n.e.c.,23
+2025,6711,Residential Property Operators,15
+2025,6712,Non-Residential Property Operators,81
+2025,6720,Real Estate Services,248
+2025,6910,Scientific Research Services,47
+2025,6921,Architectural Services,195
+2025,6922,Surveying and Mapping Services,15
+2025,6923,Engineering Design and Engineering Consulting Services,195
+2025,6924,Other Specialised Design Services,60
+2025,6925,Scientific Testing and Analysis Services,16
+2025,6931,Legal Services,591
+2025,6932,Accounting Services,225
+2025,6940,Advertising Services,50
+2025,6950,Market Research and Statistical Services,15
+2025,6961,Corporate Head Office Management Services,3
+2025,6962,Management Advice and Other Consulting Services,336
+2025,6970,Veterinary Services,8
+2025,6991,Professional Photographic Services,22
+2025,6999,"Other Professional, Scientific and Technical Services n.e.c.",14
+2025,7000,Computer System Design and Related Services,332
+2025,7211,Employment Placement and Recruitment Services,134
+2025,7212,Labour Supply Services,4
+2025,7220,Travel Agency and Tour Arrangement Services,46
+2025,7291,Office Administrative Services,30
+2025,7292,Document Preparation Services,2
+2025,7293,Credit Reporting and Debt Collection Services,11
+2025,7294,Call Centre Operation,3
+2025,7299,Other Administrative Services n.e.c.,72
+2025,7311,Building and Other Industrial Cleaning Services,31
+2025,7313,Gardening Services,2
+2025,7320,Packaging Services,8
+2025,7510,Central Government Administration,49
+2025,7520,State Government Administration,102
+2025,7530,Local Government Administration,26
+2025,7540,Justice,18
+2025,7551,Domestic Government Representation,1
+2025,7552,Foreign Government Representation,23
+2025,7600,Defence,6
+2025,7711,Police Services,12
+2025,7712,Investigation and Security Services,16
+2025,7713,Fire Protection and Other Emergency Services,8
+2025,7714,Correctional and Detention Services,5
+2025,7719,Other Public Order and Safety Services,3
+2025,7720,Regulatory Services,4
+2025,8010,Pre-school Education,7
+2025,8021,Primary Education,11
+2025,8022,Secondary Education,15
+2025,8023,Combined Primary and Secondary Education,8
+2025,8024,Special School Education,1
+2025,8101,Technical and Vocational Education and Training,282
+2025,8102,Higher Education,192
+2025,8211,Sports and Physical Recreation Instruction,24
+2025,8212,Arts Education,22
+2025,8219,"Adult, Community and Other Education n.e.c.",82
+2025,8220,Educational Support Services,26
+2025,8401,Hospitals (except Psychiatric Hospitals),25
+2025,8511,General Practice Medical Services,57
+2025,8512,Specialist Medical Services,335
+2025,8520,Pathology and Diagnostic Imaging Services,38
+2025,8531,Dental Services,105
+2025,8532,Optometry and Optical Dispensing,34
+2025,8533,Physiotherapy Services,32
+2025,8534,Chiropractic and Osteopathic Services,17
+2025,8537,Alternative Health Services,15
+2025,8539,Other Allied Health Services,161
+2025,8591,Ambulance Services,3
+2025,8599,Other Health Care Services n.e.c.,30
+2025,8601,Aged Care Residential Services,11
+2025,8609,Other Residential Care Services,9
+2025,8710,Child Care Services,40
+2025,8790,Other Social Assistance Services,108
+2025,8910,Museum Operation,47
+2025,8921,Zoological and Botanical Gardens Operation,5
+2025,8922,Nature Reserves and Conservation Parks Operation,195
+2025,9001,Performing Arts Operation,26
+2025,9002,"Creative Artists, Musicians, Writers and Performers",67
+2025,9003,Performing Arts Venue Operation,27
+2025,9111,Health and Fitness Centres and Gymnasia Operation,82
+2025,9112,Sports and Physical Recreation Clubs and Sports Professionals,35
+2025,9113,"Sports and Physical Recreation Venues, Grounds and Facilities Operation",54
+2025,9114,Sport and Physical Recreation Administrative Service,10
+2025,9121,Horse and Dog Racing Administration and Track Operation,7
+2025,9129,Other Horse and Dog Racing Activities,8
+2025,9131,Amusement Parks and Centres Operation,27
+2025,9139,Amusement and Other Recreational Activities n.e.c.,30
+2025,9201,Casino Operation,4
+2025,9202,Lottery Operation,7
+2025,9209,Other Gambling Activities,16
+2025,9411,Automotive Electrical Services,11
+2025,9412,"Automotive Body, Paint and Interior Repair",20
+2025,9419,Other Automotive Repair and Maintenance,38
+2025,9421,Domestic Appliance Repair and Maintenance,1
+2025,9422,Electronic (except Domestic Appliance) and Precision Equipment Repair and Maint,23
+2025,9429,Other Machinery and Equipment Repair and Maintenance,4
+2025,9491,Clothing and Footwear Repair,27
+2025,9499,Other Repair and Maintenance n.e.c.,20
+2025,9511,Hairdressing and Beauty Services,450
+2025,9520,"Funeral, Crematorium and Cemetery Services",6
+2025,9531,Laundry and Dry-Cleaning Services,29
+2025,9532,Photographic Film Processing,4
+2025,9533,Parking Services,145
+2025,9534,Brothel Keeping and Prostitution Services,9
+2025,9539,Other Personal Services n.e.c.,286
+2025,9540,Religious Services,93
+2025,9551,Business and Professional Association Services,86
+2025,9552,Labour Association Services,33
+2025,9559,Other Interest Group Services n.e.c.,157

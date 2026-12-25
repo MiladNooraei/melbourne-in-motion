@@ -38,3 +38,7 @@ node_modules/
 *.duckdb.*
 .mypy_cache/
 *.arrow
+data/analysis/
+analysis/charts/
+.mplconfig/
+!analysis/tables/*.csv

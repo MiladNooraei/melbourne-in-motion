@@ -42,3 +42,18 @@ After dependency installation, the pipeline runs entirely locally. It regenerate
 ## Attribution and scope
 
 City of Melbourne open datasets are licensed CC BY according to their portal records. BOM Climate Data Online material is CC BY 4.0 unless otherwise noted; verify the terms associated with the selected export before publication. No live APIs or paid services are proposed.
+
+## Run Phase 3
+
+```sh
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python scripts/validate_processed.py
+.venv/bin/python scripts/eda.py
+.venv/bin/python scripts/report_eda.py
+.venv/bin/python scripts/validate_eda.py
+.venv/bin/python -m unittest discover -s tests -v
+```
+
+Read [the EDA report](docs/eda_report.md), [methods](docs/eda_methods.md), [story candidates](docs/story_candidates.md) and [18 ranked visualizations](docs/visualization_candidates.md). Small evidence tables are committed under `analysis/tables/`. The ten review charts are saved locally under `analysis/charts/`; feature intermediates are under `data/analysis/`, both ignored by Git. `notebooks/03_eda_review.ipynb` is an optional, unexecuted evidence browser.
+
+The main historical comparison uses ten conservative locations with matched dates and coverage controls, not an expanding-network total. Contemporary 2025 profiles use 26 locations. The commercial predictive model and cross-algorithm cluster replication are inconclusive and are documented as such. Website development remains a later phase.
