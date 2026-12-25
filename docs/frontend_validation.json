@@ -1,0 +1,166 @@
+{
+  "status": "passed",
+  "checks": [
+    "manifest schema version",
+    "unique asset IDs",
+    "safe same-origin relative path: bootstrap",
+    "hash / size: bootstrap",
+    "compression estimate: bootstrap",
+    "safe same-origin relative path: rhythm-network",
+    "hash / size: rhythm-network",
+    "compression estimate: rhythm-network",
+    "safe same-origin relative path: rhythm-locations",
+    "hash / size: rhythm-locations",
+    "compression estimate: rhythm-locations",
+    "safe same-origin relative path: locations",
+    "hash / size: locations",
+    "compression estimate: locations",
+    "safe same-origin relative path: history",
+    "hash / size: history",
+    "compression estimate: history",
+    "safe same-origin relative path: distributions",
+    "hash / size: distributions",
+    "compression estimate: distributions",
+    "safe same-origin relative path: night",
+    "hash / size: night",
+    "compression estimate: night",
+    "safe same-origin relative path: commercial",
+    "hash / size: commercial",
+    "compression estimate: commercial",
+    "safe same-origin relative path: industry-detail",
+    "hash / size: industry-detail",
+    "compression estimate: industry-detail",
+    "safe same-origin relative path: anomaly-network",
+    "hash / size: anomaly-network",
+    "compression estimate: anomaly-network",
+    "safe same-origin relative path: anomalies-2025",
+    "hash / size: anomalies-2025",
+    "compression estimate: anomalies-2025",
+    "safe same-origin relative path: anomalies-2026",
+    "hash / size: anomalies-2026",
+    "compression estimate: anomalies-2026",
+    "safe same-origin relative path: coverage-2021",
+    "hash / size: coverage-2021",
+    "compression estimate: coverage-2021",
+    "safe same-origin relative path: coverage-2022",
+    "hash / size: coverage-2022",
+    "compression estimate: coverage-2022",
+    "safe same-origin relative path: coverage-2023",
+    "hash / size: coverage-2023",
+    "compression estimate: coverage-2023",
+    "safe same-origin relative path: coverage-2024",
+    "hash / size: coverage-2024",
+    "compression estimate: coverage-2024",
+    "safe same-origin relative path: coverage-2025",
+    "hash / size: coverage-2025",
+    "compression estimate: coverage-2025",
+    "safe same-origin relative path: coverage-2026",
+    "hash / size: coverage-2026",
+    "compression estimate: coverage-2026",
+    "safe same-origin relative path: methods",
+    "hash / size: methods",
+    "compression estimate: methods",
+    "all envelope schemas / row types / nulls valid",
+    "no stale generated JSON",
+    "initial budget arithmetic",
+    "total budget arithmetic",
+    "only bootstrap preloaded",
+    "sixteen chart contracts",
+    "chart dependencies and accessible fallback contracts resolve",
+    "all analytical source fingerprints unchanged",
+    "processed snapshots match approved EDA",
+    "approved cohort IDs / sample sizes",
+    "direct exported statistics match all selected evidence tables",
+    "weekly location grid dimensions",
+    "derived 168-hour grids reproduce EDA network profile",
+    "sensitivity membership / exposure agrees with nine EDA parameter pairs",
+    "coordinates restricted to explicitly provisional 2025 location asset",
+    "observed distribution bins conserve eligible days",
+    "evening-anchored Friday/Saturday effect reproduced",
+    "night exposures present and positive",
+    "withheld spatial intervals remain null",
+    "scatter cannot mix historical stocks with current movements",
+    "catchment keys do not fan out",
+    "four-character industry codes including vacancy preserved",
+    "composition groups conserve annual area census records",
+    "all daily anomaly values reproduce the saved Phase 3 score artifact",
+    "anomaly score row count",
+    "anomaly screening thresholds preserved",
+    "year inspector shards reproduce unusual-day evidence",
+    "coverage shards retain missing/DST statuses without activity imputation",
+    "unsupported neighbourhood classification not exported",
+    "specified text / accent colors meet 4.5:1 on both dark surfaces",
+    "no website implementation or deployment was created"
+  ],
+  "check_count": 90,
+  "budgets": {
+    "initial_bytes": 20060,
+    "total_bytes": 2119220,
+    "initial_limit_bytes": 1000000,
+    "total_limit_bytes": 10000000
+  },
+  "manifest_sha256": "6958f47a5374cad18a5832b4e6b5a7a65867e3245530208b2d2d96ca86f8730b",
+  "contrast_checks": [
+    {
+      "foreground": "text",
+      "background": "background",
+      "contrast": 17.887
+    },
+    {
+      "foreground": "mutedText",
+      "background": "background",
+      "contrast": 9.013
+    },
+    {
+      "foreground": "electricBlue",
+      "background": "background",
+      "contrast": 8.723
+    },
+    {
+      "foreground": "violet",
+      "background": "background",
+      "contrast": 8.409
+    },
+    {
+      "foreground": "amber",
+      "background": "background",
+      "contrast": 12.045
+    },
+    {
+      "foreground": "criticalOutline",
+      "background": "background",
+      "contrast": 5.511
+    },
+    {
+      "foreground": "text",
+      "background": "surface",
+      "contrast": 16.125
+    },
+    {
+      "foreground": "mutedText",
+      "background": "surface",
+      "contrast": 8.126
+    },
+    {
+      "foreground": "electricBlue",
+      "background": "surface",
+      "contrast": 7.864
+    },
+    {
+      "foreground": "violet",
+      "background": "surface",
+      "contrast": 7.581
+    },
+    {
+      "foreground": "amber",
+      "background": "surface",
+      "contrast": 10.859
+    },
+    {
+      "foreground": "criticalOutline",
+      "background": "surface",
+      "contrast": 4.968
+    }
+  ],
+  "implementation_status": "specification and data only; frontend runtime, accessibility and bundle-size acceptance tests remain for implementation"
+}

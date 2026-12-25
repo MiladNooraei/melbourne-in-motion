@@ -1,0 +1,32 @@
+{
+  "status": "specification-only",
+  "colors": {
+    "background": "#0B0F14",
+    "surface": "#141B24",
+    "text": "#F4F7FB",
+    "mutedText": "#A6B3C2",
+    "electricBlue": "#56B6FF",
+    "violet": "#B69CFF",
+    "amber": "#FFC266",
+    "criticalOutline": "#7C8AA3"
+  },
+  "typography": {
+    "display": "Georgia, 'Times New Roman', serif",
+    "body": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+    "numbers": "ui-monospace, SFMono-Regular, Consolas, monospace",
+    "bodyDesktopPx": 18,
+    "bodyMobilePx": 16,
+    "bodyLineHeight": 1.6,
+    "measureCh": 62
+  },
+  "motion": {
+    "stateTransitionMs": 300,
+    "annotationTransitionMs": 180,
+    "reducedMotionMs": 0,
+    "autoplay": false,
+    "cameraAutoOrbit": false
+  },
+  "spacingPx": [8, 16, 24, 40, 64, 96, 144],
+  "minimumTouchTargetPx": 44,
+  "notes": "All accents are tested against both dark surfaces. Hue never carries meaning alone; data marks need labels/patterns and null needs a distinct treatment. No external font request."
+}

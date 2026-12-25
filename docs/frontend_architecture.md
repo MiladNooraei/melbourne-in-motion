@@ -1,0 +1,108 @@
+# Frontend architecture decision record — Phase 4
+
+Status: **recommended, not implemented**. Official documentation/licence checks made 26 December 2026. Phase 4 ships contracts and static data only; no npm project, frontend bundle, React UI, deployment workflow or live site exists yet.
+
+## Decision
+
+Use React + TypeScript + Vite, selected D3 modules for custom SVG geometry/scales, and a **single lazily loaded Plotly gl3d partial bundle** for the two optional 3D views. Use CSS transitions, native scrolling, IntersectionObserver and requestAnimationFrame only where explicit playback needs it. All data, libraries and optional fonts must be served from the published repository build. There is no backend, database server, live-data request, paid API, account requirement or continuously running application server.
+
+### Evaluated tools and licences
+
+| Tool | Role / decision | Verified licence / primary reference | Static Pages suitability |
+|---|---|---|---|
+| React | Adopt for chapter structure, accessible controls, local view state and loading boundaries | [MIT](https://github.com/react/react/blob/main/LICENSE) | Client-side runtime in static JS |
+| TypeScript | Adopt for discriminated chart state and generated-data contracts; compile-time only | [Apache-2.0](https://github.com/microsoft/TypeScript/blob/main/LICENSE.txt) | No browser server dependency |
+| Vite | Adopt for production static build and code splitting; do not scaffold during Phase 4 | [MIT](https://github.com/vitejs/vite/blob/main/LICENSE), [static deployment guide](https://vite.dev/guide/static-deploy) | Build output can be published to GitHub Pages |
+| D3 modules | Adopt only required array/scale/shape/format/geo utilities; React owns DOM | [D3 ISC licence](https://github.com/d3/d3/blob/main/LICENSE) | Custom SVG/table views work without map services; audit actual selected package notices when locked |
+| Plotly.js gl3d partial | Adopt on demand for mesh3d/scatter3d views; avoid full Plotly and an extra React wrapper | [MIT](https://github.com/plotly/plotly.js/blob/main/LICENSE), [partial bundles](https://github.com/plotly/plotly.js/blob/main/dist/README.md) | Browser-only 3D; npm partial bundle is documented as dependency-free, then bundled locally |
+| deck.gl | Defer: two dozen points do not justify a second rendering engine | [MIT](https://github.com/visgl/deck.gl/blob/master/LICENSE) | Technically client-side, but unnecessary for this scope |
+| MapLibre GL JS | Defer: no existing verified local street/boundary tile set; a library licence does not supply tile rights or free offline hosting | [BSD-3-Clause and included notices](https://github.com/maplibre/maplibre-gl-js/blob/main/LICENSE.txt) | Could use local data later, but external tile styles/fonts would violate the runtime-independence goal |
+| Animation library | Do not add initially; CSS/native browser APIs cover the planned narrative steps | [reduced-motion platform guidance](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion) | No added library or subscription |
+
+Retain the copyright/licence notices of actual installed distributions and transitive packages in the eventual build. These are recommendations checked against upstream sources, not a claimed audit of a package-lock that has not been created. Choose mutually compatible stable versions during implementation and commit a lockfile; do not load “latest” scripts from CDNs at runtime.
+
+## Why these 3D choices are feasible
+
+Plotly documents [`mesh3d`](https://plotly.com/javascript/3d-mesh/) and [`scatter3d`](https://plotly.com/javascript/3d-scatter-plots/). Its gl3d partial contains both. The upstream distribution README currently reports approximately **1.77 MB minified / 572 kB minified+gzip** for that partial; this is an upstream reference size, not a measured project bundle. Both 3D views reuse one dynamic import.
+
+- Weekly stepped landscape: 168 aggregate bins, at most 1,344 vertices / 2,016 triangles. Use explicit cuboid faces, not a smoothed field or random geometry.
+- Monitored-point extrusion: 26 fixed positions, at most 208 vertices / 312 triangles, or simple scatter3d stems. x/y are local projected coordinates; height is an hourly movement rate, not physical elevation or density.
+- Both have complete 2D/table alternatives. Keep only one active WebGL scene; purge/release the scene on unmount, preserve the small selected state, and render the 2D alternative if context creation fails. Do not force simultaneous 3D contexts, auto orbit, continuous scroll rotation or mobile GPU use.
+
+No Mapbox/MapLibre tile key, live OSM tile endpoint, basemap CDN, terrain API or paid geocoding is needed. The current geographic view is an honest labelled coordinate diagram of measured points. A future street map would require separately sourced, licensed and locally hosted geometry; it is not silently substituted in this phase.
+
+## Proposed application boundaries
+
+```text
+website/
+  contracts/                    existing Phase 4 schema, TypeScript types, design tokens
+  public/data/v1/                existing validated, content-hashed chart assets
+  src/                          future implementation only
+    app/                        narrative shell, chapter navigation, motion preference
+    chapters/                   editorial copy + one primary scene at a time
+    charts/svg/                 D3 calculations, React SVG, shared axes/annotations
+    charts/three/               isolated lazy Plotly adapter for the two 3D views
+    data/                       manifest loader, typed table decoder, request cache
+    accessibility/              table alternatives, focus/announcements, control labels
+    styles/                     editorial layout and responsive tokens
+```
+
+Use a single-page document with anchors `#pulse`, `#city`, `#plateau`, `#rhythms`, `#night`, `#commercial`, `#extraordinary`, `#methods`, `#sources`. A routing library is unnecessary. Hash anchors preserve direct entry without a server-side rewrite or deep-path 404. Optional query filters must be validated against the active data contract; they do not create a site-wide year/cohort filter.
+
+React controls application state and SVG markup; D3 supplies calculations rather than mutating React-owned elements. Use local reducer/state per estimand and a small shared selected-location reference only where compatible. No global dashboard store, browser DuckDB/Pandas, server-side API, online model fitting or analytics SDK is needed.
+
+At implementation, render chapter copy into the built HTML where practical using a build-time React render, or provide an equivalent useful noscript outline. This does not require a persistent SSR server or another framework. Chart controls, table access and the article must remain usable when 3D is disabled. Exact hydration/build arrangement is a future implementation decision.
+
+## Data loading and cache contract
+
+1. Resolve `data/v1/manifest.json` using Vite's repository base URL. Fetch manifest with revalidation; do not hardcode `/data/` from the domain root.
+2. Initially fetch **bootstrap only**. Its profile/names/cohort definitions support the introduction. The manifest plus bootstrap are measured under the decimal 1 MB data limit.
+3. Load the next chapter's required assets near viewport entry; cache promises by manifest content hash. Optional location detail, industry detail, anomaly year and coverage year shards load only when needed. Do not interpret a chart's optional asset list as a preload-all instruction.
+4. Load Plotly only after explicit 3D activation. Most readers and mobile users can complete the story without it. Stop/purge offscreen scenes.
+5. Reject unknown schema versions. Decode positional rows using their `columns`, `types`, `units` and nullability; do not guess field indexes. Preserve null/withheld reasons and per-table scope metadata.
+6. Do not recompute confidence intervals or fit models in the browser. Simple lookups, ranking, unit display, histogram fractions and thresholding complete anomaly score shards are sufficient.
+7. Content-hashed asset filenames are cacheable; manifest changes select a coherent snapshot. On a stale-asset 404, revalidate the manifest and retry once, then show a readable retry state. Future deployments should consider retaining the previous published asset set through cache expiry; this preparatory exporter prunes only hash-verified files it generated in its own namespace.
+
+`manifest.json` contains only relative asset paths. Resolve them relative to the manifest URL, not the current hash/query or a guessed filesystem root. Source/attribution URLs are optional hyperlinks; no browser automatically fetches upstream datasets.
+
+GitHub Pages hosting supplies static HTTP, so the finished site has no application server. A `file://` double-click is not a promised operating mode because browser fetch rules differ; after a normal static-site load, everything needed is self-hosted. Offline service-worker support is not required and is deferred to avoid stale-data complexity.
+
+## Performance budgets
+
+| Budget | Target / hard limit | Current status |
+|---|---|---|
+| Initial data, uncompressed UTF-8 | <1,000,000 bytes, hard export check | Measured in manifest and frontend_validation.json |
+| All frontend data, including optional shards | <10,000,000 bytes, hard export check | Measured, no exception required |
+| Main JS before optional 3D | target ≤200 kB compressed | Not built/measured yet |
+| Optional gl3d engine | target ≤750 kB compressed, loaded once | Upstream reference ~572 kB; actual locked build must be measured |
+| Initial HTML + CSS | target ≤100 kB compressed | Not built/measured yet |
+| Fonts / imagery | System fonts and no mandatory raster/video payload | No external requests or assets required by this plan |
+| Simultaneous WebGL scenes | ≤1 | Future runtime acceptance check |
+| Interaction/frame work | Target ≤16ms active animation frame, no continuous offscreen loop | Future low-end-device profiling required |
+
+Compression sizes in the data manifest are reproducible gzip estimates only; budget success is based on **uncompressed** files and does not depend on GitHub applying a particular Content-Encoding. A 2 MB optional library is not charged to a data-only budget; report both data and application payloads when the site is built. No claim of measured LCP/FPS or bundle tree-shaking is made in Phase 4.
+
+## GitHub Pages deployment requirements for the later build
+
+- Project URL: `https://miladnooraei.github.io/melbourne-in-motion/`; set Vite `base` to `/melbourne-in-motion/`. Assets must work beneath that prefix and for direct hash/query entry. The [Vite deployment guide](https://vite.dev/guide/static-deploy) describes the static build/deploy pattern.
+- Current [Vite requirements](https://vite.dev/guide/) list Node 20.19+ or 22.12+; use a compatible supported Node 22.12+ toolchain for the future locked build, checking actual package engines then. Node is a build tool, not a visitor/runtime server.
+- Generate `website/dist` from the locked application and the already committed frontend JSON. CI does not need ignored raw/processed Parquet, Python scientific packages, source API access or a database. Full exports remain a local reproducible preparation step followed by validation/commit.
+- Later, configure a standard GitHub Pages build/deploy workflow with least-required Pages deployment permissions. Do not create or trigger it in this phase. Use the public repository and standard runners; no larger/paid runners, paid artifact storage or third-party hosting is needed.
+- GitHub documents [Pages availability for public repositories on GitHub Free](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages), and [standard hosted runners for public repositories remain free](https://docs.github.com/en/billing/concepts/product-billing/github-actions). Recheck service terms when deploying; no paid service is authorized.
+- Test the production build at the repository base, not only Vite's development root. Check all manifest references, no cross-origin runtime data/font/tile requests, direct anchors, source links, keyboard navigation, 2D fallbacks, motion preference, touch controls, load failures and missing-data states.
+
+## Reproducibility and validation boundary
+
+```sh
+.venv/bin/python scripts/validate_processed.py
+.venv/bin/python scripts/validate_eda.py
+.venv/bin/python scripts/export_frontend.py
+.venv/bin/python scripts/validate_frontend.py
+.venv/bin/python -m unittest discover -s tests -v
+```
+
+The exporter reads existing validated evidence and approved cleaned aggregates. It does not refit statistics, infer new event labels or edit raw/processed/EDA inputs. Validation checks source agreement, provenance, types/nulls, cohort/sample accounting, budgets, geographic restrictions, held-back intervals, palette contrasts and absence of an actual website build. The four requested specifications and the generated validation report are the handoff for implementation review.
+
+### Validated Phase 4 snapshot
+
+The final export has **19 content-hashed data assets plus the manifest**: initial prescribed data **20,060 bytes**, total **2,119,220 bytes**, both uncompressed. The largest year-detail file is **439,018 bytes**. All **90** data/design-contract checks and **13** automated tests pass. Two consecutive exports produced identical filenames, asset hashes and manifest hash in the pinned local environment. Raw, processed and analytical evidence inputs remain unchanged. These results validate the handoff data and specifications; they do not substitute for a future browser performance or accessibility audit.

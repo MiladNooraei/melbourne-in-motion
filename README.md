@@ -57,3 +57,17 @@ City of Melbourne open datasets are licensed CC BY according to their portal rec
 Read [the EDA report](docs/eda_report.md), [methods](docs/eda_methods.md), [story candidates](docs/story_candidates.md) and [18 ranked visualizations](docs/visualization_candidates.md). Small evidence tables are committed under `analysis/tables/`. The ten review charts are saved locally under `analysis/charts/`; feature intermediates are under `data/analysis/`, both ignored by Git. `notebooks/03_eda_review.ipynb` is an optional, unexecuted evidence browser.
 
 The main historical comparison uses ten conservative locations with matched dates and coverage controls, not an expanding-network total. Contemporary 2025 profiles use 26 locations. The commercial predictive model and cross-algorithm cluster replication are inconclusive and are documented as such. Website development remains a later phase.
+
+## Phase 4 specifications and browser data
+
+```sh
+.venv/bin/python scripts/export_frontend.py
+.venv/bin/python scripts/validate_frontend.py
+.venv/bin/python -m unittest discover -s tests -v
+```
+
+Review the [storytelling specification](docs/website_specification.md), [16 visualization contracts](docs/visualization_specification.md), [frontend architecture](docs/frontend_architecture.md) and [generated frontend data dictionary](docs/frontend_data_dictionary.md).
+
+`website/public/data/v1/manifest.json` resolves stable asset IDs to content-hashed JSON. The export keeps initial data under 1 MB and all optional data under 10 MB, measured on uncompressed bytes. Larger coverage/anomaly details are year-sharded. Contracts and specification-only design tokens live under `website/contracts/`; `docs/frontend_validation.json` records validation and palette-contrast results.
+
+The recommendation is React + TypeScript + Vite, selected D3 modules and one lazy Plotly gl3d partial bundle. Both 3D views have 2D/table alternatives. No external tiles, fonts or live APIs are required. This phase contains data and specifications only: no actual website implementation, npm application, deployment workflow or published site has been created.

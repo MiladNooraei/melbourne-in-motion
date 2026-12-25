@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:melbourne-in-motion:frontend-asset:v1",
+  "title": "Melbourne in Motion chart asset, version 1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "id", "meta", "tables", "parameters"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "meta": {
+      "type": "object",
+      "required": ["title", "cohort_ids", "period", "aggregation", "uncertainty", "limitations", "source_refs", "time_zone"],
+      "properties": {
+        "title": {"type": "string"},
+        "cohort_ids": {"type": "array", "items": {"type": "string"}},
+        "period": {"type": "object"},
+        "aggregation": {"type": "string"},
+        "uncertainty": {"type": "object"},
+        "limitations": {"type": "array", "items": {"type": "string"}},
+        "source_refs": {"type": "array", "items": {"type": "string"}},
+        "time_zone": {"const": "Australia/Melbourne"}
+      }
+    },
+    "tables": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["columns", "types", "units", "nullable", "rows"],
+        "properties": {
+          "columns": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "types": {"type": "array", "items": {"enum": ["integer", "number", "string", "boolean"]}},
+          "units": {"type": "array", "items": {"type": "string"}},
+          "nullable": {"type": "array", "items": {"type": "boolean"}},
+          "rows": {"type": "array", "items": {"type": "array", "items": {"type": ["number", "string", "boolean", "null"]}}}
+        }
+      }
+    },
+    "parameters": {"type": "object"}
+  }
+}

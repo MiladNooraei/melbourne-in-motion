@@ -1,0 +1,128 @@
+# Melbourne in Motion — storytelling specification
+
+**Subtitle:** Discovering the Hidden Rhythm of a City
+
+**Phase:** 4, specification and data preparation only
+
+**Evidence:** approved Phase 3 snapshot; `eda_report.md`, `eda_methods.md`, `story_candidates.md`
+
+**Experience:** an editorial journey with optional exploration, not a dashboard or a collection of KPI cards.
+
+## Editorial decisions
+
+Keep the proposed eight-chapter arc. Differentiate chapter 1 (time) from chapter 2 (monitored places). Replace **Recovery or Plateau?** with **From Rise to Plateau**: no pre-2021 recovery baseline is approved, and a source boundary limits the old/new comparison. Replace **The Economics of Movement** with **Movement and Commercial Context**: the work measures inventory and association, not revenue or profitable locations. Rename **Extraordinary Days** to **Days Outside the Usual Rhythm** so screening candidates are not presented as explained events.
+
+Clustering is not the organizing principle of **One City, Many Rhythms**. That chapter uses observed profiles and matched local effects. Algorithm-sensitive numeric clusters remain a methodology disclosure, not coloured neighbourhood types.
+
+## Narrative spine
+
+One city can have different clocks. Read a monitored week first, locate the measured points, then ask what changed over matched years. The aggregate plateau hides local differences. After-dark timing adds another lens. Commercial inventory is useful context but is not a substitute for movement or financial evidence. End with unusual observations and the limits of explanation.
+
+The reader should see one central question and one primary visual at a time. Supporting figures appear as an explicit next step, expandable exploration or mobile-friendly tab, rather than a wall of simultaneous charts. Sixteen analytical views are selected; fewer are mounted at once. Stable chart IDs and asset dependencies are in `visualization_specification.md` and the exported manifest.
+
+## 0. Introduction — Melbourne in Motion
+
+- **Question:** What can a set of pedestrian counters reveal about the rhythm of a city?
+- **Evidence:** the 2025 26-location profile has a pronounced weekday 17:00 peak and a broad weekend afternoon crest. All observations are movements through sensor zones, not unique individuals.
+- **Narrative:** project name and exact subtitle → one restrained data-derived radial form → a short invitation to compare clocks → “Measured movement, not a census of people.” A small evidence caption names 2025, the cohort and complete-day definition.
+- **Primary/support:** an introductory state of V01, not an additional visualization. A “How to read this” link opens the method framing/V16 when requested. No loading screen, simulated pedestrian trajectories, unrelated video or invented live activity feed.
+- **Controls:** begin reading, jump to chapter, reduced-motion preference, weekday/weekend toggle. No general year or location filter across the whole site.
+- **Limits:** introductory profile is 2025; a historical statistic, if used in copy, must carry its own 2026/2025 matched-period caption. Avoid “157% more visitors.”
+- **Transition:** “Before we compare years, learn the daily clock.”
+
+## 1. The City Has a Pulse — `#pulse`
+
+- **Question:** How does the timing of movement differ across an ordinary week?
+- **Evidence:** equal-location weekday profile maximum at 17:00; weekend crest around 13:00–16:00, with sampled maximum at 14:00. The contemporary median weekend/weekday hourly-rate ratio is 0.972, despite different timing. All 26 locations have complete ordinary-day profiles and ≥90% eligible-day coverage in 2025.
+- **Narrative:** quiet hours → weekday morning increase → weekday evening maximum → switch to the broader weekend afternoon → reveal all seven days. A peak label is descriptive, not a precision claim about all Melbourne.
+- **Primary/support:** V01 radial clock; V02 hour-by-day heatmap. V03 stepped 3D weekly landscape is an opt-in alternative exploration, with V02 as its equal-information fallback. Monthly/seasonal context is available in a compact evidence table, not another mandatory chart.
+- **Controls:** weekday/weekend; normalized profile versus explicitly labelled median-location hourly rate; network or one qualifying location; day/hour keyboard selection; opt-in 3D, camera presets/reset, table view.
+- **Limits:** normalization means equal location weights, not a network total. Monthly weather/season causes are not established. A single-location curve uses its own mean rate; network rate mode uses the median of location means and must say so.
+- **Transition:** “A shared clock is only the beginning. Where is it being measured?”
+
+## 2. A City in Motion — `#city`
+
+- **Question:** Which monitored points are consistently busy, and how do their hourly rankings change?
+- **Evidence:** within the eligible 2025 sample, Flinders La–Swanston St (West) averages about 1,610 movements/hour; Town Hall (West) about 1,551. Twenty-six reference points qualify, not every street or every sensor in the city.
+- **Narrative:** show the actual point sample first → raise measured columns at a selected hour → link a point to its name and exposure → compare daytime and night profiles → reveal how ranks change with clock hour.
+- **Primary/support:** V04 monitored-point geography, 2D by default with an optional 3D extrusion mode; V05 hourly ranking strip. Use the same data and selected point in both.
+- **Controls:** hour slider, previous/next hour, weekday/weekend clock-day mode, explicit play/pause, one location, 2D/3D, camera presets, fixed count scale.
+- **Limits:** reference positions are provisional current coordinates, not certified historical positions. Geography is locked to the 2025 view; no historical map year control exists. No basemap, municipal outline, continuous density surface, travel path or building height is invented. A column is a glyph; its width is not a sensing catchment. Clock-day weekend hours are not the anchored-night definition used later.
+- **Transition:** “The points explain the sample. A fixed sample lets us compare time.”
+
+## 3. From Rise to Plateau — `#plateau`
+
+- **Question:** Does monitored movement continue rising when locations, dates and observation coverage are made comparable?
+- **Evidence:** ten-location index 100 in 2021, 252.5 in 2023, 257.9 in 2025 and 257.0 in matched 2026. Matched 2026/2025 change −0.66%, conditional block interval [−3.19%, +2.34%]. The independent 14-location modern-source check estimates 2026/2023 −1.23%, interval [−3.82%, +1.41%].
+- **Narrative:** expose why a changing network total is unsuitable → freeze the ten locations and matched window → rise from the low 2021 benchmark → slow the story at the later plateau → show uncertainty and the modern-source check → reveal threshold sensitivity and changing membership.
+- **Primary/support:** V06 historical indexed timeline; V07 matched-change interval plot. V16 coverage is an expandable methods view. A sensitivity envelope is visually and verbally separate from a confidence interval.
+- **Controls:** six-year or modern-source cohort; approved precomputed threshold pairs in six-year mode only; predefined matched contrasts; cohort member list; show/hide sensitivity; table view. Modern mode keeps its fixed 0.95/0.90 thresholds. Sensitivity mode has no CI because none was computed.
+- **Limits:** every historical comparison uses Jan 1–Dec 23; 2026 is partial. February 29 and DST transition days are excluded. Index and pairwise effect use different estimands; do not attach pairwise CIs to index points. Conditional resampling intervals are not city-population intervals. No pre-2021 recovery or causal event story is established.
+- **Transition:** “A level aggregate can still contain places moving in opposite directions.”
+
+## 4. One City, Many Rhythms — `#rhythms`
+
+- **Question:** Which measured location differences disappear in an average?
+- **Evidence:** Melbourne Central +12.7% versus Lincoln–Swanston (West) −14.8% in matched 2026/2025 comparisons, with exploratory global q-values below 0.05. Their analysed matched samples are 350 and 333 days, respectively. Contemporary weekend/weekday ratios vary from 0.143 at Southern Cross Station to 1.389 at QV Market–Peel St.
+- **Narrative:** contrast the two matched local changes → switch from change to typical profile, marking the period change clearly → compare weekday/weekend shapes → inspect the observed spread of complete daily rates. A place has a measured profile, not an inferred human identity.
+- **Primary/support:** V08 linked location comparison; V09 stepped ridgeline distributions. V07 may be revisited as a supporting interval panel, not counted twice. No definitive cluster map.
+- **Controls:** at most three locations; profile versus historical-effect mode; unit and weekday/weekend controls in profile mode only; absolute hourly rate versus explicitly normalized shape. Historical mode uses its precomputed annual indices/effects. Location choices are constrained to the active cohort; an unsupported ID gets an explanation rather than a substituted estimate.
+- **Limits:** ten-location historical effects and 26-location 2025 profiles are different samples. Histograms are descriptive observed distributions, not forecasts; no KDE or significance band is invented. Matched candidate days and days entering ≥5-date weekly slots are distinct. Footpath widths/detection zones also limit comparisons of counts between points.
+- **Transition:** “Some of those differences become clearest after the working day.”
+
+## 5. Melbourne After Dark — `#night`
+
+- **Question:** What changes when the evening continues past midnight?
+- **Evidence:** the median fixed-cohort location's Friday/Saturday anchored-night rate is 1.83× its Monday–Thursday night rate in 2025. Primary clock-day night share is about 15% at both the 2021 and 2026 endpoints. Alternative definitions preserve the small endpoint share difference.
+- **Narrative:** cross midnight visibly → assign Saturday morning to Friday evening → compare like-length night rates → show how the night definition changes shares → separate stable share from absolute volume and spending.
+- **Primary/support:** V10 anchored-night explorer; V11 night-definition/share comparison. Contemporary location night rates can be revisited through V04, with a separate clock-day caption.
+- **Controls:** 20–06 (default), 18–06 or 22–04; year; network or one of the ten locations for anchored-night rates; night-of-week. V10 holds rates and V11 holds cohort-level shares; switching between them changes the estimand visibly. Individual annual shares and annual night-rate curves are not available. Endpoint comparisons use matched evening windows ending Dec 22 to observe the following morning.
+- **Limits:** a night is an evening date, not the calendar day containing every hour. Shares and per-hour rates have different denominators. No nighttime-economy revenue, customer or occupancy estimate is available.
+- **Transition:** “Activity supplies context for commercial places, but it does not measure their finances.”
+
+## 6. Movement and Commercial Context — `#commercial`
+
+- **Question:** How do commercial stock and movement relate, and how uncertain is that relationship?
+- **Evidence:** occupied CLUE records 14,511→14,318 from 2021 to 2025 (−1.33%); indoor seats +3.51%, outdoor −4.61%, total +2.08%. In the 26-point 2025 cross-section, primary 250m Spearman rho is approximately 0.34 for occupied-establishment density and 0.36 for seating density. Spatial uncertainty is broad; five 1km blocks are insufficient for the CI rule. Spatially held-out log-rate model R²≈−0.48.
+- **Narrative:** introduce annual stocks and source categories → reveal indoor/outdoor changes → place inventory beside measured movement → change radius to demonstrate spatial assumptions → show what the model failed to predict. This is context and an honest inconclusive relationship, not a location recommendation tool.
+- **Primary/support:** V12 scatter/bubble and uncertainty panel; V13 source industry composition; V14 annual seating stock comparison. Unique nearest-sensor allocation is explained by a small schematic/legend, not a new geographic claim.
+- **Controls:** 150/250/400m radius; predictor; 500m/1km uncertainty view (1km CI shows “withheld: insufficient blocks”); movement axis fixed to 2025. Independently, broad stocks/composition allow 2021–2025 and supplied CLUE small area. Source codes are a lazily loaded citywide detail mode; its area selector is disabled because code-by-area counts were not exported.
+- **Limits:** no profitable-site ranking, revenue proxy, causal slider, speculative stock-to-footfall forecast or business birth/death inference. No cross-year scatter with 2021 stock and 2025 movement. Building-centroid positions, provisional sensor references, missing boundary clipping and spatial confounding constrain density. “Vacant Space records” is not “retail shop vacancy.” Stocks are not summed across years as one city's capacity.
+- **Transition:** “Not every deviation has an explanation. The final view asks what deserves further investigation.”
+
+## 7. Days Outside the Usual Rhythm — `#extraordinary`
+
+- **Question:** Which reported days depart from their local pattern after observation completeness is respected?
+- **Evidence:** 18,091 complete sensor-days scored in 2025–2026; 603 candidates at |robust residual|>4, 361 at >5. On 25 October 2026, 23 of 26 scored locations are unusually low under this baseline; no cause is assigned.
+- **Narrative:** show the calendar as scores, not raw volume → select an unusual date → compare location rate with its nearby same-weekday reference → show how many sites concur and how the threshold changes candidates → end with the distinction between observation and explanation.
+- **Primary/support:** V15 calendar and linked daily inspector. A top-40 unusual-hour list can be an explicit limited evidence table, not a claim that every hour has been exported.
+- **Controls:** year 2025/partial 2026; threshold 4 or 5; positive/negative; date; qualifying location; observation/reference table. Selecting a year loads only that score shard. Whole-network threshold-5 concurrence is derived from the loaded full year scores, never from the truncated top-40 list.
+- **Limits:** residual scores are not calibrated p-values. Unsupported dates are null/hatched; they are not quiet days. Retrospective baselines use future references. Weather, holidays, events and silent device issues are unresolved. No invented event labels, “most successful day” rankings or causal annotations.
+- **Transition:** “These are measured rhythms, with known limits. The methods make them interpretable.”
+
+## Methodology and data sources — `#methods`, `#sources`
+
+Persistent “How this was measured” links are available before the footer. Show the three cohorts (10/14/26), units, partial-year cutoff, completeness thresholds, DST treatment, conditional interval definitions, source/reporting breaks and provisional coordinate meaning. V16 offers the ten-location matched-window coverage calendar, with explicit complete/incomplete/missing/DST/outside-span states.
+
+Disclose the failed commercial prediction and algorithm-sensitive clustering; no numeric cluster assignments are shipped for map colouring. Sources name City of Melbourne pedestrian counts, current sensor metadata, CLUE establishments and hospitality seating, with access date, official links and CC BY notices. Credit transformations and state no endorsement. Weather is deferred. Include links to downloadable compact tables and repository methods, not automatic calls to source APIs.
+
+## Visual language and layout
+
+- Dark charcoal canvas `#0B0F14`, elevated ink surface `#141B24`; electric blue `#56B6FF`, violet `#B69CFF`, amber `#FFC266`. Exact type/spacing/motion tokens are in `website/contracts/design-tokens.json`.
+- Display typography: generous editorial serif/system stack, large controlled line breaks; body system sans; tabular figures for quantitative labels. No external font request. A future self-hosted font requires its own licence and size review.
+- One focal graphic with ample negative space, restrained rule lines and short paragraphs. Data labels and sample captions are part of the visual hierarchy, not hidden footnotes. No persistent filter sidebar, stacked KPI-card grid or generic dashboard chrome.
+- Desktop ≥1024px: approximately 35% narrative / 65% figure, bounded sticky figure and discrete scroll steps. Tablet: stack at comfortable intervals. Mobile <768px: normal document flow, 2D defaults, no required pinned viewport, no hidden data behind hover.
+- Body target 18px desktop / 16px mobile, 1.6 line-height, ~62-character measure; touch targets ≥44px. Headings can scale fluidly. Decorative glow never reduces quantitative edge/text contrast.
+- All series have direct labels, line styles/markers or patterns as well as colour. Missing, zero and excluded are distinguishable in the table and graphic. “More movement” is not automatically coloured as economic success.
+
+## Motion and accessibility acceptance
+
+Use native scrolling, CSS sticky and IntersectionObserver. Scroll updates a meaningful annotation or comparison state; it does not hijack scroll, lock progress or require animation to read. Ordinary transitions target 180–300ms; playback is explicit, pausable, stops offscreen, and never starts a camera orbit automatically. Honour `prefers-reduced-motion`; state changes become immediate and decorative motion disappears.
+
+Every figure has a title, concise takeaway, unit/period/cohort caption, keyboard-operable controls and an adjacent tabular alternative. Tooltips work on focus/tap as well as hover. Announce deliberate selections, not every scroll frame. Never steal focus on a scroll step. Native table/download/2D access remains available with WebGL unavailable. Camera rotation is optional; discrete rotate/reset controls and a top-down preset avoid drag-only interaction. Screen-reader users need not navigate individual 3D vertices.
+
+The palette's specified foreground/background pairs are numerically checked; this is not a completed WCAG audit of an unbuilt interface. Text contrast targets 4.5:1 and essential non-text information 3:1, following [W3C text contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) and [non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html). Reduced-motion behaviour follows the [platform preference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion).
+
+## Phase boundary
+
+This phase delivers chapter design, contracts and compact assets. No HTML entry point, React components, chart rendering, application build, deployment workflow or published site is created. Browser usability, real-device animation, bundle sizes and accessibility acceptance must be measured during implementation.
