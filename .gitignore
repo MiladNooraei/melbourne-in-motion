@@ -34,3 +34,7 @@ node_modules/
 *.zip
 *.xlsx
 *.sqlite*
+*.duckdb
+*.duckdb.*
+.mypy_cache/
+*.arrow

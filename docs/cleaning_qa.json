@@ -1,0 +1,1507 @@
+{
+  "sources": {
+    "legacy": {
+      "file": "pedestrian_counts_2009_to_2022.zip",
+      "raw_rows": 4562230,
+      "raw_columns": [
+        "ID",
+        "Date_Time",
+        "Year",
+        "Month",
+        "Mdate",
+        "Day",
+        "Time",
+        "Sensor_ID",
+        "Sensor_Name",
+        "Hourly_Counts"
+      ],
+      "raw_missing": {
+        "ID": 0,
+        "Date_Time": 0,
+        "Year": 0,
+        "Month": 0,
+        "Mdate": 0,
+        "Day": 0,
+        "Time": 0,
+        "Sensor_ID": 0,
+        "Sensor_Name": 0,
+        "Hourly_Counts": 0
+      },
+      "out_of_period": 3482938,
+      "rows_with_text_changes": 0,
+      "calendar_component_mismatches": 0,
+      "raw_date_range": [
+        "2009-05-01",
+        "2022-10-31"
+      ],
+      "raw_unique_sensor_count": 82,
+      "raw_duplicate_fingerprint_rows": 0
+    },
+    "bridge": {
+      "file": "pedestrian_counts_2022_11_to_2024_12.zip",
+      "raw_rows": 1499498,
+      "raw_columns": [
+        "ID",
+        "Location_ID",
+        "Sensing_Date",
+        "HourDay",
+        "Direction_1",
+        "Direction_2",
+        "PedestrianCount\t"
+      ],
+      "raw_missing": {
+        "ID": 0,
+        "Location_ID": 0,
+        "Sensing_Date": 0,
+        "HourDay": 0,
+        "Direction_1": 0,
+        "Direction_2": 0,
+        "PedestrianCount\t": 0
+      },
+      "out_of_period": 0,
+      "rows_with_text_changes": 0,
+      "raw_date_range": [
+        "2022-11-01",
+        "2024-12-31"
+      ],
+      "raw_unique_sensor_count": 102,
+      "raw_duplicate_fingerprint_rows": 0
+    },
+    "current": {
+      "file": "pedestrian_counts_current_export.csv",
+      "raw_rows": 1635608,
+      "raw_columns": [
+        "id",
+        "location_id",
+        "sensing_date",
+        "hourday",
+        "direction_1",
+        "direction_2",
+        "pedestriancount",
+        "sensor_name",
+        "location"
+      ],
+      "raw_missing": {
+        "id": 0,
+        "location_id": 0,
+        "sensing_date": 0,
+        "hourday": 0,
+        "direction_1": 0,
+        "direction_2": 0,
+        "pedestriancount": 0,
+        "sensor_name": 17378,
+        "location": 17378
+      },
+      "out_of_period": 0,
+      "rows_with_text_changes": 0,
+      "raw_geographic_extent": [
+        -37.82590962,
+        -37.79432415,
+        144.92973378,
+        144.97467661
+      ],
+      "raw_date_range": [
+        "2024-12-24",
+        "2026-12-23"
+      ],
+      "raw_unique_sensor_count": 102,
+      "raw_duplicate_fingerprint_rows": 0
+    },
+    "sensors": {
+      "file": "sensor_locations.csv",
+      "raw_rows": 134,
+      "raw_columns": [
+        "location_id",
+        "sensor_description",
+        "sensor_name",
+        "installation_date",
+        "note",
+        "location_type",
+        "status",
+        "direction_1",
+        "direction_2",
+        "latitude",
+        "longitude",
+        "location"
+      ],
+      "raw_missing": {
+        "location_id": 0,
+        "sensor_description": 0,
+        "sensor_name": 0,
+        "installation_date": 3,
+        "note": 96,
+        "location_type": 0,
+        "status": 0,
+        "direction_1": 34,
+        "direction_2": 34,
+        "latitude": 0,
+        "longitude": 0,
+        "location": 0
+      },
+      "out_of_period": 0,
+      "rows_with_text_changes": 1,
+      "raw_geographic_extent": [
+        -37.82590962,
+        -37.7893527,
+        144.9286055,
+        144.98638807
+      ],
+      "raw_unique_sensor_count": 134,
+      "raw_duplicate_fingerprint_rows": 0
+    },
+    "business": {
+      "file": "clue_business_establishments_2021_2025.csv",
+      "raw_rows": 98566,
+      "raw_columns": [
+        "census_year",
+        "block_id",
+        "property_id",
+        "base_property_id",
+        "clue_small_area",
+        "trading_name",
+        "business_address",
+        "industry_anzsic4_code",
+        "industry_anzsic4_description",
+        "longitude",
+        "latitude",
+        "point"
+      ],
+      "raw_missing": {
+        "census_year": 0,
+        "block_id": 0,
+        "property_id": 0,
+        "base_property_id": 0,
+        "clue_small_area": 0,
+        "trading_name": 1,
+        "business_address": 0,
+        "industry_anzsic4_code": 0,
+        "industry_anzsic4_description": 0,
+        "longitude": 0,
+        "latitude": 0,
+        "point": 0
+      },
+      "out_of_period": 0,
+      "rows_with_text_changes": 198,
+      "raw_year_range": [
+        2021,
+        2025
+      ],
+      "raw_geographic_extent": [
+        -37.84971031643806,
+        -37.77587807535433,
+        144.9003850558694,
+        144.99055136914058
+      ],
+      "raw_duplicate_fingerprint_rows": 0
+    },
+    "seating": {
+      "file": "clue_cafe_restaurant_bistro_seats_2021_2025.csv",
+      "raw_rows": 15752,
+      "raw_columns": [
+        "census_year",
+        "block_id",
+        "property_id",
+        "base_property_id",
+        "building_address",
+        "clue_small_area",
+        "trading_name",
+        "business_address",
+        "industry_anzsic4_code",
+        "industry_anzsic4_description",
+        "seating_type",
+        "number_of_seats",
+        "longitude",
+        "latitude",
+        "location"
+      ],
+      "raw_missing": {
+        "census_year": 0,
+        "block_id": 0,
+        "property_id": 0,
+        "base_property_id": 0,
+        "building_address": 0,
+        "clue_small_area": 0,
+        "trading_name": 0,
+        "business_address": 0,
+        "industry_anzsic4_code": 0,
+        "industry_anzsic4_description": 0,
+        "seating_type": 0,
+        "number_of_seats": 0,
+        "longitude": 0,
+        "latitude": 0,
+        "location": 0
+      },
+      "out_of_period": 0,
+      "rows_with_text_changes": 24,
+      "raw_year_range": [
+        2021,
+        2025
+      ],
+      "raw_geographic_extent": [
+        -37.84971031643806,
+        -37.777493776044736,
+        144.90502131933917,
+        144.9905511015132
+      ],
+      "raw_duplicate_fingerprint_rows": 0
+    }
+  },
+  "validations": {
+    "canonical_key_unique": 0,
+    "canonical_counts_valid": 0,
+    "directional_totals_agree": 0,
+    "pedestrian_period": 0,
+    "conflicts_preserved_not_selected": 0,
+    "withheld_geography_is_null": 0,
+    "completeness_bounded": 0,
+    "absent_activity_stays_null": 0,
+    "sensor_identifier_unique": 0,
+    "commercial_years": 0,
+    "seating_status_honest": 0,
+    "seating_link_cardinality": 0,
+    "utc_ambiguity_honest": 0,
+    "local_timestamp_components": 0,
+    "hourly_daily_completeness_agrees": 0,
+    "lineage_accounting": 0,
+    "business_row_preservation": 0,
+    "seating_row_preservation": 0,
+    "sensors_row_preservation": 0,
+    "raw_files_unchanged": 0,
+    "all_parquet_row_counts": 0
+  },
+  "outputs": {
+    "pedestrian_hourly": {
+      "rows": 4196823,
+      "columns": 57,
+      "schema": {
+        "observation_date": "DATE",
+        "sensor_id": "BIGINT",
+        "hour": "BIGINT",
+        "pedestrian_count": "BIGINT",
+        "direction_1_count": "BIGINT",
+        "direction_2_count": "BIGINT",
+        "numeric_parse_error": "BOOLEAN",
+        "source_calendar_inconsistent": "BOOLEAN",
+        "directions_available": "BOOLEAN",
+        "source": "VARCHAR",
+        "source_file": "VARCHAR",
+        "source_priority": "BIGINT",
+        "source_row_number": "BIGINT",
+        "observation_row_id": "VARCHAR",
+        "source_record_id": "VARCHAR",
+        "source_sensor_name": "VARCHAR",
+        "source_latitude": "DOUBLE",
+        "source_longitude": "DOUBLE",
+        "candidate_rows": "BIGINT",
+        "value_variants": "BIGINT",
+        "source_count": "BIGINT",
+        "max_source_rows": "BIGINT",
+        "local_timestamp": "TIMESTAMP",
+        "utc_timestamp": "TIMESTAMP WITH TIME ZONE",
+        "dst_status": "VARCHAR",
+        "preference_rank": "BIGINT",
+        "resolution_status": "VARCHAR",
+        "sensor_description": "VARCHAR",
+        "metadata_sensor_code": "VARCHAR",
+        "installation_date": "DATE",
+        "metadata_note": "VARCHAR",
+        "has_relocation_evidence": "BOOLEAN",
+        "has_replacement_evidence": "BOOLEAN",
+        "has_upgrade_evidence": "BOOLEAN",
+        "reference_latitude": "DOUBLE",
+        "reference_longitude": "DOUBLE",
+        "metadata_matched": "BOOLEAN",
+        "source_reference_coordinate_mismatch": "BOOLEAN",
+        "metadata_name_mismatch": "BOOLEAN",
+        "geography_status": "VARCHAR",
+        "latitude": "DOUBLE",
+        "longitude": "DOUBLE",
+        "geographic_area": "VARCHAR",
+        "predates_reported_installation": "BOOLEAN",
+        "year": "SMALLINT",
+        "month": "TINYINT",
+        "quarter": "TINYINT",
+        "season": "VARCHAR",
+        "day_of_week": "TINYINT",
+        "day_name": "VARCHAR",
+        "is_weekend": "BOOLEAN",
+        "time_of_day": "VARCHAR",
+        "is_nighttime": "BOOLEAN",
+        "within_commercial_period": "BOOLEAN",
+        "is_partial_year": "BOOLEAN",
+        "sensor_day_completeness": "DOUBLE",
+        "sensor_day_observed_hour_labels": "BIGINT"
+      },
+      "missing": {
+        "observation_date": 0,
+        "sensor_id": 0,
+        "hour": 0,
+        "pedestrian_count": 0,
+        "direction_1_count": 1079153,
+        "direction_2_count": 1079153,
+        "numeric_parse_error": 0,
+        "source_calendar_inconsistent": 0,
+        "directions_available": 0,
+        "source": 0,
+        "source_file": 0,
+        "source_priority": 0,
+        "source_row_number": 0,
+        "observation_row_id": 0,
+        "source_record_id": 0,
+        "source_sensor_name": 1499440,
+        "source_latitude": 2578593,
+        "source_longitude": 2578593,
+        "candidate_rows": 0,
+        "value_variants": 0,
+        "source_count": 0,
+        "max_source_rows": 0,
+        "local_timestamp": 0,
+        "utc_timestamp": 461,
+        "dst_status": 0,
+        "preference_rank": 0,
+        "resolution_status": 0,
+        "sensor_description": 238688,
+        "metadata_sensor_code": 238688,
+        "installation_date": 381482,
+        "metadata_note": 2695241,
+        "has_relocation_evidence": 238688,
+        "has_replacement_evidence": 238688,
+        "has_upgrade_evidence": 238688,
+        "reference_latitude": 238688,
+        "reference_longitude": 238688,
+        "metadata_matched": 0,
+        "source_reference_coordinate_mismatch": 0,
+        "metadata_name_mismatch": 0,
+        "geography_status": 0,
+        "latitude": 563883,
+        "longitude": 563883,
+        "geographic_area": 4196823,
+        "predates_reported_installation": 0,
+        "year": 0,
+        "month": 0,
+        "quarter": 0,
+        "season": 0,
+        "day_of_week": 0,
+        "day_name": 0,
+        "is_weekend": 0,
+        "time_of_day": 0,
+        "is_nighttime": 0,
+        "within_commercial_period": 0,
+        "is_partial_year": 0,
+        "sensor_day_completeness": 0,
+        "sensor_day_observed_hour_labels": 0
+      },
+      "bytes": 112230085,
+      "sha256": "d93431506a6573857ba30a898111f0ca05ef349ba2910e0b9a1539b1fafada8d",
+      "coverage": [
+        "2021-01-01",
+        "2026-12-23"
+      ],
+      "unique_sensors": 113,
+      "geographic_extent": [
+        -37.82590962,
+        -37.79432415,
+        144.92973378,
+        144.97467661
+      ]
+    },
+    "pedestrian_observation_lineage": {
+      "rows": 4214398,
+      "columns": 27,
+      "schema": {
+        "observation_date": "DATE",
+        "sensor_id": "BIGINT",
+        "hour": "BIGINT",
+        "pedestrian_count": "BIGINT",
+        "direction_1_count": "BIGINT",
+        "direction_2_count": "BIGINT",
+        "numeric_parse_error": "BOOLEAN",
+        "source_calendar_inconsistent": "BOOLEAN",
+        "directions_available": "BOOLEAN",
+        "source": "VARCHAR",
+        "source_file": "VARCHAR",
+        "source_priority": "BIGINT",
+        "source_row_number": "BIGINT",
+        "observation_row_id": "VARCHAR",
+        "source_record_id": "VARCHAR",
+        "source_sensor_name": "VARCHAR",
+        "source_latitude": "DOUBLE",
+        "source_longitude": "DOUBLE",
+        "candidate_rows": "BIGINT",
+        "value_variants": "BIGINT",
+        "source_count": "BIGINT",
+        "max_source_rows": "BIGINT",
+        "local_timestamp": "TIMESTAMP",
+        "utc_timestamp": "TIMESTAMP WITH TIME ZONE",
+        "dst_status": "VARCHAR",
+        "preference_rank": "BIGINT",
+        "resolution_status": "VARCHAR"
+      },
+      "missing": {
+        "observation_date": 0,
+        "sensor_id": 0,
+        "hour": 0,
+        "pedestrian_count": 0,
+        "direction_1_count": 1079292,
+        "direction_2_count": 1079292,
+        "numeric_parse_error": 0,
+        "source_calendar_inconsistent": 0,
+        "directions_available": 0,
+        "source": 0,
+        "source_file": 0,
+        "source_priority": 0,
+        "source_row_number": 0,
+        "observation_row_id": 0,
+        "source_record_id": 0,
+        "source_sensor_name": 1516876,
+        "source_latitude": 2596168,
+        "source_longitude": 2596168,
+        "candidate_rows": 0,
+        "value_variants": 0,
+        "source_count": 0,
+        "max_source_rows": 0,
+        "local_timestamp": 0,
+        "utc_timestamp": 600,
+        "dst_status": 0,
+        "preference_rank": 0,
+        "resolution_status": 0
+      },
+      "bytes": 104581792,
+      "sha256": "214af19a1413990f43e2d297b181dc8ca3d0ed57f9f94cc69bd2a9c1a7610d2a",
+      "coverage": [
+        "2021-01-01",
+        "2026-12-23"
+      ],
+      "unique_sensors": 113
+    },
+    "pedestrian_issues": {
+      "rows": 17575,
+      "columns": 27,
+      "schema": {
+        "observation_date": "DATE",
+        "sensor_id": "BIGINT",
+        "hour": "BIGINT",
+        "pedestrian_count": "BIGINT",
+        "direction_1_count": "BIGINT",
+        "direction_2_count": "BIGINT",
+        "numeric_parse_error": "BOOLEAN",
+        "source_calendar_inconsistent": "BOOLEAN",
+        "directions_available": "BOOLEAN",
+        "source": "VARCHAR",
+        "source_file": "VARCHAR",
+        "source_priority": "BIGINT",
+        "source_row_number": "BIGINT",
+        "observation_row_id": "VARCHAR",
+        "source_record_id": "VARCHAR",
+        "source_sensor_name": "VARCHAR",
+        "source_latitude": "DOUBLE",
+        "source_longitude": "DOUBLE",
+        "candidate_rows": "BIGINT",
+        "value_variants": "BIGINT",
+        "source_count": "BIGINT",
+        "max_source_rows": "BIGINT",
+        "local_timestamp": "TIMESTAMP",
+        "utc_timestamp": "TIMESTAMP WITH TIME ZONE",
+        "dst_status": "VARCHAR",
+        "preference_rank": "BIGINT",
+        "resolution_status": "VARCHAR"
+      },
+      "missing": {
+        "observation_date": 0,
+        "sensor_id": 0,
+        "hour": 0,
+        "pedestrian_count": 0,
+        "direction_1_count": 139,
+        "direction_2_count": 139,
+        "numeric_parse_error": 0,
+        "source_calendar_inconsistent": 0,
+        "directions_available": 0,
+        "source": 0,
+        "source_file": 0,
+        "source_priority": 0,
+        "source_row_number": 0,
+        "observation_row_id": 0,
+        "source_record_id": 0,
+        "source_sensor_name": 17436,
+        "source_latitude": 17575,
+        "source_longitude": 17575,
+        "candidate_rows": 0,
+        "value_variants": 0,
+        "source_count": 0,
+        "max_source_rows": 0,
+        "local_timestamp": 0,
+        "utc_timestamp": 139,
+        "dst_status": 0,
+        "preference_rank": 0,
+        "resolution_status": 0
+      },
+      "bytes": 356932,
+      "sha256": "d37e14cf9d09e4197290afbaf4003e46bc59b3cb621c2e2a1a421c4b9264962d",
+      "coverage": [
+        "2021-10-03",
+        "2024-12-31"
+      ],
+      "unique_sensors": 104
+    },
+    "pedestrian_duplicate_groups": {
+      "rows": 17436,
+      "columns": 8,
+      "schema": {
+        "sensor_id": "BIGINT",
+        "observation_date": "DATE",
+        "hour": "BIGINT",
+        "candidate_rows": "BIGINT",
+        "value_variants": "BIGINT",
+        "source_count": "BIGINT",
+        "max_source_rows": "BIGINT",
+        "dst_status": "VARCHAR"
+      },
+      "missing": {
+        "sensor_id": 0,
+        "observation_date": 0,
+        "hour": 0,
+        "candidate_rows": 0,
+        "value_variants": 0,
+        "source_count": 0,
+        "max_source_rows": 0,
+        "dst_status": 0
+      },
+      "bytes": 35263,
+      "sha256": "c95a089d74347bed00e0da845162f3d47d5b26fa5941b40c368024c3e879ecea",
+      "coverage": [
+        "2024-12-24",
+        "2024-12-31"
+      ],
+      "unique_sensors": 95
+    },
+    "pedestrian_overlap_review": {
+      "rows": 17436,
+      "columns": 7,
+      "schema": {
+        "sensor_id": "BIGINT",
+        "observation_date": "DATE",
+        "hour": "BIGINT",
+        "candidate_rows": "BIGINT",
+        "source_count": "BIGINT",
+        "value_variants": "BIGINT",
+        "sources": "VARCHAR[]"
+      },
+      "missing": {
+        "sensor_id": 0,
+        "observation_date": 0,
+        "hour": 0,
+        "candidate_rows": 0,
+        "source_count": 0,
+        "value_variants": 0,
+        "sources": 0
+      },
+      "bytes": 35116,
+      "sha256": "db6b2b785dd3cd6ca6a86e62c19f63fcbbedd5553c078b63dd6aee43561b5025",
+      "coverage": [
+        "2024-12-24",
+        "2024-12-31"
+      ],
+      "unique_sensors": 95
+    },
+    "legacy_duplicate_review": {
+      "rows": 510,
+      "columns": 9,
+      "schema": {
+        "sensor_id": "BIGINT",
+        "observation_date": "DATE",
+        "hour": "BIGINT",
+        "candidate_rows": "BIGINT",
+        "count_variants": "BIGINT",
+        "minimum_count": "BIGINT",
+        "maximum_count": "BIGINT",
+        "distinct_source_ids": "BIGINT",
+        "dst_status": "VARCHAR"
+      },
+      "missing": {
+        "sensor_id": 0,
+        "observation_date": 0,
+        "hour": 0,
+        "candidate_rows": 0,
+        "count_variants": 0,
+        "minimum_count": 0,
+        "maximum_count": 0,
+        "distinct_source_ids": 0,
+        "dst_status": 0
+      },
+      "bytes": 4858,
+      "sha256": "59ff21a178cde83165d31a627aedb209ba1b75be44b4d9645d60400614e916a6",
+      "coverage": [
+        "2010-09-01",
+        "2010-09-30"
+      ],
+      "unique_sensors": 17
+    },
+    "sensors": {
+      "rows": 134,
+      "columns": 21,
+      "schema": {
+        "sensor_id": "BIGINT",
+        "sensor_description": "VARCHAR",
+        "sensor_code": "VARCHAR",
+        "installation_date": "DATE",
+        "note": "VARCHAR",
+        "location_type": "VARCHAR",
+        "status": "VARCHAR",
+        "direction_1": "VARCHAR",
+        "direction_2": "VARCHAR",
+        "latitude": "DOUBLE",
+        "longitude": "DOUBLE",
+        "location": "VARCHAR",
+        "coordinates_valid": "BOOLEAN",
+        "coordinates_in_melbourne_region": "BOOLEAN",
+        "has_relocation_evidence": "BOOLEAN",
+        "has_replacement_evidence": "BOOLEAN",
+        "has_upgrade_evidence": "BOOLEAN",
+        "reference_snapshot_date": "DATE",
+        "metadata_only_not_activity_status": "BOOLEAN",
+        "observations_in_analysis_period": "BIGINT",
+        "has_observations_in_analysis_period": "BOOLEAN"
+      },
+      "missing": {
+        "sensor_id": 0,
+        "sensor_description": 0,
+        "sensor_code": 0,
+        "installation_date": 3,
+        "note": 97,
+        "location_type": 0,
+        "status": 0,
+        "direction_1": 34,
+        "direction_2": 34,
+        "latitude": 0,
+        "longitude": 0,
+        "location": 0,
+        "coordinates_valid": 0,
+        "coordinates_in_melbourne_region": 0,
+        "has_relocation_evidence": 0,
+        "has_replacement_evidence": 0,
+        "has_upgrade_evidence": 0,
+        "reference_snapshot_date": 0,
+        "metadata_only_not_activity_status": 0,
+        "observations_in_analysis_period": 0,
+        "has_observations_in_analysis_period": 0
+      },
+      "bytes": 11259,
+      "sha256": "93beb8d8c0187bdcaf747aef1167396e4cfa0ad4039dd70e876becb858f9dd95",
+      "unique_sensors": 134,
+      "geographic_extent": [
+        -37.82590962,
+        -37.7893527,
+        144.9286055,
+        144.98638807
+      ]
+    },
+    "sensor_change_evidence": {
+      "rows": 6,
+      "columns": 5,
+      "schema": {
+        "sensor_id": "BIGINT",
+        "event_type": "VARCHAR",
+        "effective_date": "DATE",
+        "related_sensor_id": "BIGINT",
+        "interpretation": "VARCHAR"
+      },
+      "missing": {
+        "sensor_id": 0,
+        "event_type": 0,
+        "effective_date": 3,
+        "related_sensor_id": 5,
+        "interpretation": 0
+      },
+      "bytes": 1390,
+      "sha256": "e911364f38cf1084d911a77246e91515611dda3434f84ac0281a42c03d35f722",
+      "unique_sensors": 6
+    },
+    "sensor_metadata_review": {
+      "rows": 54,
+      "columns": 8,
+      "schema": {
+        "sensor_id": "BIGINT",
+        "geography_status": "VARCHAR",
+        "metadata_name_mismatch": "BOOLEAN",
+        "sensor_description": "VARCHAR",
+        "metadata_note": "VARCHAR",
+        "first_observation": "DATE",
+        "last_observation": "DATE",
+        "observation_rows": "BIGINT"
+      },
+      "missing": {
+        "sensor_id": 0,
+        "geography_status": 0,
+        "metadata_name_mismatch": 0,
+        "sensor_description": 13,
+        "metadata_note": 19,
+        "first_observation": 0,
+        "last_observation": 0,
+        "observation_rows": 0
+      },
+      "bytes": 3549,
+      "sha256": "dc07a0751f86075b683d6fd4045eb98e14460ea32229edb9eebe878f1bee4ffe",
+      "unique_sensors": 50
+    },
+    "sensor_daily_completeness": {
+      "rows": 187606,
+      "columns": 13,
+      "schema": {
+        "sensor_id": "BIGINT",
+        "first_date": "DATE",
+        "last_date": "DATE",
+        "observation_date": "DATE",
+        "observed_hour_labels": "BIGINT",
+        "observed_unambiguous_hours": "BIGINT",
+        "expected_unambiguous_hours": "BIGINT",
+        "completeness_ratio": "DOUBLE",
+        "pedestrian_total_observed": "HUGEINT",
+        "has_ambiguous_hour": "BOOLEAN",
+        "has_nonexistent_hour": "BOOLEAN",
+        "no_eligible_observations": "BOOLEAN",
+        "is_span_boundary": "BOOLEAN"
+      },
+      "missing": {
+        "sensor_id": 0,
+        "first_date": 0,
+        "last_date": 0,
+        "observation_date": 0,
+        "observed_hour_labels": 0,
+        "observed_unambiguous_hours": 0,
+        "expected_unambiguous_hours": 0,
+        "completeness_ratio": 0,
+        "pedestrian_total_observed": 6220,
+        "has_ambiguous_hour": 0,
+        "has_nonexistent_hour": 0,
+        "no_eligible_observations": 0,
+        "is_span_boundary": 0
+      },
+      "bytes": 1011196,
+      "sha256": "2b00415296b131b7dc8bc860938e0b7c52f30a3358abfa4ecb5042a1dcc1a87a",
+      "coverage": [
+        "2021-01-01",
+        "2026-12-23"
+      ],
+      "unique_sensors": 113
+    },
+    "sensor_outage_intervals": {
+      "rows": 314,
+      "columns": 4,
+      "schema": {
+        "sensor_id": "BIGINT",
+        "start_date": "DATE",
+        "end_date": "DATE",
+        "days_without_eligible_observations": "BIGINT"
+      },
+      "missing": {
+        "sensor_id": 0,
+        "start_date": 0,
+        "end_date": 0,
+        "days_without_eligible_observations": 0
+      },
+      "bytes": 3011,
+      "sha256": "7eba36ddc44248764cf3c2f9dd85985d674142f65cc578885cf9928a895b865b",
+      "unique_sensors": 74
+    },
+    "sensor_year_coverage": {
+      "rows": 549,
+      "columns": 8,
+      "schema": {
+        "sensor_id": "BIGINT",
+        "year": "SMALLINT",
+        "days_in_observed_span": "BIGINT",
+        "days_without_eligible_observations": "BIGINT",
+        "observed_unambiguous_hours": "HUGEINT",
+        "expected_unambiguous_hours": "HUGEINT",
+        "completeness_ratio": "DOUBLE",
+        "pedestrian_total_observed": "HUGEINT"
+      },
+      "missing": {
+        "sensor_id": 0,
+        "year": 0,
+        "days_in_observed_span": 0,
+        "days_without_eligible_observations": 0,
+        "observed_unambiguous_hours": 0,
+        "expected_unambiguous_hours": 0,
+        "completeness_ratio": 0,
+        "pedestrian_total_observed": 0
+      },
+      "bytes": 9695,
+      "sha256": "ac747de1564b9a157ffc6fd3b839f38e79171a9c3bea80c53f34dd2c2917546a",
+      "unique_sensors": 113
+    },
+    "clue_businesses": {
+      "rows": 98566,
+      "columns": 21,
+      "schema": {
+        "census_year": "BIGINT",
+        "block_id": "VARCHAR",
+        "property_id": "VARCHAR",
+        "base_property_id": "VARCHAR",
+        "clue_small_area": "VARCHAR",
+        "trading_name": "VARCHAR",
+        "business_address": "VARCHAR",
+        "industry_code": "VARCHAR",
+        "industry_description": "VARCHAR",
+        "longitude": "DOUBLE",
+        "latitude": "DOUBLE",
+        "point": "VARCHAR",
+        "industry_code_valid": "BOOLEAN",
+        "coordinates_valid": "BOOLEAN",
+        "coordinates_in_melbourne_region": "BOOLEAN",
+        "business_row_id": "VARCHAR",
+        "source_file": "VARCHAR",
+        "rows_at_property_year": "BIGINT",
+        "rows_at_venue_key": "BIGINT",
+        "business_industry_category": "VARCHAR",
+        "geographic_area": "VARCHAR"
+      },
+      "missing": {
+        "census_year": 0,
+        "block_id": 0,
+        "property_id": 0,
+        "base_property_id": 0,
+        "clue_small_area": 0,
+        "trading_name": 1,
+        "business_address": 0,
+        "industry_code": 0,
+        "industry_description": 0,
+        "longitude": 0,
+        "latitude": 0,
+        "point": 0,
+        "industry_code_valid": 0,
+        "coordinates_valid": 0,
+        "coordinates_in_melbourne_region": 0,
+        "business_row_id": 0,
+        "source_file": 0,
+        "rows_at_property_year": 0,
+        "rows_at_venue_key": 0,
+        "business_industry_category": 0,
+        "geographic_area": 0
+      },
+      "bytes": 2872374,
+      "sha256": "25a5e1204a2d6e9abe78b5c0fa289ca62030057ee0bbf35a15b33cf8be0e0bfb",
+      "coverage": [
+        "2021",
+        "2025"
+      ],
+      "geographic_extent": [
+        -37.84971031643806,
+        -37.77587807535433,
+        144.9003850558694,
+        144.99055136914058
+      ]
+    },
+    "hospitality_seating": {
+      "rows": 15752,
+      "columns": 26,
+      "schema": {
+        "census_year": "BIGINT",
+        "block_id": "VARCHAR",
+        "property_id": "VARCHAR",
+        "base_property_id": "VARCHAR",
+        "building_address": "VARCHAR",
+        "clue_small_area": "VARCHAR",
+        "trading_name": "VARCHAR",
+        "business_address": "VARCHAR",
+        "industry_code": "VARCHAR",
+        "industry_description": "VARCHAR",
+        "seating_type": "VARCHAR",
+        "number_of_seats": "BIGINT",
+        "longitude": "DOUBLE",
+        "latitude": "DOUBLE",
+        "location": "VARCHAR",
+        "industry_code_valid": "BOOLEAN",
+        "coordinates_valid": "BOOLEAN",
+        "coordinates_in_melbourne_region": "BOOLEAN",
+        "seating_row_id": "VARCHAR",
+        "source_file": "VARCHAR",
+        "seating_count_valid": "BOOLEAN",
+        "source_seating_type": "VARCHAR",
+        "seating_type_recognized": "BOOLEAN",
+        "rows_at_venue_seating_key": "BIGINT",
+        "business_industry_category": "VARCHAR",
+        "geographic_area": "VARCHAR"
+      },
+      "missing": {
+        "census_year": 0,
+        "block_id": 0,
+        "property_id": 0,
+        "base_property_id": 0,
+        "building_address": 0,
+        "clue_small_area": 0,
+        "trading_name": 0,
+        "business_address": 0,
+        "industry_code": 0,
+        "industry_description": 0,
+        "seating_type": 0,
+        "number_of_seats": 0,
+        "longitude": 0,
+        "latitude": 0,
+        "location": 0,
+        "industry_code_valid": 0,
+        "coordinates_valid": 0,
+        "coordinates_in_melbourne_region": 0,
+        "seating_row_id": 0,
+        "source_file": 0,
+        "seating_count_valid": 0,
+        "source_seating_type": 0,
+        "seating_type_recognized": 0,
+        "rows_at_venue_seating_key": 0,
+        "business_industry_category": 0,
+        "geographic_area": 0
+      },
+      "bytes": 360368,
+      "sha256": "3325c08871b9cb25c144536ff9cde862eca1ec4276834a4e16ef0204dc212b9c",
+      "coverage": [
+        "2021",
+        "2025"
+      ],
+      "geographic_extent": [
+        -37.84971031643806,
+        -37.777493776044736,
+        144.90502131933917,
+        144.9905511015132
+      ]
+    },
+    "hospitality_business_links": {
+      "rows": 15752,
+      "columns": 3,
+      "schema": {
+        "seating_row_id": "VARCHAR",
+        "business_match_count": "BIGINT",
+        "candidate_business_row_ids": "VARCHAR[]"
+      },
+      "missing": {
+        "seating_row_id": 0,
+        "business_match_count": 0,
+        "candidate_business_row_ids": 0
+      },
+      "bytes": 94161,
+      "sha256": "cd723dd09548a3a07657b4c38cfcdf5e0d3b3d4f30a6b7d6e3670474fafcf1bb"
+    }
+  },
+  "run_time": "2026-12-26T04:01:03+11:00",
+  "versions": {
+    "python": "3.13.2",
+    "pandas": "3.1.2",
+    "duckdb": "2.0.1",
+    "pyarrow": "27.0.0"
+  },
+  "raw_sha256_before": {
+    "pedestrian_dataset_metadata_2026_12_26.json": "90ca3021d20083eeb1cd16b8ea93c958642fa1bbc7dac8faa26d70855d9b98aa",
+    "pedestrian_counts_2022_11_to_2024_12.zip": "1d51f011a1c3f373f449b63ba643e893f45fd2d3b2adc82e68e4bcc97baa1502",
+    "sensor_locations.csv": "b5d42cbe706894810c444a535e7a68af41f4ed86f77277a6a5ec77dfa28edbf9",
+    "clue_business_establishments.csv": "db769a2ee5629be9beee9c3f339648e14486ddda94da8f2bfcff993db0d924d1",
+    "pedestrian_counts_2009_to_2022.zip": "5fa1d8fd8a50b0b2eededb85149a541336c2cfe1ab53706a0dbb1e81a526bc8a",
+    "pedestrian_counts_current_export.csv": "fbb3ef2fa61fb3f1f18bc660fa3075c49c5bb4e906fd0793265dd534fb530bf0",
+    "clue_business_establishments_2021_2025.csv": "2c2c292608ec23f05fd42709fa1042ffdc14ff4d3f43a551eb7e634af06107d1",
+    "clue_cafe_restaurant_bistro_seats_2021_2025.csv": "b493c4e214642aca4506301c1d57d5c8e21d95409f03d7afa44f26d015fc2ebe"
+  },
+  "diagnostics": {
+    "resolution_counts": [
+      {
+        "source": "bridge",
+        "resolution_status": "equivalent_duplicate",
+        "rows": 17436
+      },
+      {
+        "source": "bridge",
+        "resolution_status": "selected",
+        "rows": 1482062
+      },
+      {
+        "source": "current",
+        "resolution_status": "selected",
+        "rows": 1635608
+      },
+      {
+        "source": "legacy",
+        "resolution_status": "nonexistent_local_hour",
+        "rows": 139
+      },
+      {
+        "source": "legacy",
+        "resolution_status": "selected",
+        "rows": 1079153
+      }
+    ],
+    "duplicate_classification": [
+      {
+        "dst_status": "ordinary",
+        "value_variants": 1,
+        "max_source_rows": 1,
+        "source_count": 2,
+        "keys": 17436,
+        "rows": 34872.0
+      }
+    ],
+    "overlap_summary": [
+      {
+        "start_date": "2024-12-24 00:00:00",
+        "end_date": "2024-12-31 00:00:00",
+        "keys": 17436,
+        "conflicting_keys": 0.0
+      }
+    ],
+    "count_quality": [
+      {
+        "source": "current",
+        "negative_counts": 0,
+        "missing_counts": 0,
+        "numeric_parse_errors": 0,
+        "calendar_component_mismatches": 0,
+        "negative_directions": 0,
+        "directional_mismatches": 0,
+        "missing_directions": 0
+      },
+      {
+        "source": "bridge",
+        "negative_counts": 0,
+        "missing_counts": 0,
+        "numeric_parse_errors": 0,
+        "calendar_component_mismatches": 0,
+        "negative_directions": 0,
+        "directional_mismatches": 0,
+        "missing_directions": 0
+      },
+      {
+        "source": "legacy",
+        "negative_counts": 0,
+        "missing_counts": 0,
+        "numeric_parse_errors": 0,
+        "calendar_component_mismatches": 0,
+        "negative_directions": 0,
+        "directional_mismatches": 0,
+        "missing_directions": 0
+      }
+    ],
+    "geography_status": [
+      {
+        "geography_status": "withheld_name_mismatch",
+        "rows": 144748,
+        "sensors": 10
+      },
+      {
+        "geography_status": "current_reference_not_historical_proof",
+        "rows": 3632940,
+        "sensors": 95
+      },
+      {
+        "geography_status": "unmatched_sensor_id",
+        "rows": 238688,
+        "sensors": 13
+      },
+      {
+        "geography_status": "withheld_relocation_evidence",
+        "rows": 180447,
+        "sensors": 5
+      }
+    ],
+    "unmatched_sensor_ids": [
+      {
+        "sensor_id": 7,
+        "source_names": "['Birrarung Marr' None]",
+        "first_observation": "2021-01-01 00:00:00",
+        "last_observation": "2024-06-06 00:00:00",
+        "rows": 19929
+      },
+      {
+        "sensor_id": 15,
+        "source_names": "['State Library']",
+        "first_observation": "2021-01-01 00:00:00",
+        "last_observation": "2021-11-30 00:00:00",
+        "rows": 6671
+      },
+      {
+        "sensor_id": 22,
+        "source_names": "['Flinders St-Elizabeth St (East)']",
+        "first_observation": "2021-01-01 00:00:00",
+        "last_observation": "2021-12-31 00:00:00",
+        "rows": 7895
+      },
+      {
+        "sensor_id": 26,
+        "source_names": "['QV Market-Elizabeth St (West)' None]",
+        "first_observation": "2021-01-01 00:00:00",
+        "last_observation": "2023-09-14 00:00:00",
+        "rows": 21921
+      },
+      {
+        "sensor_id": 28,
+        "source_names": "['The Arts Centre' None]",
+        "first_observation": "2021-01-01 00:00:00",
+        "last_observation": "2025-11-20 00:00:00",
+        "rows": 40744
+      },
+      {
+        "sensor_id": 34,
+        "source_names": "['Flinders St-Spark La']",
+        "first_observation": "2021-01-01 00:00:00",
+        "last_observation": "2021-11-23 00:00:00",
+        "rows": 7847
+      },
+      {
+        "sensor_id": 55,
+        "source_names": "['Elizabeth St-La Trobe St (East)' None]",
+        "first_observation": "2021-01-01 00:00:00",
+        "last_observation": "2024-05-22 00:00:00",
+        "rows": 18104
+      },
+      {
+        "sensor_id": 57,
+        "source_names": "['Bourke St Bridge']",
+        "first_observation": "2021-01-01 00:00:00",
+        "last_observation": "2022-10-31 00:00:00",
+        "rows": 14925
+      },
+      {
+        "sensor_id": 64,
+        "source_names": "['Royal Pde - Grattan St' 'Royal Pde-Grattan St' None]",
+        "first_observation": "2021-01-01 00:00:00",
+        "last_observation": "2024-01-16 00:00:00",
+        "rows": 13204
+      },
+      {
+        "sensor_id": 65,
+        "source_names": "['Swanston St - City Square' None]",
+        "first_observation": "2021-01-01 00:00:00",
+        "last_observation": "2024-10-14 00:00:00",
+        "rows": 31258
+      },
+      {
+        "sensor_id": 73,
+        "source_names": "['Bourke St - Spencer St (South)' None]",
+        "first_observation": "2021-01-01 00:00:00",
+        "last_observation": "2023-06-27 00:00:00",
+        "rows": 5110
+      },
+      {
+        "sensor_id": 78,
+        "source_names": "['Harbour Esplanade (West) - Bike Path' None]",
+        "first_observation": "2021-05-01 00:00:00",
+        "last_observation": "2026-02-13 00:00:00",
+        "rows": 40458
+      },
+      {
+        "sensor_id": 122,
+        "source_names": "[None]",
+        "first_observation": "2022-11-01 00:00:00",
+        "last_observation": "2024-06-06 00:00:00",
+        "rows": 10622
+      }
+    ],
+    "coordinate_disagreements": [],
+    "legacy_duplicate_years": [
+      {
+        "year": 2010,
+        "dst_status": "ordinary",
+        "count_variants": 18,
+        "keys": 3,
+        "repeated_rows": 69.0,
+        "first_date": "2010-09-01 00:00:00",
+        "last_date": "2010-09-16 00:00:00"
+      },
+      {
+        "year": 2010,
+        "dst_status": "ordinary",
+        "count_variants": 19,
+        "keys": 7,
+        "repeated_rows": 161.0,
+        "first_date": "2010-09-02 00:00:00",
+        "last_date": "2010-09-28 00:00:00"
+      },
+      {
+        "year": 2010,
+        "dst_status": "ordinary",
+        "count_variants": 20,
+        "keys": 15,
+        "repeated_rows": 345.0,
+        "first_date": "2010-09-01 00:00:00",
+        "last_date": "2010-09-29 00:00:00"
+      },
+      {
+        "year": 2010,
+        "dst_status": "ordinary",
+        "count_variants": 21,
+        "keys": 27,
+        "repeated_rows": 621.0,
+        "first_date": "2010-09-01 00:00:00",
+        "last_date": "2010-09-30 00:00:00"
+      },
+      {
+        "year": 2010,
+        "dst_status": "ordinary",
+        "count_variants": 22,
+        "keys": 59,
+        "repeated_rows": 1357.0,
+        "first_date": "2010-09-01 00:00:00",
+        "last_date": "2010-09-30 00:00:00"
+      },
+      {
+        "year": 2010,
+        "dst_status": "ordinary",
+        "count_variants": 23,
+        "keys": 137,
+        "repeated_rows": 3151.0,
+        "first_date": "2010-09-01 00:00:00",
+        "last_date": "2010-09-30 00:00:00"
+      },
+      {
+        "year": 2010,
+        "dst_status": "ordinary",
+        "count_variants": 24,
+        "keys": 262,
+        "repeated_rows": 6026.0,
+        "first_date": "2010-09-01 00:00:00",
+        "last_date": "2010-09-30 00:00:00"
+      }
+    ],
+    "quarantined_dst_counts": [
+      {
+        "observation_date": "2021-10-03 00:00:00",
+        "dst_status": "nonexistent_spring_forward",
+        "rows": 71,
+        "min_count": 0,
+        "max_count": 0,
+        "nonzero_rows": 0
+      },
+      {
+        "observation_date": "2022-10-02 00:00:00",
+        "dst_status": "nonexistent_spring_forward",
+        "rows": 68,
+        "min_count": 0,
+        "max_count": 0,
+        "nonzero_rows": 0
+      }
+    ],
+    "pre_installation": [],
+    "reference_sensors_without_observations": [
+      {
+        "sensor_id": 80,
+        "sensor_description": "Boyd Community - Rear door",
+        "installation_date": "2021-03-30 00:00:00"
+      },
+      {
+        "sensor_id": 81,
+        "sensor_description": "Boyd Community - Front door",
+        "installation_date": "2021-03-30 00:00:00"
+      },
+      {
+        "sensor_id": 82,
+        "sensor_description": "512 Elizabeth Street",
+        "installation_date": "2021-11-05 00:00:00"
+      },
+      {
+        "sensor_id": 83,
+        "sensor_description": "510 Elizabeth Street",
+        "installation_date": "2021-11-05 00:00:00"
+      },
+      {
+        "sensor_id": 89,
+        "sensor_description": "City Library",
+        "installation_date": "2013-12-11 00:00:00"
+      },
+      {
+        "sensor_id": 90,
+        "sensor_description": "Boyd Community Hub- Library",
+        "installation_date": "2015-08-11 00:00:00"
+      },
+      {
+        "sensor_id": 91,
+        "sensor_description": "Library at The Dock-North side",
+        "installation_date": "2015-06-05 00:00:00"
+      },
+      {
+        "sensor_id": 92,
+        "sensor_description": "Library at The Dock-South side",
+        "installation_date": "2015-06-05 00:00:00"
+      },
+      {
+        "sensor_id": 93,
+        "sensor_description": "East Melbourne Library",
+        "installation_date": "2013-02-02 00:00:00"
+      },
+      {
+        "sensor_id": 94,
+        "sensor_description": "Fitzroy Garden- The Conservatory",
+        "installation_date": "2015-03-02 00:00:00"
+      },
+      {
+        "sensor_id": 95,
+        "sensor_description": "Fitzroy Garden Visitor Centre External",
+        "installation_date": "2015-03-02 00:00:00"
+      },
+      {
+        "sensor_id": 96,
+        "sensor_description": "Fitzroy Garden Visitor Centre Internal",
+        "installation_date": "2015-03-02 00:00:00"
+      },
+      {
+        "sensor_id": 99,
+        "sensor_description": "Town Hall Visitor Centre",
+        "installation_date": "2020-02-02 00:00:00"
+      },
+      {
+        "sensor_id": 102,
+        "sensor_description": "North Melbourne Library",
+        "installation_date": "2018-02-02 00:00:00"
+      },
+      {
+        "sensor_id": 103,
+        "sensor_description": "Kensington Town Hall",
+        "installation_date": "2018-02-02 00:00:00"
+      },
+      {
+        "sensor_id": 104,
+        "sensor_description": "Kathleen Syme Library Main",
+        "installation_date": "2018-02-02 00:00:00"
+      },
+      {
+        "sensor_id": 105,
+        "sensor_description": "Kathleen Syme Library Lib",
+        "installation_date": "2018-02-02 00:00:00"
+      },
+      {
+        "sensor_id": 106,
+        "sensor_description": "Kathleen Syme Library Cafe",
+        "installation_date": "2018-02-02 00:00:00"
+      },
+      {
+        "sensor_id": 116,
+        "sensor_description": "Fitzroy Garden Visitor Centre Cafe Verandah",
+        "installation_date": "2015-03-02 00:00:00"
+      },
+      {
+        "sensor_id": 144,
+        "sensor_description": "narrm ngarrgu Library - Level 1 - Lift 1",
+        "installation_date": "2023-10-23 00:00:00"
+      },
+      {
+        "sensor_id": 145,
+        "sensor_description": "narrm ngarrgu Library - Level 1 - Lift 2",
+        "installation_date": "2023-10-23 00:00:00"
+      },
+      {
+        "sensor_id": 146,
+        "sensor_description": "narrm ngarrgu Library - Level 1 - Lift 3",
+        "installation_date": "2023-10-23 00:00:00"
+      },
+      {
+        "sensor_id": 147,
+        "sensor_description": "narrm ngarrgu Library - Level 1 - Meeting Room Lift 1",
+        "installation_date": "2023-10-23 00:00:00"
+      },
+      {
+        "sensor_id": 148,
+        "sensor_description": "narrm ngarrgu Library - Level 1 - Meeting Room Lift 2",
+        "installation_date": "2023-10-23 00:00:00"
+      },
+      {
+        "sensor_id": 149,
+        "sensor_description": "narrm ngarrgu Library - Level 1 Main Stairs A",
+        "installation_date": "2023-10-23 00:00:00"
+      },
+      {
+        "sensor_id": 150,
+        "sensor_description": "narrm ngarrgu Library - Level 1 Main Stairs B",
+        "installation_date": "2023-10-23 00:00:00"
+      },
+      {
+        "sensor_id": 151,
+        "sensor_description": "narrm ngarrgu Library - Level 2 - Collections Stairs A",
+        "installation_date": "2023-10-23 00:00:00"
+      },
+      {
+        "sensor_id": 152,
+        "sensor_description": "narrm ngarrgu Library - Level 2 - Study Area Lifts 1",
+        "installation_date": "2023-10-23 00:00:00"
+      },
+      {
+        "sensor_id": 153,
+        "sensor_description": "narrm ngarrgu Library - Level 2 - Study Area Lifts 2",
+        "installation_date": "2023-10-23 00:00:00"
+      },
+      {
+        "sensor_id": 154,
+        "sensor_description": "narrm ngarrgu Library - Level 3 Children's Library Door 1",
+        "installation_date": "2023-10-23 00:00:00"
+      },
+      {
+        "sensor_id": 155,
+        "sensor_description": "narrm ngarrgu Library - Level 3 Children's Library Door 2",
+        "installation_date": "2023-10-23 00:00:00"
+      },
+      {
+        "sensor_id": 158,
+        "sensor_description": "514 Elizabeth Street",
+        "installation_date": "2024-01-29 00:00:00"
+      },
+      {
+        "sensor_id": 159,
+        "sensor_description": "516 Elizabeth Street",
+        "installation_date": "2024-01-29 00:00:00"
+      },
+      {
+        "sensor_id": 160,
+        "sensor_description": "City Baths, 420 Swanston Street - Main Entry",
+        "installation_date": "2024-06-04 00:00:00"
+      }
+    ],
+    "business_duplicates": [
+      {
+        "rows_at_shared_property_year": 83426,
+        "rows_at_repeated_venue_key": 0,
+        "missing_trading_names": 1,
+        "invalid_or_missing_coordinates": 0,
+        "invalid_industry_codes": 0
+      }
+    ],
+    "seating_quality": [
+      {
+        "seating_type": "indoor",
+        "rows": 10542,
+        "seats": 729755.0,
+        "invalid_counts": 0,
+        "unrecognized_types": 0,
+        "repeated_venue_type_rows": 0
+      },
+      {
+        "seating_type": "outdoor",
+        "rows": 5210,
+        "seats": 154561.0,
+        "invalid_counts": 0,
+        "unrecognized_types": 0,
+        "repeated_venue_type_rows": 0
+      }
+    ],
+    "hospitality_linkage": [
+      {
+        "business_match_count": 1,
+        "seating_rows": 15752
+      }
+    ],
+    "industry_label_variants": [],
+    "absence_summary": [
+      {
+        "sensor_days": 187606,
+        "unobserved_sensor_days": 6220,
+        "incomplete_sensor_days": 45901
+      }
+    ],
+    "dst_counts": [
+      {
+        "dst_status": "ambiguous_fall_back",
+        "candidate_rows": 461
+      },
+      {
+        "dst_status": "ordinary",
+        "candidate_rows": 4213798
+      },
+      {
+        "dst_status": "nonexistent_spring_forward",
+        "candidate_rows": 139
+      }
+    ]
+  }
+}

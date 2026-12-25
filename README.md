@@ -1,15 +1,17 @@
 # Melbourne in Motion
 
-Phase 1 only: source discovery and feasibility for a standalone, GitHub Pages-hosted data story about City of Melbourne pedestrian activity, urban behaviour and commercial activity (2021–2026).
+Data discovery and engineering for a standalone, GitHub Pages-hosted story about City of Melbourne pedestrian activity, urban behaviour and commercial activity. Pedestrian coverage is 2021–2026 (2026 partial); combined commercial comparisons use 2021–2025. Weather is deferred.
 
 ## Project layout
 
 - `data/raw/` — untouched official source downloads (ignored by Git)
-- `data/processed/` — future derived data (ignored by Git)
+- `data/processed/` — cleaned Zstandard Parquet and review tables (ignored by Git)
 - `notebooks/` — exploratory analysis only
 - `scripts/audit_data.py` — reproducible, read-only raw-data audit
 - `website/` — intentionally empty until a later phase
 - `docs/data_audit.md` — audit findings
+- `scripts/clean_data.py` and `scripts/sql/` — Pandas normalization and DuckDB engineering/validation
+- `docs/data_cleaning.md`, `docs/data_dictionary.md`, `docs/cleaning_qa.json` — generated transformations, schemas and detailed QA
 
 ## Reproduce the audit
 
@@ -21,7 +23,21 @@ The script uses the Python standard library and never modifies files in `data/ra
 
 Phase 1B found and acquired the official November 2022–December 2024 pedestrian attachment, closing the preliminary dataset/date coverage gap. See [data sources and download instructions](docs/data_sources.md) and [Phase 1B findings](docs/phase1b_findings.md). Weather acquisition remains blocked by BOM's automated-access restriction; alternatives are documented for review.
 
-Run `python3 scripts/data_sources.py` to regenerate the source inventory and SHA-256 fingerprints. Python 3.11 or newer is required; there are no external package dependencies.
+Run `python3 scripts/data_sources.py` to regenerate the source inventory and SHA-256 fingerprints. The discovery scripts use only the standard library.
+
+## Run Phase 2
+
+Python 3.13 was used for the pinned dependencies:
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python scripts/clean_data.py
+.venv/bin/python scripts/validate_processed.py
+.venv/bin/python -m unittest discover -s tests -v
+```
+
+After dependency installation, the pipeline runs entirely locally. It regenerates its declared processed files and documentation, verifies raw fingerprints before/after, and preserves unresolved observations in lineage/issues tables. Read [the cleaning report](docs/data_cleaning.md) and [data dictionary](docs/data_dictionary.md) before using the outputs. In particular, missing activity is not zero, current sensor coordinates are not proven historical positions, and repeated/conflicting records need the documented reconciliation policy.
 
 ## Attribution and scope
 
