@@ -1,0 +1,36 @@
+# Source data (downloaded originals; keep locally, not in Git)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS/editor temporary files
+.DS_Store
+*.swp
+*.tmp
+*.part
+*.log
+.env
+.env.*
+!.env.example
+.aws/
+.ssh/
+credentials*
+*secret*
+*.pem
+*.key
+node_modules/
+.pytest_cache/
+.ruff_cache/
+*.csv
+*.parquet
+*.zip
+*.xlsx
+*.sqlite*
