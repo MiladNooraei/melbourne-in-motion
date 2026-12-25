@@ -8,12 +8,13 @@ and does not extract, rename, or rewrite them.
 from __future__ import annotations
 
 import csv
+import hashlib
 import io
-import os
 import sys
 import zipfile
 from collections import Counter
 from datetime import date, datetime
+from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -21,10 +22,15 @@ RAW = ROOT / "data" / "raw"
 OUT = ROOT / "docs" / "data_audit.md"
 
 SOURCES = {
+    "pedestrian_counts_2022_11_to_2024_12.zip": {
+        "name": "Pedestrian hourly counts (November 2022–December 2024 archive)",
+        "url": "https://data.melbourne.vic.gov.au/api/explore/v2.1/catalog/datasets/pedestrian-counting-system-monthly-counts-per-hour/attachments/vi_pedestrianhourlycount_1_nov_2022_to_31_dec_2024zip",
+        "date": "Sensing_Date", "sensor": "Location_ID",
+    },
     "pedestrian_counts_2009_to_2022.zip": {
         "name": "Pedestrian Counting System (historical attachment)",
         "url": "https://data.melbourne.vic.gov.au/api/datasets/1.0/pedestrian-counting-system-monthly-counts-per-hour/attachments/pedestrian_counting_system_monthly_counts_per_hour_may_2009_to_14_dec_2022_csv_zip/",
-        "date": "sensing_date", "sensor": "location_id",
+        "date": "Date_Time", "sensor": "Sensor_ID",
     },
     "pedestrian_counts_current_export.csv": {
         "name": "Pedestrian Counting System (current export)",
@@ -91,9 +97,14 @@ def classify(values: list[str]) -> str:
     return "text"
 
 
+@lru_cache(maxsize=131072)
 def parse_day(value: str) -> date | None:
-    for fmt in ("%Y-%m-%d", "%Y-%m-%dT%H:%M:%S"):
-        try: return datetime.strptime(value[:19], fmt).date()
+    try:
+        return date.fromisoformat(value[:10])
+    except ValueError:
+        pass
+    for fmt in ("%Y-%m-%d", "%Y-%m-%dT%H:%M:%S", "%B %d, %Y %I:%M:%S %p"):
+        try: return datetime.strptime(value, fmt).date()
         except ValueError: pass
     return None
 
@@ -101,6 +112,8 @@ def parse_day(value: str) -> date | None:
 def audit(path: Path, spec: dict) -> dict:
     first_rows, nulls, examples, unique_sensor = [], Counter(), {}, set()
     latitudes, longitudes, statuses = [], [], Counter()
+    sensor_hours = {}
+    repeated_hours = 0
     columns = None
     rows = duplicates = malformed = 0
     signatures, days, years = set(), set(), set()
@@ -109,7 +122,7 @@ def audit(path: Path, spec: dict) -> dict:
         if columns is None:
             columns = list(row)
         rows += 1
-        signature = tuple((col, row.get(col, "")) for col in columns)
+        signature = hashlib.blake2b(repr(tuple(row.get(col, "") for col in columns)).encode(), digest_size=16).digest()
         if signature in signatures: duplicates += 1
         else: signatures.add(signature)
         for col in columns:
@@ -127,6 +140,14 @@ def audit(path: Path, spec: dict) -> dict:
             parsed = parse_day(value)
             if parsed:
                 days.add(parsed); min_day = min(min_day, parsed) if min_day else parsed; max_day = max(max_day, parsed) if max_day else parsed
+                hour = row.get("HourDay", row.get("hourday", row.get("Time")))
+                sensor = row.get(spec.get("sensor", ""))
+                if hour is not None and sensor:
+                    key = (sensor, parsed)
+                    bit = 1 << int(hour)
+                    mask = sensor_hours.get(key, 0)
+                    if mask & bit: repeated_hours += 1
+                    sensor_hours[key] = mask | bit
             elif value and value.isdigit() and len(value) == 4:
                 years.add(int(value))
             elif value:
@@ -141,7 +162,9 @@ def audit(path: Path, spec: dict) -> dict:
             "date_range": (min_day, max_day), "years": (min(years), max(years)) if years else None,
             "gaps": gaps, "malformed_dates": malformed,
             "bbox": (min(latitudes), min(longitudes), max(latitudes), max(longitudes)) if latitudes else None,
-            "statuses": statuses}
+            "statuses": statuses, "repeated_hours": repeated_hours,
+            "incomplete_sensor_days": sum(mask.bit_count() < 24 for mask in sensor_hours.values()),
+            "missing_hours_observed_days": sum(24-mask.bit_count() for mask in sensor_hours.values())}
 
 
 def zip_schema_only(path: Path) -> dict:
@@ -157,7 +180,6 @@ def zip_schema_only(path: Path) -> dict:
 
 
 def main():
-    deep_historical = "--deep-historical" in sys.argv
     lines = ["# Data audit — Melbourne in Motion", "", f"Generated {datetime.now().astimezone().isoformat(timespec='seconds')} by `scripts/audit_data.py`.", "",
              "This is a read-only audit of files in `data/raw`; originals are never transformed or extracted.", "", "## Source verification", "", "| Dataset | Official publisher / coverage | Licence |", "|---|---|---|", "| Pedestrian counts and sensor locations | City of Melbourne Open Data; City of Melbourne sensor network, hourly counts since 2009 | CC BY (portal metadata) |", "| CLUE establishments and seats | City of Melbourne Open Data; CLUE geography (municipality, blocks and small areas), 2002–2025 on the portal | CC BY (portal metadata) |", "| Melbourne weather | Bureau of Meteorology Climate Data Online; Melbourne Daily Weather Observations use Olympic Park station 086338 | CC BY 4.0 unless otherwise noted by BOM |", "", "## Local files", ""]
     schemas = {}
@@ -166,7 +188,7 @@ def main():
         if not path.exists():
             lines += [f"### {spec['name']}", "", "**Status:** not downloaded.", "", f"Official export: <{spec['url']}>", ""]
             continue
-        if path.suffix == ".zip" and not deep_historical:
+        if filename == "pedestrian_counts_2009_to_2022.zip" and "--schema-only-historical" in sys.argv:
             result = zip_schema_only(path); schemas[filename] = result["columns"]
             lines += [f"### {spec['name']}", "", f"- File: `{filename}` ({path.stat().st_size / 1024 / 1024:.2f} MiB compressed; {result['uncompressed_size'] / 1024 / 1024:.2f} MiB CSV)", "- ZIP integrity was verified before this audit. Row-level profiling is intentionally deferred because this is a large 2009–2022 archive; run `python scripts/audit_data.py --deep-historical` for the complete scan.", f"- Official export: <{spec['url']}>", f"- Columns: `{'`, `'.join(result['columns'])}`", ""]
             continue
@@ -179,13 +201,21 @@ def main():
         if result["statuses"]: lines.append("- Sensor status counts: " + ", ".join(f"{key}={value}" for key, value in sorted(result["statuses"].items())))
         if result["date_range"][0]:
             lines.append(f"- Date range: {result['date_range'][0]} to {result['date_range'][1]}; missing calendar-day spans: {len(result['gaps']):,}" + (f" (first: {result['gaps'][0]})" if result['gaps'] else ""))
+            lines.append(f"- Repeated sensor/date/hour keys: {result['repeated_hours']:,}; observed sensor-days with fewer than 24 distinct hour labels: {result['incomplete_sensor_days']:,}; missing hour labels on those days: {result['missing_hours_observed_days']:,}. Diagnostic only: DST, commissioning, outages and partial days require separate interpretation; wholly absent sensor-days are not counted.")
         if result["years"]: lines.append(f"- Census-year range: {result['years'][0]}–{result['years'][1]}")
         if result["malformed_dates"]: lines.append(f"- Unparseable non-empty date values: {result['malformed_dates']:,}")
         lines.append("")
     lines += ["## Cross-dataset feasibility", "", "- **Coverage blocker:** the verified historical attachment is labelled through 14 Dec 2022; the current export begins 24 Dec 2024. The intervening period (including all 2023) is not present in the downloaded files. Resolve this with an official City of Melbourne archive before making continuous 2021–2026 time-series claims.", "- **Schema break:** the archive uses `Date_Time`, `Year`, `Month`, `Mdate`, `Day`, `Time`, `Sensor_ID` and `Hourly_Counts`; the current export uses `sensing_date`, `hourday`, `location_id`, directional counts and `pedestriancount`. A documented field mapping and validation of `Sensor_ID` versus `location_id` are required before appending them.", "- Pedestrian counts join sensor locations on `location_id`. Sensor locations are a current reference table: removals, relocations and status changes must be treated as temporal metadata, not assumed static.", "- CLUE establishment and seat records share `census_year`, `block_id`, `property_id`, `base_property_id`, address/trading-name fields and coordinates where available. Establishment identifiers are location/property-oriented, not stable enterprise IDs.", "- Pedestrian and CLUE have no supplied common key. Integration needs a documented spatial nearest-neighbour or CLUE-block allocation, plus sensitivity checks; address/name matching is not reliable enough as a primary key.", "- Weather joins should use local Melbourne dates. Hourly pedestrian data use Australia/Melbourne time; daily BOM observations must be expanded to each local date, not treated as hourly observations.", "", "## Schema comparison", ""]
     for name, cols in schemas.items(): lines.append(f"- `{name}`: {', '.join(cols)}")
     lines += ["", "## BOM weather acquisition", "", "BOM Climate Data Online is an official free source and states that material is CC BY 4.0 unless otherwise noted. The legacy Daily Weather Observations location page identifies Melbourne (Olympic Park), station 086338, as its source. During this audit the monthly historical file endpoint returned HTTP 403 from BOM, so no weather file has been stored. Do not replace it with a third-party feed. Use the CDO station interface to obtain an official daily export, record its exact URL/station/terms, place the untouched file in `data/raw`, then rerun this script.", ""]
-    OUT.write_text("\n".join(lines), encoding="utf-8")
+    # Phase 1B supersedes the preliminary acquisition conclusions above.
+    lines = [line for line in lines if not line.startswith("- **Coverage blocker:**")]
+    weather_index = lines.index("## BOM weather acquisition")
+    lines = lines[:weather_index]
+    phase1b = ROOT / "docs" / "phase1b_findings.md"
+    if phase1b.exists():
+        lines += [phase1b.read_text(encoding="utf-8")]
+    OUT.write_text("\n".join(lines).replace("\t", "\\t"), encoding="utf-8")
     print(f"Wrote {OUT}")
 
 if __name__ == "__main__": main()
