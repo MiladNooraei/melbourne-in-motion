@@ -23,7 +23,8 @@
     "test:begin-v01": "node scripts/begin-v01-smoke.mjs",
     "test:weekly": "node scripts/weekly-smoke.mjs",
     "test:places": "node scripts/places-smoke.mjs",
-    "test:history": "node scripts/history-smoke.mjs"
+    "test:history": "node scripts/history-smoke.mjs",
+    "test:rhythms": "node scripts/rhythms-smoke.mjs"
   },
   "dependencies": {
     "d3-array": "3.2.4",

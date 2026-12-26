@@ -67,13 +67,17 @@ The reader should see one central question and one primary visual at a time. Sup
 
 ## 4. One City, Many Rhythms — `#rhythms`
 
-- **Question:** Which measured location differences disappear in an average?
-- **Evidence:** Melbourne Central +12.7% versus Lincoln–Swanston (West) −14.8% in matched 2026/2025 comparisons, with exploratory global q-values below 0.05. Their analysed matched samples are 350 and 333 days, respectively. Contemporary weekend/weekday ratios vary from 0.143 at Southern Cross Station to 1.389 at QV Market–Peel St.
-- **Narrative:** contrast the two matched local changes → switch from change to typical profile, marking the period change clearly → compare weekday/weekend shapes → inspect the observed spread of complete daily rates. A place has a measured profile, not an inferred human identity.
-- **Primary/support:** V06 linked location comparison; V07 stepped ridgeline distributions. V05 may be revisited as a supporting interval panel, not counted twice. No definitive cluster map.
-- **Controls:** at most three locations; profile versus historical-effect mode; unit and weekday/weekend controls in profile mode only; absolute hourly rate versus explicitly normalized shape. Historical mode uses its precomputed annual indices/effects. Location choices are constrained to the active cohort; an unsupported ID gets an explanation rather than a substituted estimate.
-- **Limits:** ten-location historical effects and 26-location 2025 profiles are different samples. Histograms are descriptive observed distributions, not forecasts; no KDE or significance band is invented. Matched candidate days and days entering ≥5-date weekly slots are distinct. Footpath widths/detection zones also limit comparisons of counts between points.
-- **Transition:** “Some of those differences become clearest after the working day.”
+- **Question:** Does every street keep the same time, and how consistent are its observed days?
+- **Opening:** compact narrative about morning, afternoon and evening patterns. The data-derived fixed weekday finding contrasts Southern Cross’s 08:00 peak with Melbourne Central’s 17:00 peak: nine hours apart, among the 26 qualifying 2025 locations. Historical percentage changes are not repeated.
+- **V06 / Same city. Different clocks.:** aligned location lines, 24-hour labels, direct peak-hour/value legends, clear daily-share versus hourly-rate units, preview/hold and keyboard/slider inspection. Default locations remain Melbourne Central and Southern Cross.
+- **V07 / How much does a typical day vary?:** aligned empirical histogram facets, original 40 bins/counts, common frequency scale, explicit 1× annual-mean reference, percentage/count options, exact unbinned median and IQR annotations. Descriptive consistency is never represented as a forecast.
+- **Connected controls:** one to three locations, full-name native selectors, add/remove, stable retained colors and weekday/weekend synchronization. Measurement, frequency and inspected time/bin remain visualization-specific. Reset restores the documented defaults in both views.
+- **Retained unique context:** Through the years preserves the original primary ten-location annual local indices; these are not duplicated by V05’s matched weekly-rate changes. Day type does not apply to annual indices. Unsupported annual selections are disclosed, never replaced or silently excluded from the compatible 2025 distribution.
+- **Evidence:** the frozen hourly/distribution/history assets remain unchanged. A 9,027-byte Chapter 04 supplement adds exact unbinned Q1/median/Q3/IQR for the original 52 exposure groups after reproducing every original histogram count. It does not change any original eligibility, frequency or normalization definition.
+- **Supporting information:** two collapsed sections and a three-column guide per figure; human-readable periods, complete evidence, exact downloads, membership/coverage and official attribution.
+- **Limits:** full 2025 complete ordinary days and the 26-location contemporary cohort differ from the ten-location annual cohort and its matched Jan 1–Dec 23 window. Annual 2026 is partial; early reporting changes limit interpretation. Distributions are descriptive, not predictive or causal. Missing days are not zeros.
+- **Connection:** “A daily pattern tells us when. The spread of days tells us how much it varies.”
+- **Transition:** “The daily rhythm changes again after sunset. Follow the city into the night.”
 
 ## 5. Melbourne After Dark — `#night`
 

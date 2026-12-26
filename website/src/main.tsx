@@ -14,6 +14,7 @@ import Pulse from "./Pulse";
 import { PulseOpening } from "./V01";
 import CityOpening from "./CityOpening";
 import HistoryOpening from "./HistoryOpening";
+import RhythmsOpening from "./RhythmsOpening";
 import ChapterLabel from "./ChapterLabel";
 import "./styles.css";
 import "./layout.css";
@@ -67,10 +68,9 @@ const chapters = [
     short: "Rhythms",
     question: "What disappears inside an average?",
     intro:
-      "Melbourne Central rose about 12.7% while Lincoln–Swanston West fell about 14.8% in matched 2026/2025 comparisons. Local profiles differ too; they are measured rhythms, not definitive neighbourhood identities.",
-    takeaway: "Different clocks.",
-    detail: "profile, historical change and observed spread",
-    transition: "Some differences become clearest after the working day.",
+      "Morning rushes, afternoon crowds and evening slowdowns. Melbourne’s monitored locations follow different daily rhythms—and their day-to-day consistency differs, too.",
+    transition:
+      "The daily rhythm changes again after sunset. Follow the city into the night.",
   },
   {
     id: "night",
@@ -370,6 +370,8 @@ function App() {
                 <CityOpening />
               ) : c.id === "plateau" ? (
                 <HistoryOpening />
+              ) : c.id === "rhythms" ? (
+                <RhythmsOpening />
               ) : (
                 <div className="chapter-lead">
                   <ChapterLabel number={c.number} question={c.question ?? ""} />

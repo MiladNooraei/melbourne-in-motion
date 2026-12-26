@@ -1,0 +1,83 @@
+{
+  "status": "passed",
+  "chapter": "04",
+  "date": "2026-12-26",
+  "visualizations": [
+    "V06",
+    "V07"
+  ],
+  "site_primary_visualizations": 14,
+  "focused_browser": {
+    "checks": 5108,
+    "layouts": 54,
+    "errors": [],
+    "external": [],
+    "summaryFallback": true
+  },
+  "scope": {
+    "status": "passed",
+    "existing_source_changes": [
+      "website/src/main.tsx",
+      "website/src/Rhythms.tsx"
+    ],
+    "approved_other_chapters_and_shared_sources_unchanged": true,
+    "main_non_rhythms_blocks_byte_identical": true,
+    "existing_public_files_unchanged": 22,
+    "supplementary_summary_bytes": 9027,
+    "frozen_manifest_unchanged": true,
+    "baseline_commit": "e649ab05ce2c4eaca3c41d43b59d69fb6d1107a3"
+  },
+  "frontend_unit_tests": 41,
+  "python_unit_tests": 13,
+  "frontend_evidence_checks": 90,
+  "supplement_validation": {
+    "groups": 52,
+    "original_bins_reproduced": 2080,
+    "quantiles": "Unbinned DuckDB quantile_cont independently verified against NumPy linear quantiles",
+    "bytes": 9027,
+    "byte_reproducible": true
+  },
+  "all_site_layout_cases": 75,
+  "all_site_smoke_checks": 40,
+  "typescript": "passed",
+  "lint": "passed",
+  "formatting": "passed",
+  "production_build": "passed",
+  "viewports": [
+    [
+      1280,
+      720
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      820,
+      1180
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "published": false,
+  "checkpoint": "Validated; source-only checkpoint authorized. See Git history for commit and remote status.",
+  "minor_polish": {
+    "title": "How much does a typical day vary?",
+    "summary_label": "Typical spread (IQR)",
+    "full_range_default": [
+      0,
+      3.4
+    ],
+    "zoom": "Shared domain includes every occupied bin, annual mean, exact quantiles and held interval, with original-bin padding; no data filtering. Reset restores full range.",
+    "intro_v06_unchanged": true,
+    "visual_inspection": "Full and zoomed views inspected at desktop, tablet and mobile sizes; 2/3-location screenshots saved locally.",
+    "zoomed_accessibility_and_linked_filters": "Passed WCAG 2 A/AA and 2.1 AA axe checks at 1280 and 390 widths after changing location and day type while zoomed."
+  },
+  "report_policy": "Curated validation summary only. Detailed generated reports and screenshots remain ignored under website/test-results/."
+}

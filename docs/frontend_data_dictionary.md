@@ -768,3 +768,21 @@ V03 preserves the saved `rhythm-locations.hourly` mean rates and the original `l
 `website/public/geography/melbourne-context.json` is separate from the frozen Phase 4 analytical manifest. It adds **468,568 bytes** (gzip diagnostic: **137,069 bytes**), loaded only for Places. Total analytical plus geographical data is **2,587,788 bytes**, below the original 10 MB total target. No analytical asset was modified. The original manifest budget describes its original assets only.
 
 The geography contract contains projected bounds, WGS84 extent, roads (name/class/line paths), real water/park polygon rings, named label anchors, flat context meshes, licence/attribution and limitations. Display projection uses the same local equirectangular formula as the original sensor plot. Basemap-only coordinates are simplified at 1.5 m and rounded to 0.1 m; sensor WGS84 coordinates are never rounded, snapped or jittered. Context extends beyond the municipal study for orientation; it is not a coverage polygon. See [geography_sources.md](geography_sources.md) and [places_review.md](places_review.md).
+
+## Chapter 04 exact observed-day summaries
+
+`website/public/data/rhythms/variability-summary.json` is a separate **9,027-byte** supplement, loaded only with Chapter 04. It leaves the original frozen manifest and all existing analytical assets unchanged. Total browser data including geography is now **2,596,815 bytes**; initial analytical payload is unchanged.
+
+The supplement contains `schema_version`, `id`, `meta`, `columns`, and 52 `rows`. One row is a source sensor ID/day-type group. Metadata records the frozen distribution SHA-256, processed input hashes, exact quantile method, period, attribution and limitations. Runtime loading verifies the distribution fingerprint.
+
+| Field | Meaning / unit |
+|---|---|
+| `sensor_id` | Original qualifying location ID |
+| `is_weekend` | Saturday/Sunday versus Monday–Friday |
+| `eligible_days` | Original complete ordinary 2025 days in that group; exactly matches frozen exposures |
+| `day_type_mean_rate` | Mean observed hourly movement rate across those complete days |
+| `q1`, `median`, `q3` | Empirical continuous 25th/50th/75th quantiles of daily rate divided by the location’s full eligible-2025 annual mean; ratio units |
+| `iqr` | `q3 − q1`, middle-half spread in ratio units |
+| `minimum`, `maximum` | Observed unbinned daily relative-rate extremes |
+
+Quantiles use DuckDB `quantile_cont` and NumPy linear interpolation verification on original daily rates, not histogram bin interpolation. The same annual normalizer spans both day types. All 52 exposure counts, original normalizers and 2,080 frozen bins are verified by `scripts/export_rhythms_summary.py`; `--check` reproduces the exact output without writing. These fields describe observed-day spread, never calibrated future probabilities or confidence intervals.

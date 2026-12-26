@@ -150,9 +150,9 @@ try {
   await page.locator("#rhythms").scrollIntoViewIfNeeded();
   await page.locator("#V07").waitFor();
   await page
-    .locator("#rhythms .chapter-controls select")
-    .first()
-    .selectOption("history");
+    .locator("#V06")
+    .getByRole("button", { name: "Through the years", exact: true })
+    .click();
   assert(
     (await page.locator("#V06 figcaption").textContent()).includes(
       "ten-location",

@@ -1,0 +1,608 @@
+/* Chapter 04 only. All source bins, eligibility and profile values are preserved. */
+#rhythms {
+  padding-top: 8px;
+  scroll-margin-top: 76px;
+}
+#rhythms > .rhythms-opening {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 0.6fr);
+  gap: 10px 48px;
+  padding-top: 28px;
+}
+#rhythms .rhythms-opening .chapter-label {
+  margin-bottom: 10px;
+}
+#rhythms .rhythms-opening h2 {
+  font-size: clamp(30px, 2.5vw, 42px);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  margin: 0 0 10px;
+}
+#rhythms .rhythms-opening > div > p {
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0;
+  max-width: 670px;
+}
+#rhythms .rhythms-opening aside {
+  text-align: right;
+  align-self: center;
+}
+#rhythms .rhythms-opening aside > span {
+  color: var(--muted);
+  font-size: 10px;
+}
+#rhythms .rhythms-opening aside > strong {
+  display: block;
+  font:
+    400 38px/1.2 Georgia,
+    serif;
+  letter-spacing: -0.035em;
+  color: var(--violet);
+  margin: 4px 0;
+}
+#rhythms .rhythms-opening aside > p {
+  font-size: 11px;
+  line-height: 1.5;
+  margin: 4px 0;
+}
+#rhythms .rhythms-opening > small {
+  grid-column: 1/-1;
+  font-size: 10px;
+  color: var(--muted);
+}
+#rhythms > .chapter-body {
+  margin-top: 14px;
+}
+#rhythms .rhythms-heading h3 {
+  font-size: 26px;
+  line-height: 1.2;
+  margin: 0;
+}
+#rhythms .rhythms-heading .eyebrow {
+  font-size: 9px;
+  white-space: nowrap;
+}
+#rhythms .rhythms-figure {
+  padding-top: 0;
+  scroll-margin-top: 76px;
+}
+#rhythms .rhythm-controls,
+#rhythms .rhythm-shared-controls {
+  display: grid;
+  gap: 7px;
+}
+#rhythms .rhythm-segment {
+  display: flex;
+  gap: 5px;
+}
+#rhythms .rhythm-segment > button {
+  flex: 1;
+  min-width: 0;
+  min-height: 32px;
+  padding: 5px 7px;
+  font-size: 11px;
+  line-height: 1.35;
+}
+#rhythms button[aria-pressed="true"] {
+  border-color: var(--amber);
+  background: #252b3b;
+}
+#rhythms .rhythm-locations {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+#rhythms .rhythm-locations legend {
+  font-size: 10px;
+  color: var(--muted);
+  margin: 0 0 5px;
+  padding: 0;
+}
+#rhythms .rhythm-location-row {
+  display: flex;
+  gap: 5px;
+  min-width: 0;
+}
+#rhythms .rhythm-location-control {
+  display: grid;
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  border: 1px solid var(--rule);
+  border-left: 3px solid;
+  background: var(--surface);
+}
+#rhythms .rhythm-location-control select {
+  grid-area: 1/1;
+  appearance: none;
+  color: transparent;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  min-width: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 38px;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+}
+#rhythms .rhythm-location-control select option {
+  color: var(--text);
+  background: var(--surface);
+}
+#rhythms .rhythm-location-control:focus-within {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+}
+#rhythms .rhythm-location-control::after {
+  content: "⌄";
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--muted);
+}
+#rhythms .rhythm-location-name {
+  grid-area: 1/1;
+  pointer-events: none;
+  padding: 8px 25px 8px 9px;
+  font-size: 11px;
+  line-height: 1.35;
+  align-self: center;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+#rhythms .rhythm-remove {
+  min-width: 30px;
+  min-height: 38px;
+  padding: 0;
+  font-size: 19px;
+  border-color: var(--rule);
+}
+#rhythms .rhythm-add-reset {
+  display: flex;
+  gap: 6px;
+}
+#rhythms .rhythm-add-reset button {
+  flex: 1;
+  padding: 5px 6px;
+  min-height: 32px;
+  font-size: 10px;
+}
+#rhythms .rhythm-shared-note {
+  font-size: 9px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+#rhythms .rhythm-profile-insight {
+  border-top: 1px solid var(--rule);
+  padding-top: 9px;
+}
+#rhythms .rhythm-profile-insight > p {
+  font-size: 11px;
+  line-height: 1.5;
+  padding: 0;
+  margin: 0 0 9px;
+}
+#rhythms .rhythm-profile-insight .slider {
+  margin: 5px 0;
+  font-size: 10px;
+  gap: 3px;
+}
+#rhythms .rhythm-profile-insight input {
+  min-height: 28px;
+}
+#rhythms .rhythm-bin-insight {
+  border-top: 1px solid var(--rule);
+  padding-top: 9px;
+}
+#rhythms .rhythm-bin-insight > span,
+#rhythms .rhythm-bin-insight > small {
+  display: block;
+  font-size: 10px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+#rhythms .rhythm-bin-insight h4 {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.35;
+  margin: 5px 0;
+}
+#rhythms .rhythm-bin-insight > strong {
+  display: block;
+  font:
+    400 34px/1.1 Georgia,
+    serif;
+  margin: 7px 0;
+}
+#rhythms .rhythm-bin-insight > strong > span {
+  font:
+    400 11px/1.3 Inter,
+    system-ui,
+    sans-serif;
+  color: var(--muted);
+}
+#rhythms .rhythm-bin-insight > p {
+  font-size: 11px;
+  line-height: 1.5;
+  margin: 7px 0;
+  padding: 0;
+}
+#rhythms .rhythm-unavailable {
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--amber);
+}
+#rhythms .rhythm-peak-legend {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  flex: 0 0 auto;
+}
+#rhythms .rhythm-peak-legend:has(> div:only-child) {
+  grid-template-columns: 1fr;
+}
+#rhythms .rhythm-peak-legend.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+#rhythms .rhythm-peak-legend > div {
+  border-top: 1px solid;
+  padding-top: 6px;
+}
+#rhythms .rhythm-peak-legend span {
+  display: block;
+  font-size: 11px;
+  line-height: 1.35;
+}
+#rhythms .rhythm-peak-legend strong {
+  display: block;
+  font:
+    400 24px/1.2 Georgia,
+    serif;
+  margin: 3px 0;
+}
+#rhythms .rhythm-peak-legend small {
+  display: block;
+  font-size: 10px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+#rhythms .rhythm-profile-canvas {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}
+#rhythms .figure svg {
+  display: block;
+  min-width: 0;
+}
+#rhythms .figure svg text {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+#rhythms .rhythm-axis-title,
+#rhythms .rhythm-axis-label,
+#rhythms .rhythm-axis text {
+  fill: var(--muted);
+  font-size: 11px;
+}
+#rhythms .rhythm-axis line {
+  stroke: #273145;
+  stroke-width: 1;
+}
+#rhythms .rhythm-reference-label {
+  fill: var(--text);
+  font-size: 10px;
+}
+#rhythms .rhythm-profile-canvas svg:focus-visible {
+  outline: 1px solid var(--amber);
+  outline-offset: 3px;
+}
+#rhythms .rhythm-hover-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 5px 14px;
+  flex: 0 0 auto;
+  font-size: 10px;
+  line-height: 1.4;
+}
+#rhythms .rhythm-hover-strip > strong {
+  font-size: 11px;
+  font-weight: 500;
+}
+#rhythms .rhythm-hover-strip > span {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+}
+#rhythms .rhythm-hover-strip i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  display: inline-block;
+}
+#rhythms .rhythm-chart-note {
+  font-size: 10px;
+  line-height: 1.4;
+  margin: 0;
+  color: var(--muted);
+  flex: 0 0 auto;
+}
+#rhythms .rhythm-distribution-key {
+  flex: 0 0 auto;
+}
+#rhythms .rhythm-distribution-key > strong {
+  font-size: 12px;
+  display: block;
+  font-weight: 500;
+}
+#rhythms .rhythm-distribution-key > span {
+  font-size: 10px;
+  color: var(--muted);
+}
+#rhythms .rhythm-hist-panels {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+#rhythms .rhythm-hist-facet {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+#rhythms .rhythm-facet-title {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: baseline;
+  flex: 0 0 auto;
+}
+#rhythms .rhythm-facet-title > strong {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+#rhythms .rhythm-facet-title > span {
+  font-size: 10px;
+  color: var(--muted);
+  text-align: right;
+  flex-shrink: 0;
+}
+#rhythms .rhythm-facet-title b {
+  font-weight: 500;
+  color: var(--text);
+}
+#rhythms .rhythm-facet-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 9px;
+  flex: 0 0 auto;
+}
+#rhythms .rhythm-hist-canvas {
+  flex: 1;
+  min-height: 0;
+}
+#rhythms [data-hist-location] {
+  cursor: pointer;
+}
+#rhythms [data-hist-location]:focus-visible {
+  outline: none;
+}
+#rhythms [data-hist-location]:focus-visible .rhythm-bin-hit {
+  stroke: var(--text);
+  stroke-width: 1.5;
+}
+#rhythms .rhythm-hist-xaxis {
+  height: 48px;
+  width: 100%;
+  flex: 0 0 48px;
+}
+#rhythms .rhythms-connection {
+  font:
+    400 clamp(20px, 2vw, 28px)/1.4 Georgia,
+    serif;
+  margin: 24px 0 32px;
+  max-width: none;
+}
+#rhythms .figure-tools {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+#rhythms .rhythm-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  padding: 12px 0;
+}
+#rhythms .rhythm-guide-grid h4 {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 6px 0 12px;
+}
+#rhythms .rhythm-guide-grid p,
+#rhythms .figure-tools > details > p {
+  font-size: 12px;
+  line-height: 1.75;
+}
+#rhythms .rhythm-download-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 12px 0;
+}
+#rhythms .table-scroll {
+  max-height: none;
+}
+#rhythms .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+@media (min-width: 1024px) {
+  #rhythms .figure-stage {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    grid-template-rows: 42px minmax(0, 1fr);
+    gap: 10px 28px;
+  }
+  #rhythms .rhythms-heading {
+    grid-area: 1/1/2/3;
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+  }
+  #rhythms .figure-rail {
+    grid-area: 2/1;
+    gap: 10px;
+  }
+  #rhythms .figure-visual {
+    grid-area: 2/2;
+    gap: 8px;
+    justify-content: stretch;
+  }
+}
+@media (min-width: 1024px) and (min-height: 850px) {
+  #rhythms #V06 .figure-stage {
+    height: calc(
+      100dvh - 68px - 20px - var(--rhythms-opening-space, 190px) -
+        var(--figure-footer, 85px)
+    );
+  }
+}
+@media (max-width: 1023px) {
+  #rhythms > .rhythms-opening {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding-top: 24px;
+  }
+  #rhythms .rhythms-opening aside {
+    text-align: left;
+  }
+  #rhythms .rhythms-heading {
+    margin-bottom: 18px;
+  }
+  #rhythms .rhythms-heading h3 {
+    font-size: 27px;
+    margin-top: 6px;
+  }
+  #rhythms .rhythm-segment > button,
+  #rhythms .rhythm-add-reset button {
+    min-height: 42px;
+    font-size: 12px;
+  }
+  #rhythms .rhythm-location-control select,
+  #rhythms .rhythm-remove {
+    min-height: 44px;
+  }
+  #rhythms .rhythm-location-name {
+    font-size: 12px;
+    padding-block: 10px;
+  }
+  #rhythms .figure-readout {
+    margin-top: 16px;
+  }
+  #rhythms .figure-visual {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    gap: 12px;
+  }
+  #rhythms .rhythm-profile-canvas {
+    height: 340px;
+    flex: none;
+  }
+  #rhythms .rhythm-peak-legend {
+    gap: 12px;
+  }
+  #rhythms .rhythm-peak-legend.three {
+    grid-template-columns: 1fr;
+  }
+  #rhythms .rhythm-peak-legend.three > div {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 3px 10px;
+  }
+  #rhythms .rhythm-peak-legend.three small {
+    grid-column: 1/-1;
+  }
+  #rhythms .rhythm-facet-title {
+    flex-wrap: wrap;
+    gap: 3px;
+  }
+  #rhythms .rhythm-facet-title > span {
+    text-align: left;
+  }
+  #rhythms .rhythm-hist-panels {
+    flex: none;
+    gap: 22px;
+  }
+  #rhythms .rhythm-hist-facet {
+    flex: none;
+  }
+  #rhythms .rhythm-hist-canvas {
+    height: 150px;
+    flex: none;
+  }
+  #rhythms .rhythm-guide-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  #rhythms .figure-tools {
+    display: block;
+  }
+}
+
+#rhythms .figure-visual > .rhythm-unavailable {
+  margin: 0;
+  flex: 0 0 auto;
+}
+
+@media (min-width: 1024px) {
+  #rhythms #V07 .rhythm-controls,
+  #rhythms #V07 .rhythm-shared-controls {
+    gap: 5px;
+  }
+}
+
+/* V07-only optional extent control; V06 and the chapter opening are unchanged. */
+#rhythms .rhythm-distribution-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+#rhythms .rhythm-distribution-heading > strong {
+  font-size: 12px;
+  font-weight: 500;
+}
+#rhythms .rhythm-zoom-toggle {
+  flex: 0 0 auto;
+  min-height: 30px;
+  padding: 4px 8px;
+  font-size: 10px;
+}
+@media (max-width: 1023px) {
+  #rhythms .rhythm-zoom-toggle {
+    min-height: 42px;
+    font-size: 12px;
+  }
+}

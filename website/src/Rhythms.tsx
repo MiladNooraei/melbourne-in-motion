@@ -1,249 +1,378 @@
-import { ChartFrame } from "./ui";
 import { useState } from "react";
-import { useAsset, rows, num, type Row } from "./data";
-import { Figure, Select, Loading, MultiLocations, useName, COLORS } from "./ui";
-import { Lines } from "./charts";
+import { useAsset, rows, num, fmt } from "./data";
+import { Loading, useName } from "./ui";
+import RhythmsFrame from "./RhythmsFrame";
+import RhythmControls from "./RhythmControls";
+import RhythmProfile from "./RhythmProfile";
+import RhythmDistribution, { type BinSelection } from "./RhythmDistribution";
+import RhythmsDetails from "./RhythmsDetails";
+import useRhythmSummary from "./useRhythmSummary";
+import {
+  DEFAULT_LOCATIONS,
+  addComparison,
+  changeComparison,
+  profileFor,
+  histogramFor,
+  summaryRows,
+  time24,
+} from "./rhythms-data";
+import "./rhythms.css";
 export default function Rhythms() {
-  const a = useAsset("rhythm-locations"),
-    h = useAsset("history"),
-    dist = useAsset("distributions");
-  const [mode, setMode] = useState("profile"),
-    [day, setDay] = useState("weekday"),
-    [measure, setMeasure] = useState("shape"),
-    [selected, setSelected] = useState([3, 9]),
-    [frequency, setFrequency] = useState("fraction");
-  const name = useName();
-  if (!a.data || !h.data || !dist.data)
+  const profile = useAsset("rhythm-locations"),
+    history = useAsset("history"),
+    distribution = useAsset("distributions"),
+    summary = useRhythmSummary(),
+    name = useName();
+  const [locations, setLocations] = useState(DEFAULT_LOCATIONS),
+    [weekend, setWeekend] = useState(false),
+    [mode, setMode] = useState("daily"),
+    [metric, setMetric] = useState("share"),
+    [frequency, setFrequency] = useState("percent"),
+    [zoom, setZoom] = useState(false),
+    [hour, setHour] = useState(8),
+    [year, setYear] = useState(2026),
+    [bin, setBin] = useState<BinSelection | null>(null),
+    [preview, setPreview] = useState<BinSelection | null>(null);
+  if (!profile.data || !history.data || !distribution.data)
     return (
       <Loading
-        error={a.error || h.error || dist.error}
+        error={profile.error || history.error || distribution.error}
         retry={() => {
-          a.retry();
-          h.retry();
-          dist.retry();
+          profile.retry();
+          history.retry();
+          distribution.retry();
         }}
       />
     );
-  const ids = [
-    ...new Set(rows(a.data, "hourly").map((r) => num(r, "sensor_id"))),
-  ];
-  const historical = [2, 3, 9, 24, 41, 54, 58, 62, 67, 72];
-  const allowed = mode === "profile" ? ids : historical;
-  const active = selected.filter((id) => allowed.includes(id));
-  const hourly = rows(a.data, "hourly").filter(
-    (r) => r.is_weekend === (day === "weekend"),
-  );
-  const local = rows(h.data, "local_indices");
-  const field =
-    mode === "history"
+  const a = profile.data,
+    h = history.data,
+    d = distribution.data,
+    ids = [...new Set(rows(a, "hourly").map((r) => num(r, "sensor_id")))].sort(
+      (a, b) => name(a).localeCompare(name(b)),
+    ),
+    distIDs = [
+      ...new Set(rows(d, "exposures").map((r) => num(r, "sensor_id"))),
+    ];
+  if (ids.length !== distIDs.length || !ids.every((id) => distIDs.includes(id)))
+    throw Error("Incompatible daily profile and distribution cohorts");
+  const annual = mode === "annual",
+    field = annual
       ? "index_2021_100"
-      : measure === "shape"
+      : metric === "share"
         ? "profile_percent"
-        : "movements_per_hour";
-  const source = mode === "history" ? local : hourly;
-  const selectedRows = source.filter((r) =>
-    active.includes(num(r, "sensor_id")),
+        : "movements_per_hour",
+    historical = rows(h, "local_indices"),
+    eligible = new Set(historical.map((r) => num(r, "sensor_id"))),
+    unsupported = locations.filter((l) => annual && !eligible.has(l.id));
+  const series = locations.map((location) => ({
+      location,
+      data: annual
+        ? historical
+            .filter((r) => r.sensor_id === location.id)
+            .sort((a, b) => num(a, "year") - num(b, "year"))
+        : profileFor(a, location.id, weekend),
+    })),
+    selectedRows = series.flatMap((s) =>
+      s.data.map((r) => ({ ...r, location: name(s.location.id) })),
+    ),
+    bins = locations.flatMap((l) => histogramFor(d, l.id, weekend)),
+    stats = summary.data
+      ? summaryRows(summary.data).filter(
+          (r) =>
+            r.is_weekend === weekend &&
+            locations.some((l) => l.id === r.sensor_id),
+        )
+      : [],
+    edges = d.parameters.bin_edges as number[];
+  const selectedBin =
+      bin && locations.some((l) => l.id === bin.id)
+        ? bin
+        : {
+            id: locations[0].id,
+            bin: Math.max(
+              0,
+              edges.findIndex((v, i) => v <= 1 && edges[i + 1] > 1),
+            ),
+          },
+    inspected =
+      preview && locations.some((l) => l.id === preview.id)
+        ? preview
+        : selectedBin,
+    active = bins.find(
+      (r) => r.sensor_id === inspected.id && r.bin_index === inspected.bin,
+    );
+  function reset() {
+    setLocations(DEFAULT_LOCATIONS);
+    setWeekend(false);
+    setMode("daily");
+    setMetric("share");
+    setFrequency("percent");
+    setZoom(false);
+    setHour(8);
+    setYear(2026);
+    setBin(null);
+    setPreview(null);
+  }
+  function replace(i: number, id: number) {
+    setLocations((v) => changeComparison(v, i, id));
+    setPreview(null);
+  }
+  function remove(id: number) {
+    setLocations((v) => (v.length > 1 ? v.filter((l) => l.id !== id) : v));
+    setPreview(null);
+  }
+  const shared = (id: string) => (
+    <RhythmControls
+      id={id}
+      locations={locations}
+      ids={ids}
+      weekend={weekend}
+      name={name}
+      onReplace={replace}
+      onRemove={remove}
+      onAdd={() => setLocations((v) => addComparison(v, ids))}
+      onDay={(v) => {
+        setWeekend(v);
+        setPreview(null);
+      }}
+      onReset={reset}
+      dayDisabled={id === "V06" && annual}
+    />
   );
-  const hist = rows(dist.data, "histograms").filter(
-    (r) =>
-      active.includes(num(r, "sensor_id")) &&
-      r.is_weekend === (day === "weekend"),
-  );
-  const exposures = rows(dist.data, "exposures");
-  const edges = dist.data.parameters.bin_edges as number[];
-  const frequencies = hist.map<
-    Row & { bin_start: number; bin_end: number; fraction: number }
-  >((r) => ({
-    ...r,
-    bin_start: edges[num(r, "bin_index")],
-    bin_end: edges[num(r, "bin_index") + 1],
-    fraction:
-      num(r, "days") /
-      num(
-        exposures.find(
-          (e) => e.sensor_id === r.sensor_id && e.is_weekend === r.is_weekend,
-        )!,
-        "eligible_days",
-      ),
-  }));
-  const maxY =
-    Math.max(
-      ...frequencies.map((r) =>
-        frequency === "fraction" ? r.fraction : num(r, "days"),
-      ),
-    ) || 1;
-  const sharedControls = (
-    <>
-      <div className="chapter-controls">
-        <Select
-          label="Comparison mode"
-          value={mode}
-          onChange={(v) => setMode(v)}
-          options={["profile", "history"]}
-        />
-        <MultiLocations ids={allowed} selected={active} set={setSelected} />
-        {active.length !== selected.length && (
-          <p className="notice">
-            A selected location is outside the ten-location historical cohort.
-            Choose an eligible replacement; no historical estimate was
-            substituted.
-          </p>
-        )}
-        <div className="controls">
-          <Select
-            label="Clock day (profiles and spread)"
-            value={day}
-            onChange={setDay}
-            options={["weekday", "weekend"]}
-          />
-          <Select
-            label="Profile unit"
-            disabled={mode === "history"}
-            value={measure}
-            onChange={setMeasure}
-            options={["shape", "rate"]}
-          />
-        </div>
-      </div>
-    </>
-  );
+  const profileCaption = annual
+    ? `Primary ten-location annual cohort · ${locations.length - unsupported.length} selected eligible locations · 2021 = 100 · 1 January–23 December each year; 2026 partial. No index confidence intervals.`
+    : `2025 · ${weekend ? "Weekends" : "Weekdays"} · ${locations.length} of 26 qualifying locations · Complete ordinary 24-hour days · ${metric === "share" ? "Daily activity share (%)" : "Mean movements per observed hour"}.`;
+  const distributionCaption = `2025 · ${weekend ? "Weekends" : "Weekdays"} · ${locations.length} of 26 qualifying locations · Daily mean hourly rate ÷ location annual mean · ${frequency === "percent" ? "Percentage of observed days" : "Number of observed days"} · Original 40 bins, no smoothing.`;
   return (
     <>
-      <Figure
+      <RhythmsFrame
         id="V06"
-        controls={sharedControls}
-        title="One average, many local rhythms"
-        data={selectedRows}
-        caption={
-          mode === "history"
-            ? "Primary ten-location cohort · calendar-standardized annual local indices, 2021 = 100 · Jan 1–Dec 23; partial 2026."
-            : `2025 complete ordinary days · selected locations · ${day} · ${measure === "shape" ? "normalized 24-hour profile (%)" : "mean movements/hour"}. Historical effects are in V05.`
+        title="Same city. Different clocks."
+        caption={profileCaption}
+        controls={
+          <div className="rhythm-controls">
+            <div
+              className="rhythm-view-mode rhythm-segment"
+              role="group"
+              aria-label="Activity view"
+            >
+              {[
+                ["daily", "Daily rhythms"],
+                ["annual", "Through the years"],
+              ].map(([v, label]) => (
+                <button
+                  key={v}
+                  aria-pressed={mode === v}
+                  onClick={() => setMode(v)}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+            {shared("V06")}
+            {!annual && (
+              <div
+                className="rhythm-metric rhythm-segment"
+                role="group"
+                aria-label="Activity measurement"
+              >
+                {[
+                  ["share", "Daily activity share"],
+                  ["rate", "Movements per hour"],
+                ].map(([v, label]) => (
+                  <button
+                    key={v}
+                    aria-pressed={metric === v}
+                    onClick={() => setMetric(v)}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
         }
-        meta={mode === "history" ? h.data : a.data}
+        insight={
+          <div className="rhythm-profile-insight">
+            <p>
+              {annual
+                ? "Annual indices show the path between years; V05 compares matched changes."
+                : metric === "share"
+                  ? "Compare when each location’s daily activity happens—not how many movements it records."
+                  : "Compare mean movements recorded in each hour. A higher daily share need not mean a higher movement rate."}
+            </p>
+            <label className="slider">
+              <span>
+                {annual
+                  ? `Explore a year · ${year}${year === 2026 ? " (partial)" : ""}`
+                  : `Explore the time · ${time24(hour)}–${time24(hour + 1)}`}
+              </span>
+              <input
+                type="range"
+                min={annual ? 2021 : 0}
+                max={annual ? 2026 : 23}
+                value={annual ? year : hour}
+                aria-label={annual ? "Explore a year" : "Explore the time"}
+                aria-valuetext={
+                  annual
+                    ? String(year)
+                    : `${time24(hour)} to ${time24(hour + 1)}`
+                }
+                onChange={(e) =>
+                  annual ? setYear(+e.target.value) : setHour(+e.target.value)
+                }
+              />
+            </label>
+          </div>
+        }
+        tools={
+          <RhythmsDetails
+            id="V06"
+            kind={annual ? "annual" : "daily"}
+            data={annual ? h : a}
+            table={selectedRows}
+            caption={profileCaption}
+            locations={locations}
+            name={name}
+            history={h}
+            stats={[]}
+          />
+        }
       >
-        {active.length ? (
-          <Lines
-            series={active.map((id) => ({
-              label: name(id),
-              data: source.filter((r) => num(r, "sensor_id") === id),
-            }))}
-            xKey={mode === "history" ? "year" : "hour"}
-            yKey={field}
-            xLabel={
-              mode === "history"
-                ? "Year · 2026 partial"
-                : "Hour / Melbourne local time"
-            }
-            yLabel={
-              mode === "history"
-                ? "Index / 2021 = 100"
-                : measure === "shape"
-                  ? "Profile / %"
-                  : "Movements / hour"
-            }
-            baseline={mode === "history" ? 100 : undefined}
+        {series.some((s) => s.data.length) ? (
+          <RhythmProfile
+            series={series}
+            field={field}
+            annual={annual}
+            selected={annual ? year : hour}
+            onSelect={annual ? setYear : setHour}
+            name={name}
           />
         ) : (
-          <p>No selected location belongs to this cohort. Use Add location.</p>
+          <p className="rhythm-unavailable" role="status">
+            No annual histories for the selected locations. Choose a location in
+            the original historical cohort or return to Daily rhythms.
+          </p>
         )}
-      </Figure>
-      <Figure
+      </RhythmsFrame>
+      <p className="rhythms-connection">
+        A daily pattern tells us when. The spread of days tells us how much it
+        varies.
+      </p>
+      <RhythmsFrame
         id="V07"
-        title="A typical day is a range, not a promise"
-        data={frequencies}
-        caption={`2025 ${day} complete days · daily mean hourly rate / location annual mean · ${frequency === "fraction" ? "fraction of eligible observed days" : "observed days per bin"} · 40 fixed bins, no fitted density.`}
-        meta={dist.data}
-
+        title="How much does a typical day vary?"
+        caption={distributionCaption}
         controls={
-          <>
-            <MultiLocations ids={allowed} selected={active} set={setSelected} />
-            <Select
-              label="Clock day"
-              value={day}
-              onChange={setDay}
-              options={["weekday", "weekend"]}
-            />
-            <Select
-              label="Frequency unit"
-              value={frequency}
-              onChange={setFrequency}
-              options={["fraction", "count"]}
-            />
-          </>
+          <div className="rhythm-controls">
+            {shared("V07")}
+            <div
+              className="rhythm-frequency rhythm-segment"
+              role="group"
+              aria-label="Frequency measurement"
+            >
+              {[
+                ["percent", "Percentage of observed days"],
+                ["count", "Number of observed days"],
+              ].map(([v, label]) => (
+                <button
+                  key={v}
+                  aria-pressed={frequency === v}
+                  onClick={() => setFrequency(v)}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+          </div>
         }
-        context={
-          <>
-            <p>
-              Zero-height bins mean no observed day in that interval. They do
-              not represent unobserved days or a forecast. Empty periods were
-              excluded rather than filled.
-            </p>
-          </>
+        insight={
+          <div
+            className="rhythm-bin-insight"
+            aria-live={preview ? "off" : "polite"}
+          >
+            <span>
+              {preview ? "Preview" : "Selected interval"} ·{" "}
+              {weekend ? "Weekends" : "Weekdays"}
+            </span>
+            <h4
+              style={{
+                color: locations.find((l) => l.id === inspected.id)?.color,
+              }}
+            >
+              {name(inspected.id)}
+            </h4>
+            {active ? (
+              <>
+                <strong>
+                  {active.days} <span>observed days</span>
+                </strong>
+                <p>
+                  {fmt(active.percent, 2)}% of {active.eligible_days} eligible
+                  days fall between{" "}
+                  <b>
+                    {fmt(active.bin_start, 3)}× and {fmt(active.bin_end, 3)}×
+                  </b>{" "}
+                  the annual mean.
+                </p>
+              </>
+            ) : (
+              <p>
+                Observation unavailable; never interpreted as zero activity.
+              </p>
+            )}
+            <small>
+              Hover to preview · Click to hold · Arrow keys explore.
+            </small>
+            {summary.error && (
+              <p role="alert">
+                Exact summaries unavailable. Histograms still show the validated
+                bins. <button onClick={summary.retry}>Retry summaries</button>
+              </p>
+            )}
+            {!summary.data && !summary.error && (
+              <p role="status">Loading exact daily summaries…</p>
+            )}
+          </div>
+        }
+        tools={
+          <RhythmsDetails
+            id="V07"
+            kind="spread"
+            data={d}
+            table={bins.map((r) => ({
+              ...r,
+              location: name(num(r, "sensor_id")),
+            }))}
+            caption={distributionCaption}
+            locations={locations}
+            name={name}
+            summary={summary.data}
+            stats={stats}
+          />
         }
       >
-        <ChartFrame>
-          <svg
-            viewBox={`0 0 760 ${active.length * 125 + 55}`}
-            role="img"
-            aria-label="Stepped empirical daily-rate ridgelines"
-          >
-            {active.map((id, i) => {
-              const bins = frequencies
-                .filter((r) => num(r, "sensor_id") === id)
-                .sort((a, b) => num(a, "bin_index") - num(b, "bin_index"));
-              return (
-                <g key={id} transform={`translate(0 ${i * 125})`}>
-                  <text x="65" y="20" fill={COLORS[i]}>
-                    {name(id)}
-                  </text>
-                  <line
-                    className="reference"
-                    x1="65"
-                    x2="715"
-                    y1="110"
-                    y2="110"
-                  />
-                  {bins.map((r) => {
-                    const height =
-                      ((frequency === "fraction"
-                        ? r.fraction
-                        : num(r, "days")) /
-                        maxY) *
-                      75;
-                    return (
-                      <rect
-                        key={num(r, "bin_index")}
-                        x={65 + (r.bin_start / 3.4) * 650}
-                        y={110 - height}
-                        width={((r.bin_end - r.bin_start) / 3.4) * 650}
-                        height={height}
-                        fill={COLORS[i]}
-                        fillOpacity=".7"
-                      >
-                        <title>
-                          {r.bin_start.toFixed(2)}–{r.bin_end.toFixed(2)} ×
-                          annual mean: {r.days} observed days (
-                          {(r.fraction * 100).toFixed(1)}%)
-                        </title>
-                      </rect>
-                    );
-                  })}
-                </g>
-              );
-            })}
-            {[0, 1, 2, 3].map((v) => (
-              <text
-                key={v}
-                x={65 + (v / 3.4) * 650}
-                y={active.length * 125 + 20}
-                textAnchor="middle"
-              >
-                {v}×
-              </text>
-            ))}
-          </svg>
-        </ChartFrame>
-      </Figure>
+        {" "}
+        <RhythmDistribution
+          locations={locations}
+          bins={bins}
+          stats={stats}
+          frequency={frequency}
+          zoom={zoom}
+          onZoom={() => {
+            setPreview(null);
+            setZoom((v) => !v);
+          }}
+          selected={selectedBin}
+          preview={preview}
+          onSelect={(s) => {
+            setBin(s);
+            setPreview(null);
+          }}
+          onInspect={setPreview}
+          name={name}
+        />
+      </RhythmsFrame>
     </>
   );
 }
