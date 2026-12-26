@@ -1,0 +1,585 @@
+{
+  "checks": 854,
+  "layouts": [
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "2D default",
+      "top": 75.6875,
+      "bottom": 698.1875,
+      "openingTop": -43.15625,
+      "rail": [
+        489,
+        489
+      ],
+      "visual": [
+        489,
+        489
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "rankings top 10 + selected",
+      "top": 75.6875,
+      "bottom": 698.1875,
+      "openingTop": -43.15625,
+      "rail": [
+        489,
+        489
+      ],
+      "visual": [
+        489,
+        489
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "rankings all 26",
+      "top": 75.6875,
+      "bottom": 698.1875,
+      "openingTop": -43.15625,
+      "rail": [
+        489,
+        489
+      ],
+      "visual": [
+        489,
+        489
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "3D geography",
+      "top": 75.6875,
+      "bottom": 698.1875,
+      "openingTop": -43.15625,
+      "rail": [
+        489,
+        489
+      ],
+      "visual": [
+        489,
+        489
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "2D returned",
+      "top": 75.6875,
+      "bottom": 698.1875,
+      "openingTop": -43.15625,
+      "rail": [
+        489,
+        489
+      ],
+      "visual": [
+        489,
+        489
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "supporting sections closed",
+      "top": 75.6875,
+      "bottom": 698.1875,
+      "openingTop": -43.15625,
+      "rail": [
+        489,
+        489
+      ],
+      "visual": [
+        489,
+        489
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "2D default",
+      "top": 208.34375,
+      "bottom": 889.84375,
+      "openingTop": 85.171875,
+      "rail": [
+        548,
+        548
+      ],
+      "visual": [
+        548,
+        548
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "rankings top 10 + selected",
+      "top": 208.34375,
+      "bottom": 889.84375,
+      "openingTop": 85.171875,
+      "rail": [
+        548,
+        548
+      ],
+      "visual": [
+        548,
+        548
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "rankings all 26",
+      "top": 208.34375,
+      "bottom": 889.84375,
+      "openingTop": 85.171875,
+      "rail": [
+        548,
+        548
+      ],
+      "visual": [
+        548,
+        548
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "3D geography",
+      "top": 208.34375,
+      "bottom": 889.84375,
+      "openingTop": 85.171875,
+      "rail": [
+        548,
+        548
+      ],
+      "visual": [
+        548,
+        548
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "2D returned",
+      "top": 208.34375,
+      "bottom": 889.84375,
+      "openingTop": 85.171875,
+      "rail": [
+        548,
+        548
+      ],
+      "visual": [
+        548,
+        548
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "supporting sections closed",
+      "top": 208.34375,
+      "bottom": 889.84375,
+      "openingTop": 85.171875,
+      "rail": [
+        548,
+        548
+      ],
+      "visual": [
+        548,
+        548
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "2D default",
+      "top": 214.3125,
+      "bottom": 1069.8125,
+      "openingTop": 84.65625,
+      "rail": [
+        722,
+        722
+      ],
+      "visual": [
+        722,
+        722
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "rankings top 10 + selected",
+      "top": 214.3125,
+      "bottom": 1069.8125,
+      "openingTop": 84.65625,
+      "rail": [
+        722,
+        722
+      ],
+      "visual": [
+        722,
+        722
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "rankings all 26",
+      "top": 214.3125,
+      "bottom": 1069.8125,
+      "openingTop": 84.65625,
+      "rail": [
+        722,
+        722
+      ],
+      "visual": [
+        722,
+        722
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "3D geography",
+      "top": 214.3125,
+      "bottom": 1069.8125,
+      "openingTop": 84.65625,
+      "rail": [
+        722,
+        722
+      ],
+      "visual": [
+        722,
+        722
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "2D returned",
+      "top": 214.3125,
+      "bottom": 1069.8125,
+      "openingTop": 84.65625,
+      "rail": [
+        722,
+        722
+      ],
+      "visual": [
+        722,
+        722
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "supporting sections closed",
+      "top": 214.3125,
+      "bottom": 1069.8125,
+      "openingTop": 84.65625,
+      "rail": [
+        722,
+        722
+      ],
+      "visual": [
+        722,
+        722
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "2D default",
+      "top": 80.09375,
+      "bottom": 1405.921875,
+      "openingTop": -156.78125,
+      "rail": [
+        405,
+        405
+      ],
+      "visual": [
+        580,
+        580
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "rankings top 10 + selected",
+      "top": 80.09375,
+      "bottom": 1531.421875,
+      "openingTop": -156.78125,
+      "rail": [
+        405,
+        405
+      ],
+      "visual": [
+        705,
+        705
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "rankings all 26",
+      "top": 80.09375,
+      "bottom": 2172.921875,
+      "openingTop": -156.78125,
+      "rail": [
+        405,
+        405
+      ],
+      "visual": [
+        1347,
+        1347
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "3D geography",
+      "top": 80.09375,
+      "bottom": 1405.921875,
+      "openingTop": -156.78125,
+      "rail": [
+        405,
+        405
+      ],
+      "visual": [
+        580,
+        580
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "2D returned",
+      "top": 80.09375,
+      "bottom": 1405.921875,
+      "openingTop": -156.78125,
+      "rail": [
+        405,
+        405
+      ],
+      "visual": [
+        580,
+        580
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "supporting sections closed",
+      "top": 80.09375,
+      "bottom": 1405.921875,
+      "openingTop": -156.78125,
+      "rail": [
+        405,
+        405
+      ],
+      "visual": [
+        580,
+        580
+      ],
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "webglFallback": true,
+  "camera_keyboard": {
+    "status": "passed",
+    "keyboardPreview": true,
+    "keyboardSelection": true,
+    "controlsDuring3DLoad": true,
+    "exactMeanHeights": true,
+    "actualRotation": true,
+    "cameraPersistence": true,
+    "resetCamera": true,
+    "accessibilityViolations": 0,
+    "cameraNumericTolerance": 1e-06
+  },
+  "geography": {
+    "status": "passed",
+    "checks": 106,
+    "details": [
+      "local asset matches acquisition fingerprint",
+      "official asset licence is CC BY 4.0",
+      "bounded asset remains below 1 MB",
+      "preserved response fingerprint: Vicmap_Transport-license.json",
+      "preserved response fingerprint: Vicmap_Hydro-license.json",
+      "preserved response fingerprint: Vicmap_Features_of_Interest-license.json",
+      "preserved response fingerprint: roads-metadata.json",
+      "preserved response fingerprint: roads-count.json",
+      "preserved response fingerprint: roads-00000.json",
+      "preserved response fingerprint: roads-01000.json",
+      "preserved response fingerprint: roads-02000.json",
+      "preserved response fingerprint: roads-03000.json",
+      "preserved response fingerprint: roads-04000.json",
+      "preserved response fingerprint: roads-05000.json",
+      "preserved response fingerprint: roads-06000.json",
+      "preserved response fingerprint: stations-metadata.json",
+      "preserved response fingerprint: stations-rail-v2-count.json",
+      "preserved response fingerprint: stations-rail-v2-00000.json",
+      "preserved response fingerprint: water-metadata.json",
+      "preserved response fingerprint: water-count.json",
+      "preserved response fingerprint: water-00000.json",
+      "preserved response fingerprint: waterlines-metadata.json",
+      "preserved response fingerprint: waterlines-count.json",
+      "preserved response fingerprint: waterlines-00000.json",
+      "preserved response fingerprint: parks-metadata.json",
+      "preserved response fingerprint: parks-count.json",
+      "preserved response fingerprint: parks-00000.json",
+      "preserved response fingerprint: landmarks-metadata.json",
+      "preserved response fingerprint: landmarks-count.json",
+      "preserved response fingerprint: landmarks-00000.json",
+      "publisher confirms reuse: Vicmap_Transport",
+      "publisher confirms reuse: Vicmap_Hydro",
+      "publisher confirms reuse: Vicmap_Features_of_Interest",
+      "all street coordinates stay within the bounded source extent",
+      "nonempty real water surfaces",
+      "flat water mesh stays inside its real polygons and respects holes",
+      "nonempty real parks surfaces",
+      "flat parks mesh stays inside its real polygons and respects holes",
+      "recognizable features come from the source",
+      "valid real label anchor: Arden Station",
+      "valid real label anchor: Collingwood Station",
+      "valid real label anchor: East Richmond Station",
+      "valid real label anchor: Flagstaff Station",
+      "valid real label anchor: Flinders Street Station",
+      "valid real label anchor: Jolimont Station",
+      "valid real label anchor: Melbourne Central Station",
+      "valid real label anchor: North Melbourne Station",
+      "valid real label anchor: North Richmond Station",
+      "valid real label anchor: Parliament Station",
+      "valid real label anchor: Richmond Station",
+      "valid real label anchor: Southern Cross Station",
+      "valid real label anchor: State Library Station",
+      "valid real label anchor: Town Hall Station",
+      "valid real label anchor: West Richmond Station",
+      "valid real label anchor: Collingwood Town Hall",
+      "valid real label anchor: Dynon Rd Tidal Canal",
+      "valid real label anchor: Fitzroy Town Hall",
+      "valid real label anchor: Melbourne Museum",
+      "valid real label anchor: Melbourne Town Hall",
+      "valid real label anchor: Moonee Ponds Creek",
+      "valid real label anchor: North Melbourne Town Hall",
+      "valid real label anchor: Richmond Town Hall",
+      "valid real label anchor: Royal Exhibition Building",
+      "valid real label anchor: St Pauls Cathedral",
+      "valid real label anchor: State Library Of Victoria",
+      "valid real label anchor: Yarra River",
+      "valid real label anchor: Alexandra Gardens",
+      "valid real label anchor: Alexandra Park",
+      "valid real label anchor: Birrarung Marr",
+      "valid real label anchor: Carlton Gardens North",
+      "valid real label anchor: Carlton Gardens South",
+      "valid real label anchor: Citizens Park",
+      "valid real label anchor: Docklands Park",
+      "valid real label anchor: Enterprize Park",
+      "valid real label anchor: Fitzroy Gardens",
+      "valid real label anchor: Flagstaff Gardens",
+      "valid real label anchor: Goschs Paddock",
+      "valid real label anchor: Kings Domain",
+      "valid real label anchor: Kings Domain South",
+      "valid real label anchor: Lincoln Square",
+      "valid real label anchor: Parliament Reserve",
+      "valid real label anchor: Powlett Reserve",
+      "valid real label anchor: Queen Victoria Gardens",
+      "valid real label anchor: Railway Canal Reserve",
+      "valid real label anchor: Ron Barassi Senior Park",
+      "valid real label anchor: Royal Botanic Gardens",
+      "valid real label anchor: Stapely Parade Reserve",
+      "valid real label anchor: Studley Park",
+      "valid real label anchor: Treasury Gardens",
+      "valid real label anchor: University Square",
+      "valid real label anchor: Victoria Parade Reserve",
+      "valid real label anchor: Yarra Bend Park",
+      "valid real label anchor: Yarra Park",
+      "valid real label anchor: Bourke Street",
+      "valid real label anchor: Collins Street",
+      "valid real label anchor: Elizabeth Street",
+      "valid real label anchor: Exhibition Street",
+      "valid real label anchor: Flinders Street",
+      "valid real label anchor: King Street",
+      "valid real label anchor: La Trobe Street",
+      "valid real label anchor: Lonsdale Street",
+      "valid real label anchor: Russell Street",
+      "valid real label anchor: Spencer Street",
+      "valid real label anchor: Swanston Street",
+      "valid real label anchor: William Street",
+      "all 26 validated references fit the map, with original coordinates and reliability flags"
+    ],
+    "bytes": 468568,
+    "gzip_bytes": 137069,
+    "source_counts": {
+      "roads": {
+        "downloaded": 6134,
+        "intersecting": 6134
+      },
+      "stations": {
+        "downloaded": 15,
+        "intersecting": 15
+      },
+      "water": {
+        "downloaded": 7,
+        "intersecting": 7
+      },
+      "waterlines": {
+        "downloaded": 17,
+        "intersecting": 17
+      },
+      "parks": {
+        "downloaded": 153,
+        "intersecting": 153
+      },
+      "landmarks": {
+        "downloaded": 499,
+        "intersecting": 499
+      }
+    },
+    "browser_data_total_with_geography": 2587788,
+    "limitations": "Cartographic context is contemporary. Source coordinates are provisional, not certified historical positions. Basemap simplification never moves sensor references."
+  },
+  "build_reproducibility": {
+    "status": "passed",
+    "consecutive_builds": 2,
+    "files": 36,
+    "tree_sha256": "5eb1e42ec95df0d08ce19a9b3dc89f1f93bf6a47c5273a5679f831e55f2c24e1",
+    "node": "v24.14.0",
+    "scope": "All static dist files, including hashed application chunks, original frontend data and software notices; same locked environment."
+  },
+  "scope": {
+    "approved_begin_and_chapter_01_components_styles_unchanged": true,
+    "later_chapter_modules_only_renumbered": true,
+    "analytical_data_assets_unchanged": true,
+    "standalone_visualizations": 14,
+    "laptop_layout_exception": "At 1280\u00d7720, the compact opening is above a full chart viewport; at 1440\u00d7900 and 1920\u00d71080 both fit together."
+  }
+}

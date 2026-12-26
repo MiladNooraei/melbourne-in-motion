@@ -39,7 +39,7 @@ try {
       external.push(r.url());
   });
   await page.goto(base);
-  await page.locator(".hero-clock svg").waitFor();
+  await page.locator("#intro-heading").waitFor();
   assert(
     (await page.title()).includes("Melbourne in Motion"),
     "Production page loads at repository base",
@@ -54,10 +54,15 @@ try {
   );
   await page.screenshot({ path: "test-results/desktop-intro.png" });
   await page.locator("#pulse").scrollIntoViewIfNeeded();
-  await page.locator("#V03").waitFor();
-  await page.locator("#V01 select").first().selectOption("weekend");
+  await page.locator("#V02").waitFor();
+  await page
+    .locator("#V01")
+    .getByRole("button", { name: "Weekends", exact: true })
+    .click();
   assert(
-    (await page.locator("#V01 figcaption").textContent()).includes("weekend"),
+    (await page.locator("#V01 figcaption").textContent())
+      .toLowerCase()
+      .includes("weekend"),
     "Clock day filter updates caption",
   );
   await page
@@ -71,105 +76,108 @@ try {
   await page.locator("#V02 select").first().selectOption("9");
   assert(
     (await page.locator("#V02 figcaption").textContent()).includes(
-      "one location",
+      "one of 26 qualifying locations",
     ),
     "Weekly location selection updates denominator",
   );
-  await page.locator("#V03").scrollIntoViewIfNeeded();
+  await page.locator("#V02").scrollIntoViewIfNeeded();
   await page
-    .locator("#V03 button")
-    .filter({ hasText: "Explore in 3D" })
+    .locator("#V02 button")
+    .filter({ hasText: /Explore in 3D|3D landscape|3D activity map/ })
     .click();
-  await page.locator("#V03 canvas").first().waitFor({ timeout: 30000 });
+  await page.locator("#V02 canvas").first().waitFor({ timeout: 30000 });
   assert(
-    (await page.locator("#V03 .plot3d .gl-container canvas").count()) > 0,
+    (await page.locator("#V02 .plot3d .gl-container canvas").count()) > 0,
     "Weekly stepped 3D WebGL scene rendered",
   );
   await page
-    .locator("#V03 button")
+    .locator("#V02 button")
     .filter({ hasText: "Reverse angle" })
     .click();
   await page.screenshot({ path: "test-results/desktop-weekly-3d.png" });
   await page
-    .locator("#V03 button")
-    .filter({ hasText: "2D view", exact: true })
+    .locator("#V02 button")
+    .filter({ hasText: /2D view|2D heatmap|2D map/ })
     .click();
   await page.locator("#city").scrollIntoViewIfNeeded();
-  await page.locator("#V05").waitFor();
-  const slider = page.locator("#city input[type=range]");
+  await page.locator("#V03").waitFor();
+  const slider = page.locator("#V03 input[type=range]");
   await slider.fill("12");
   assert(
-    (await page.locator("#V04 figcaption").textContent()).includes("12:00"),
+    (await page.locator("#V03 .places-insight-scope").textContent()).includes(
+      "12 PM",
+    ),
     "Linked geography hour filter updates caption",
   );
-  await page.locator("#V04").scrollIntoViewIfNeeded();
+  await page.locator("#V03").scrollIntoViewIfNeeded();
   await page
-    .locator("#V04 button")
-    .filter({ hasText: "Explore in 3D" })
+    .locator("#V03 button")
+    .filter({ hasText: /Explore in 3D|3D landscape|3D activity map/ })
     .click();
-  await page.locator("#V04 canvas").first().waitFor({ timeout: 30000 });
+  await page.locator("#V03 canvas").first().waitFor({ timeout: 30000 });
   assert(
-    (await page.locator(".plot3d").count()) === 1,
+    (await page.locator(".plot3d, .places-plot3d").count()) === 1,
     "Only one WebGL scene mounted",
   );
   await page.screenshot({ path: "test-results/desktop-geography-3d.png" });
   await page
-    .locator("#V04 button")
-    .filter({ hasText: "2D view", exact: true })
+    .locator("#V03 button")
+    .filter({ hasText: /2D view|2D heatmap|2D map/ })
     .click();
   await page.locator("#plateau").scrollIntoViewIfNeeded();
-  await page.locator("#V07").waitFor();
-  await page.locator("#V06 select").first().selectOption("modern");
+  await page.locator("#V05").waitFor();
+  await page.locator("#V04 select").first().selectOption("modern");
   assert(
-    await page.locator("#V06 select").nth(1).isDisabled(),
+    await page.getByLabel("Observation completeness").isDisabled(),
     "Modern source locks unsupported sensitivity thresholds",
   );
   assert(
-    (await page.locator("#V07 figcaption").textContent()).includes(
+    (await page.locator("#V05 figcaption").textContent()).includes(
       "14 fixed locations",
     ),
     "Modern source updates effect cohort",
   );
-  await page.locator("#V06 select").first().selectOption("six-year");
-  await page.locator("#V06 select").nth(1).selectOption("1/0.95");
+  await page.locator("#V04 select").first().selectOption("six-year");
+  await page.locator("#V04 .history-advanced summary").click();
+  await page.getByLabel("Observation completeness").selectOption("1/0.95");
   assert(
-    (await page.locator("#V06 figcaption").textContent()).includes(
+    (await page.locator("#V04 figcaption").textContent()).includes(
       "4-location",
     ),
     "Historical sensitivity displays actual cohort size",
   );
   await page.screenshot({ path: "test-results/desktop-history.png" });
   await page.locator("#rhythms").scrollIntoViewIfNeeded();
-  await page.locator("#V09").waitFor();
+  await page.locator("#V07").waitFor();
   await page
     .locator("#rhythms .chapter-controls select")
     .first()
     .selectOption("history");
   assert(
-    (await page.locator("#V08 figcaption").textContent()).includes(
+    (await page.locator("#V06 figcaption").textContent()).includes(
       "ten-location",
     ),
     "Location historical comparison uses approved cohort",
   );
   await page.locator("#night").scrollIntoViewIfNeeded();
-  await page.locator("#V11").waitFor();
-  await page.locator("#V10 select").first().selectOption("22–04");
+  await page.locator("#V09").waitFor();
+  await page.locator("#V08 select").first().selectOption("22–04");
   assert(
-    (await page.locator("#V10 figcaption").textContent()).includes("22–04"),
+    (await page.locator("#V08 figcaption").textContent()).includes("22–04"),
     "Night window control updates definition",
   );
   await page.locator("#commercial").scrollIntoViewIfNeeded();
-  await page.locator("#V14").waitFor();
-  await page.locator("#V12 select").nth(2).selectOption("1000");
+  await page.locator("#V12").waitFor();
+  await page.locator("#V10 select").nth(2).selectOption("1000");
   assert(
-    (await page.locator("#V12 .notice").textContent()).includes("withheld"),
+    (await page.locator("#V10 .notice").textContent()).includes("withheld"),
     "Insufficient spatial blocks visibly withhold CI",
   );
   await page
     .locator("#commercial .chapter-controls select")
     .nth(3)
     .selectOption("code");
-  await page.locator("#V13 .table-access").waitFor();
+  await page.locator("#V11 .table-access").waitFor();
   assert(
     await page
       .locator("#commercial .chapter-controls select")
@@ -178,38 +186,38 @@ try {
     "Industry-code detail locks citywide scope",
   );
   await page.locator("#extraordinary").scrollIntoViewIfNeeded();
-  await page.locator("#V15 .calendar").waitFor();
+  await page.locator("#V13 .calendar").waitFor();
   assert(
-    (await page.locator("#V15 .readout").first().textContent()).includes(
+    (await page.locator("#V13 .readout").first().textContent()).includes(
       "23 / 26",
     ),
     "Full year shard reproduces selected unusual-day concurrence",
   );
-  await page.locator("#V15 select").nth(1).selectOption("5");
+  await page.locator("#V13 select").nth(1).selectOption("5");
   assert(
-    (await page.locator("#V15 .readout").first().textContent()).includes(
+    (await page.locator("#V13 .readout").first().textContent()).includes(
       "threshold 5",
     ),
     "Candidate threshold uses full loaded score shard",
   );
   await page.locator("#methods").scrollIntoViewIfNeeded();
-  await page.locator("#V16 .calendar").waitFor();
+  await page.locator("#V14 .calendar").waitFor();
   assert(
-    (await page.locator("figure[id^=V]").count()) === 16,
-    "All sixteen approved visualizations mounted",
+    (await page.locator("figure[id^=V]").count()) === 14,
+    "All fourteen standalone visualizations mounted",
   );
-  await page.locator("#V16 select").first().selectOption("2021");
-  await page.locator("#V16 .calendar").waitFor();
+  await page.locator("#V14 select").first().selectOption("2021");
+  await page.locator("#V14 .calendar").waitFor();
   assert(
-    (await page.locator("#V16 figcaption").textContent()).includes("2021"),
+    (await page.locator("#V14 figcaption").textContent()).includes("2021"),
     "Coverage year changes independently",
   );
-  await page.locator("#V16 .table-access summary").click();
+  await page.locator("#V14 .table-access summary").click();
   assert(
-    await page.locator("#V16 table").isVisible(),
+    await page.locator("#V14 table").isVisible(),
     "Semantic table alternative opens",
   );
-  await page.locator("#V16 .table-access summary").click();
+  await page.locator("#V14 .table-access summary").click();
   await page.screenshot({ path: "test-results/desktop-methods.png" });
   assert(
     external.length === 0,
@@ -218,7 +226,7 @@ try {
   assert(errors.length === 0, "Desktop console and page errors absent");
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(base + "#intro");
-  await page.locator(".hero-clock svg").waitFor();
+  await page.locator("#intro-heading").waitFor();
   await page.screenshot({ path: "test-results/mobile-intro.png" });
   for (const id of [
     "pulse",
@@ -262,7 +270,7 @@ try {
       ? route.fulfill({ status: 503, body: "temporarily unavailable" })
       : route.continue(),
   );
-  await fault.goto(base);
+  await fault.goto(base + "#pulse");
   await fault.getByRole("button", { name: "Retry data" }).first().waitFor();
   assert(
     (await fault.getByRole("alert").count()) > 0,
@@ -270,7 +278,7 @@ try {
   );
   block = false;
   await fault.getByRole("button", { name: "Retry data" }).first().click();
-  await fault.locator(".hero-clock svg").waitFor();
+  await fault.locator("#V01 svg").waitFor();
   checks.push("Retry recovers a failed data asset");
   await fault.close();
   const fallbackContext = await browser.newContext({ reducedMotion: "reduce" });
@@ -283,20 +291,20 @@ try {
   });
   const fallback = await fallbackContext.newPage();
   await fallback.goto(base + "#pulse");
-  await fallback.locator("#V03").waitFor();
-  await fallback.locator("#V03").scrollIntoViewIfNeeded();
+  await fallback.locator("#V02").waitFor();
+  await fallback.locator("#V02").scrollIntoViewIfNeeded();
   await fallback
-    .locator("#V03 button")
-    .filter({ hasText: "Explore in 3D" })
+    .locator("#V02 button")
+    .filter({ hasText: /Explore in 3D|3D landscape|3D activity map/ })
     .click();
   await fallback
     .getByText(
-      "3D is unavailable on this device. The equivalent 2D view and numerical table remain available.",
+      "3D is unavailable on this device. Explore the same profile in 2D or the data table.",
       { exact: true },
     )
     .waitFor();
   assert(
-    (await fallback.locator("#V03 svg").count()) > 0,
+    (await fallback.locator("#V02 svg").count()) > 0,
     "Unavailable WebGL automatically returns to the equivalent 2D view",
   );
   await fallbackContext.close();
@@ -305,7 +313,7 @@ try {
   });
   const direct = await directContext.newPage();
   await direct.goto(base + "#commercial");
-  await direct.locator("#V12").waitFor();
+  await direct.locator("#V10").waitFor();
   assert(
     await direct
       .locator('.nav a[aria-current="location"]')
@@ -313,26 +321,21 @@ try {
       .then((t) => t.includes("Context")),
     "Direct chapter anchor activates its navigation entry",
   );
-  await direct.goto(base);
-  await direct.locator(".hero-clock svg").waitFor();
-  const play = direct
-    .locator(".hero-clock button")
-    .filter({ hasText: "Play hourly highlights" });
+  await direct.goto(base + "#pulse");
+  await direct.locator("#V01 svg").waitFor();
+  const play = direct.locator("#V01 .v01-actions button").nth(1);
   await play.click();
-  await direct.waitForTimeout(1200);
+  await direct.waitForTimeout(1250);
   assert(
-    !(
-      await direct.locator(".hero-clock .clock-readout").textContent()
-    ).includes("17:00"),
+    (await direct.locator("#V01 .v01-selected-hour").textContent()).includes(
+      "5 AM",
+    ),
     "Explicit playback advances between real hourly observations",
   );
-  await direct.locator("#pulse").scrollIntoViewIfNeeded();
+  await direct.locator("#city").scrollIntoViewIfNeeded();
   await direct.waitForTimeout(200);
   assert(
-    (await play.isVisible()) === false ||
-      (await direct.locator(".hero-clock button").textContent()).includes(
-        "Play",
-      ),
+    (await play.textContent()).includes("Watch the city wake up"),
     "Playback stops when its chart leaves the viewport",
   );
   await directContext.close();

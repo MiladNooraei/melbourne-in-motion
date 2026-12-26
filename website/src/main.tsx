@@ -10,8 +10,16 @@ import {
 import { createRoot } from "react-dom/client";
 import { useAsset, names } from "./data";
 import { Names, Three, Loading, Deferred } from "./ui";
-import Pulse, { ActivityClock } from "./Pulse";
+import Pulse from "./Pulse";
+import { PulseOpening } from "./V01";
+import CityOpening from "./CityOpening";
+import HistoryOpening from "./HistoryOpening";
+import ChapterLabel from "./ChapterLabel";
 import "./styles.css";
+import "./layout.css";
+import "./begin-clock.css";
+import "./v01-final.css";
+import "./chapter-label.css";
 const City = lazy(() => import("./City")),
   History = lazy(() => import("./History")),
   Rhythms = lazy(() => import("./Rhythms")),
@@ -26,11 +34,9 @@ const chapters = [
     number: "01",
     title: "The City Has a Pulse",
     short: "Pulse",
-    question: "When does the city come alive?",
+    question: "One city. Two different clocks.",
     intro:
-      "An evening crest on weekdays. A slower afternoon rise on weekends. Similar daily volume can conceal very different clocks.",
-    takeaway: "17:00",
-    detail: "the sampled weekday profile peak",
+      "On weekdays, activity peaks at 5 PM. On weekends, the city finds its rhythm around 2 PM.",
     transition: "Before we compare years, find the places behind the pattern.",
   },
   {
@@ -38,13 +44,10 @@ const chapters = [
     number: "02",
     title: "A City in Motion",
     short: "Places",
-    question: "Where is movement actually measured?",
-    intro:
-      "Twenty-six monitored points offer twenty-six perspectives. Flinders Lane–Swanston West and Town Hall West lead this eligible sample—not a ranking of every street in Melbourne.",
-    takeaway: "26",
-    detail: "qualifying locations in the 2025 profile",
+    question: "Where does Melbourne move?",
+    intro: "Same city. Different streets. Different rhythms.",
     transition:
-      "The points explain the sample. A fixed sample lets us compare time.",
+      "The city’s busiest places change with the hour. But how has that movement changed over the years?",
   },
   {
     id: "plateau",
@@ -53,11 +56,9 @@ const chapters = [
     short: "Change",
     question: "Does the rise continue when the comparison is fair?",
     intro:
-      "Freeze the locations. Match the dates. Account for observation coverage. The sharp rise from a low 2021 benchmark gives way to a much flatter recent picture.",
-    takeaway: "−0.66%",
-    detail: "matched 2026/2025 change · 10 locations · Jan 1–Dec 23",
+      "Pedestrian activity climbed sharply from its 2021 benchmark. In recent years, that momentum appears to have slowed. Is Melbourne settling into a new rhythm?",
     transition:
-      "A level aggregate can still contain places moving in opposite directions.",
+      "The overall picture may be steady, but every street has a rhythm of its own.",
   },
   {
     id: "rhythms",
@@ -263,17 +264,19 @@ function App() {
           </div>
         </header>
         <main>
-          <section id="intro" className="hero">
+          <section
+            id="intro"
+            className="hero intro-editorial"
+            aria-labelledby="intro-heading"
+          >
             <div className="hero-topline">
-              <span className="eyebrow">
-                A DATA PUBLICATION / MELBOURNE, AUSTRALIA
-              </span>
-              <span className="eyebrow">2021—2026 / PARTIAL FINAL YEAR</span>
+              <span className="eyebrow">A DATA STORY / CITY OF MELBOURNE</span>
+              <span className="eyebrow">OFFICIAL OPEN DATA · 2021—2026</span>
             </div>
             <div className="hero-layout">
               <div className="hero-copy">
-                <span className="issue">FIELD NOTES ON A CITY IN MOTION</span>
-                <h1>
+                <span className="issue">READ THE CITY DIFFERENTLY</span>
+                <h1 id="intro-heading">
                   Melbourne
                   <br />
                   in <em>Motion.</em>
@@ -282,43 +285,77 @@ function App() {
                   Discovering the Hidden Rhythm of a City
                 </p>
                 <p className="hero-intro">
-                  Every hour leaves a pattern. Explore six years of measured
-                  pedestrian movement—and the different clocks that make a city.
+                  The daily pulse. The changing streets.
+                  <br />
+                  The city after dark.
                 </p>
                 <a className="begin" href="#pulse">
-                  Explore the story <span>↓</span>
+                  Explore the story <span aria-hidden="true">↓</span>
                 </a>
               </div>
-              <Boundary>
-                {bootstrap.data ? (
-                  <ActivityClock bootstrap={bootstrap.data} hero />
-                ) : (
-                  <Loading error={bootstrap.error} retry={bootstrap.retry} />
-                )}
-              </Boundary>
+              <div className="intro-story">
+                <span className="eyebrow">BEHIND THE EVERYDAY</span>
+                <h2>
+                  Every hour
+                  <br /> tells a story.
+                </h2>
+                <p>
+                  When does Melbourne come alive? Which streets are getting
+                  busier? How does the city transform after dark? Explore the
+                  hidden patterns behind millions of pedestrian movements.
+                </p>
+                <div className="intro-scope">
+                  <p>
+                    <strong>City of Melbourne municipality</strong>
+                    <span>Not Greater Melbourne.</span>
+                  </p>
+                  <p>
+                    <strong>January 2021–23 December 2026</strong>
+                    <span>Pedestrian observations · 2026 is partial.</span>
+                  </p>
+                  <p>
+                    <strong>2021–2025</strong>
+                    <span>Business and hospitality records.</span>
+                  </p>
+                </div>
+                <p className="intro-source">
+                  From{" "}
+                  <a href="https://data.melbourne.vic.gov.au/">
+                    official City of Melbourne open data ↗
+                  </a>
+                </p>
+              </div>
             </div>
-            <div className="hero-bottom">
-              <p>
-                <strong>4.20 million</strong> cleaned hourly observations
-                <br />
-                113 observed sensor IDs / selected cohorts within
-              </p>
-              <p>
-                <strong>2021—2026</strong> pedestrian analysis
-                <br />
-                Through 23 December 2026
-              </p>
-              <p>
-                <strong>2021—2025</strong> commercial inventory
-                <br />
-                City of Melbourne / CLUE
-              </p>
-              <a href="#methods">
-                Measured movements.
-                <br />
-                Never a census of people. ↗
-              </a>
+            <div
+              className="intro-statistics"
+              aria-label="Verified dataset scale"
+            >
+              <div>
+                <strong>
+                  4.20 <span>million</span>
+                </strong>
+                <span>Hourly pedestrian observations</span>
+              </div>
+              <div>
+                <strong>113</strong>
+                <span title="113 sensor IDs observed across the study period, not necessarily simultaneously.">
+                  Pedestrian sensors monitored
+                </span>
+              </div>
+              <div>
+                <strong>98,566</strong>
+                <span>Business records</span>
+              </div>
+              <div>
+                <strong>15,752</strong>
+                <span>Hospitality records</span>
+              </div>
             </div>
+            <p className="intro-footnote">
+              113 sensor IDs were observed across the study period, not
+              necessarily simultaneously. Movements are not unique people,
+              customers or revenue.
+            </p>
           </section>
           {chapters.slice(1).map((c) => (
             <section
@@ -327,28 +364,33 @@ function App() {
               className={`chapter chapter-${c.id}`}
               aria-labelledby={`${c.id}-heading`}
             >
-              <div className="chapter-lead">
-                <div className="chapter-label">
-                  <span>{c.number}</span>
-                  <span className="eyebrow">{c.question}</span>
-                </div>
-                <div className="chapter-title">
-                  <h2 id={`${c.id}-heading`}>{c.title}</h2>
-                  <p>{c.intro}</p>
-                </div>
-                {c.takeaway && (
-                  <aside className="takeaway">
-                    <strong>{c.takeaway}</strong>
-                    <span>{c.detail}</span>
-                    {c.id === "plateau" && (
-                      <small>
-                        Conditional 95% interval: −3.19% to +2.34%. Consistent
-                        with stability; not proof of zero change.
-                      </small>
+              {c.id === "pulse" ? (
+                <PulseOpening bootstrap={bootstrap.data} />
+              ) : c.id === "city" ? (
+                <CityOpening />
+              ) : c.id === "plateau" ? (
+                <HistoryOpening />
+              ) : (
+                <div className="chapter-lead">
+                  <ChapterLabel number={c.number} question={c.question ?? ""} />
+                  <div className="chapter-title">
+                    <h2 id={`${c.id}-heading`}>{c.title}</h2>
+                    <p>{c.intro}</p>
+                    {c.id === "pulse" && (
+                      <p className="pulse-cohort">
+                        2025 · 26 selected locations · measured movements, not
+                        unique people.
+                      </p>
                     )}
-                  </aside>
-                )}
-              </div>
+                  </div>
+                  {c.takeaway && (
+                    <aside className="takeaway">
+                      <strong>{c.takeaway}</strong>
+                      <span>{c.detail}</span>
+                    </aside>
+                  )}
+                </div>
+              )}
               <div className="chapter-body">
                 <Boundary>
                   <Deferred>

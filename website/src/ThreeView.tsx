@@ -35,8 +35,8 @@ export default function ThreeView({
     return () => observer.disconnect();
   }, [active, id, set]);
   return (
-    <div ref={ref}>
-      <div className="controls">
+    <div ref={ref} className="three-view">
+      <div className="controls view-mode">
         <button aria-pressed={active !== id} onClick={() => set("")}>
           2D view
         </button>
@@ -71,7 +71,7 @@ export default function ThreeView({
           />
         </Suspense>
       ) : (
-        children
+        <div className="three-view-main">{children}</div>
       )}
     </div>
   );

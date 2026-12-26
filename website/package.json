@@ -18,7 +18,12 @@
     "format:check": "prettier --check src scripts *.ts *.js index.html package.json tsconfig.json",
     "audit:accessibility": "node scripts/accessibility.mjs",
     "report:bundle": "node scripts/bundle-report.mjs",
-    "check:reproducibility": "node scripts/check-build.mjs"
+    "check:reproducibility": "node scripts/check-build.mjs",
+    "test:layout": "node scripts/layout-smoke.mjs",
+    "test:begin-v01": "node scripts/begin-v01-smoke.mjs",
+    "test:weekly": "node scripts/weekly-smoke.mjs",
+    "test:places": "node scripts/places-smoke.mjs",
+    "test:history": "node scripts/history-smoke.mjs"
   },
   "dependencies": {
     "d3-array": "3.2.4",

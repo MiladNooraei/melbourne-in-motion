@@ -1,0 +1,647 @@
+{
+  "status": "passed",
+  "date": "2026-12-26",
+  "chapter": "02",
+  "standaloneVisualizations": 14,
+  "places": {
+    "checks": 1053,
+    "layouts": [
+      {
+        "width": 1280,
+        "height": 720,
+        "state": "2D default",
+        "top": 75.6875,
+        "bottom": 698.1875,
+        "openingTop": -52.15625,
+        "rail": [
+          489,
+          489
+        ],
+        "visual": [
+          489,
+          489
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "state": "rankings top 10 + selected",
+        "top": 75.6875,
+        "bottom": 698.1875,
+        "openingTop": -52.15625,
+        "rail": [
+          489,
+          489
+        ],
+        "visual": [
+          489,
+          489
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "state": "rankings all 26",
+        "top": 75.6875,
+        "bottom": 698.1875,
+        "openingTop": -52.15625,
+        "rail": [
+          489,
+          489
+        ],
+        "visual": [
+          489,
+          489
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "state": "3D geography",
+        "top": 75.6875,
+        "bottom": 698.1875,
+        "openingTop": -52.15625,
+        "rail": [
+          489,
+          489
+        ],
+        "visual": [
+          489,
+          489
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "state": "2D returned",
+        "top": 75.6875,
+        "bottom": 698.1875,
+        "openingTop": -52.15625,
+        "rail": [
+          489,
+          489
+        ],
+        "visual": [
+          489,
+          489
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "state": "supporting sections closed",
+        "top": 75.6875,
+        "bottom": 698.1875,
+        "openingTop": -52.15625,
+        "rail": [
+          489,
+          489
+        ],
+        "visual": [
+          489,
+          489
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "state": "2D default",
+        "top": 217.34375,
+        "bottom": 889.84375,
+        "openingTop": 85.171875,
+        "rail": [
+          539,
+          539
+        ],
+        "visual": [
+          539,
+          539
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "state": "rankings top 10 + selected",
+        "top": 217.34375,
+        "bottom": 889.84375,
+        "openingTop": 85.171875,
+        "rail": [
+          539,
+          539
+        ],
+        "visual": [
+          539,
+          539
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "state": "rankings all 26",
+        "top": 217.34375,
+        "bottom": 889.84375,
+        "openingTop": 85.171875,
+        "rail": [
+          539,
+          539
+        ],
+        "visual": [
+          539,
+          539
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "state": "3D geography",
+        "top": 217.34375,
+        "bottom": 889.84375,
+        "openingTop": 85.171875,
+        "rail": [
+          539,
+          539
+        ],
+        "visual": [
+          539,
+          539
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "state": "2D returned",
+        "top": 217.34375,
+        "bottom": 889.84375,
+        "openingTop": 85.171875,
+        "rail": [
+          539,
+          539
+        ],
+        "visual": [
+          539,
+          539
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "state": "supporting sections closed",
+        "top": 217.34375,
+        "bottom": 889.84375,
+        "openingTop": 85.171875,
+        "rail": [
+          539,
+          539
+        ],
+        "visual": [
+          539,
+          539
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "state": "2D default",
+        "top": 240.640625,
+        "bottom": 1070.140625,
+        "openingTop": 84.65625,
+        "rail": [
+          696,
+          696
+        ],
+        "visual": [
+          696,
+          696
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "state": "rankings top 10 + selected",
+        "top": 240.640625,
+        "bottom": 1070.140625,
+        "openingTop": 84.65625,
+        "rail": [
+          696,
+          696
+        ],
+        "visual": [
+          696,
+          696
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "state": "rankings all 26",
+        "top": 240.640625,
+        "bottom": 1070.140625,
+        "openingTop": 84.65625,
+        "rail": [
+          696,
+          696
+        ],
+        "visual": [
+          696,
+          696
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "state": "3D geography",
+        "top": 240.640625,
+        "bottom": 1070.140625,
+        "openingTop": 84.65625,
+        "rail": [
+          696,
+          696
+        ],
+        "visual": [
+          696,
+          696
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "state": "2D returned",
+        "top": 240.640625,
+        "bottom": 1070.140625,
+        "openingTop": 84.65625,
+        "rail": [
+          696,
+          696
+        ],
+        "visual": [
+          696,
+          696
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "state": "supporting sections closed",
+        "top": 240.640625,
+        "bottom": 1070.140625,
+        "openingTop": 84.65625,
+        "rail": [
+          696,
+          696
+        ],
+        "visual": [
+          696,
+          696
+        ],
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "state": "2D default",
+        "top": 79.640625,
+        "bottom": 1387.28125,
+        "openingTop": -210.78125,
+        "rail": [
+          405,
+          405
+        ],
+        "visual": [
+          580,
+          580
+        ],
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "state": "rankings top 10 + selected",
+        "top": 79.640625,
+        "bottom": 1487.59375,
+        "openingTop": -210.78125,
+        "rail": [
+          405,
+          405
+        ],
+        "visual": [
+          680,
+          680
+        ],
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "state": "rankings all 26",
+        "top": 79.640625,
+        "bottom": 2129.09375,
+        "openingTop": -210.78125,
+        "rail": [
+          405,
+          405
+        ],
+        "visual": [
+          1322,
+          1322
+        ],
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "state": "3D geography",
+        "top": 79.640625,
+        "bottom": 1387.28125,
+        "openingTop": -210.78125,
+        "rail": [
+          405,
+          405
+        ],
+        "visual": [
+          580,
+          580
+        ],
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "state": "2D returned",
+        "top": 79.640625,
+        "bottom": 1387.28125,
+        "openingTop": -210.78125,
+        "rail": [
+          405,
+          405
+        ],
+        "visual": [
+          580,
+          580
+        ],
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "state": "supporting sections closed",
+        "top": 79.640625,
+        "bottom": 1387.28125,
+        "openingTop": -210.78125,
+        "rail": [
+          405,
+          405
+        ],
+        "visual": [
+          580,
+          580
+        ],
+        "overflow": false
+      },
+      {
+        "width": 820,
+        "height": 1180,
+        "state": "2D default",
+        "top": 0.3125,
+        "bottom": 1264.515625,
+        "openingTop": -253.5625,
+        "rail": [
+          405,
+          405
+        ],
+        "visual": [
+          567,
+          567
+        ],
+        "overflow": false
+      },
+      {
+        "width": 820,
+        "height": 1180,
+        "state": "rankings top 10 + selected",
+        "top": 0.3125,
+        "bottom": 1363.921875,
+        "openingTop": -253.5625,
+        "rail": [
+          405,
+          405
+        ],
+        "visual": [
+          667,
+          667
+        ],
+        "overflow": false
+      },
+      {
+        "width": 820,
+        "height": 1180,
+        "state": "rankings all 26",
+        "top": 0.3125,
+        "bottom": 2005.421875,
+        "openingTop": -253.5625,
+        "rail": [
+          405,
+          405
+        ],
+        "visual": [
+          1308,
+          1308
+        ],
+        "overflow": false
+      },
+      {
+        "width": 820,
+        "height": 1180,
+        "state": "3D geography",
+        "top": 0.3125,
+        "bottom": 1264.515625,
+        "openingTop": -253.5625,
+        "rail": [
+          405,
+          405
+        ],
+        "visual": [
+          567,
+          567
+        ],
+        "overflow": false
+      },
+      {
+        "width": 820,
+        "height": 1180,
+        "state": "2D returned",
+        "top": 0.3125,
+        "bottom": 1264.515625,
+        "openingTop": -253.5625,
+        "rail": [
+          405,
+          405
+        ],
+        "visual": [
+          567,
+          567
+        ],
+        "overflow": false
+      },
+      {
+        "width": 820,
+        "height": 1180,
+        "state": "supporting sections closed",
+        "top": 0.3125,
+        "bottom": 1264.515625,
+        "openingTop": -253.5625,
+        "rail": [
+          405,
+          405
+        ],
+        "visual": [
+          567,
+          567
+        ],
+        "overflow": false
+      }
+    ],
+    "errors": [],
+    "external": [],
+    "webglFallback": true
+  },
+  "cameraKeyboard": {
+    "status": "passed",
+    "keyboardPreview": true,
+    "keyboardSelection": true,
+    "controlsDuring3DLoad": true,
+    "exactMeanHeights": true,
+    "actualRotation": true,
+    "cameraPersistence": true,
+    "resetCamera": true,
+    "accessibilityViolations": 0,
+    "cameraNumericTolerance": 1e-06
+  },
+  "eightProfilePolish": {
+    "status": "passed",
+    "profiles": [
+      {
+        "weekend": false,
+        "preset": "Morning commute",
+        "fixedVerticalScale": true,
+        "columnWidth": 76,
+        "selectedGoldFaces": 12
+      },
+      {
+        "weekend": false,
+        "preset": "Midday",
+        "fixedVerticalScale": true,
+        "columnWidth": 76,
+        "selectedGoldFaces": 12
+      },
+      {
+        "weekend": false,
+        "preset": "Evening rush",
+        "fixedVerticalScale": true,
+        "columnWidth": 76,
+        "selectedGoldFaces": 12
+      },
+      {
+        "weekend": false,
+        "preset": "Late night",
+        "fixedVerticalScale": true,
+        "columnWidth": 76,
+        "selectedGoldFaces": 12
+      },
+      {
+        "weekend": true,
+        "preset": "Morning commute",
+        "fixedVerticalScale": true,
+        "columnWidth": 76,
+        "selectedGoldFaces": 12
+      },
+      {
+        "weekend": true,
+        "preset": "Midday",
+        "fixedVerticalScale": true,
+        "columnWidth": 76,
+        "selectedGoldFaces": 12
+      },
+      {
+        "weekend": true,
+        "preset": "Evening rush",
+        "fixedVerticalScale": true,
+        "columnWidth": 76,
+        "selectedGoldFaces": 12
+      },
+      {
+        "weekend": true,
+        "preset": "Late night",
+        "fixedVerticalScale": true,
+        "columnWidth": 76,
+        "selectedGoldFaces": 12
+      }
+    ],
+    "attributionOnlyOnMaps": true
+  },
+  "sourceScope": {
+    "changedSourceFiles": [
+      "website/src/City.tsx",
+      "website/src/PlacesMap.tsx",
+      "website/src/Places3D.tsx",
+      "website/src/places.css",
+      "website/src/PlacesFrame.tsx",
+      "website/src/CityOpening.tsx",
+      "website/src/PlacesDetails.tsx"
+    ],
+    "otherChapterSourcesUnchanged": true,
+    "analyticalHelpersUnchanged": true
+  },
+  "allSiteLayoutCases": 75,
+  "allSiteSmokeChecks": 40,
+  "unitTests": 26,
+  "analyticalContractChecks": 90,
+  "typecheck": "passed",
+  "lint": "passed",
+  "formatting": "passed",
+  "productionBuild": "passed",
+  "viewports": [
+    [
+      1280,
+      720
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      820,
+      1180
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "published": false,
+  "limitations": [
+    "Provisional sensor reference coordinates, not certified historical positions",
+    "Opening precedes complete V03 chart viewport at 1280x720",
+    "Perspective can occlude labels/points; alternative views and location selector remain available"
+  ]
+}

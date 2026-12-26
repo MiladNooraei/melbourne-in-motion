@@ -1,0 +1,278 @@
+/* Only Begin's clarification and the chapter-opening/V01 composition. */
+.chapter-pulse .pulse-opening-title h2 {
+  font-size: clamp(30px, 2.5vw, 42px);
+  line-height: 1.08;
+  margin: 0 0 5px;
+  letter-spacing: -0.035em;
+}
+.chapter-pulse .pulse-opening-title > p {
+  font-size: 15px;
+  margin: 0;
+  line-height: 1.5;
+  color: var(--text);
+}
+.chapter-pulse .pulse-peaks {
+  display: flex;
+  gap: 30px;
+  align-items: baseline;
+}
+.chapter-pulse .pulse-peaks p {
+  font-size: 12px;
+  margin: 0;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.chapter-pulse .pulse-peaks strong {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  font-weight: 400;
+  margin-left: 5px;
+}
+.chapter-pulse .pulse-peaks .weekday {
+  color: var(--blue);
+}
+.chapter-pulse .pulse-peaks .weekend {
+  color: var(--violet);
+}
+.chapter-pulse .pulse-fixed-context {
+  margin-top: 5px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.chapter-pulse .pulse-fixed-context span {
+  font-size: 10px;
+  color: var(--muted);
+}
+.chapter-pulse .pulse-fixed-context p {
+  font-size: 12px;
+  color: var(--text);
+  margin: 0;
+  line-height: 1.4;
+}
+#V01 .v01-measure-help {
+  font-size: 11px;
+  line-height: 1.5;
+  margin: 0;
+  color: var(--muted);
+}
+#V01 .v01-measure-help span {
+  display: block;
+}
+#V01 .v01-insight-scope {
+  color: var(--amber);
+  font-size: 10px;
+  margin-bottom: 7px;
+}
+#V01 .v01-explore-prompt {
+  font-size: 12px;
+  line-height: 1.5;
+  padding: 0;
+  margin: 15px 0 0;
+  color: var(--muted);
+}
+#V01 .v01-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin: 15px 0;
+}
+#V01 .v01-guide-grid h4 {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 5px 0 12px;
+}
+#V01 .v01-guide-grid p {
+  font-size: 12px;
+  line-height: 1.8;
+}
+#V01 .v01-data .table-scroll {
+  max-height: none;
+}
+#V01 .v01-data td,
+#V01 .v01-data th {
+  text-transform: none;
+}
+#V01 .v01-data tbody th {
+  position: static;
+  background: none;
+  font-weight: 400;
+}
+@media (min-width: 1024px) {
+  .chapter-pulse {
+    padding-top: 8px;
+    scroll-margin-top: 76px;
+  }
+  .chapter-pulse > .chapter-lead.pulse-opening {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px 30px;
+    align-items: center;
+  }
+  .chapter-pulse .pulse-fixed-context {
+    justify-content: flex-end;
+    gap: 4px 12px;
+  }
+  .chapter-pulse .pulse-fixed-finding {
+    max-width: 580px;
+  }
+  .chapter-pulse > .chapter-body {
+    margin-top: 2px;
+  }
+  #V01.v01-final {
+    padding-top: 0;
+  }
+  #V01.v01-final .figure-stage {
+    height: calc(
+      100dvh - 68px - 8px - var(--v01-opening-space, 80px) -
+        var(--figure-footer, 70px)
+    );
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr) 180px;
+    grid-template-rows: 44px 16px minmax(0, 1fr) 16px;
+    gap: 2px 18px;
+  }
+  #V01.v01-final .figure-heading {
+    grid-area: 1/1/2/3;
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    min-width: 0;
+  }
+  #V01.v01-final .figure-heading h3 {
+    font-size: 24px;
+    line-height: 1.2;
+    margin: 0;
+  }
+  #V01.v01-final .figure-heading .eyebrow {
+    font-size: 9px;
+    white-space: nowrap;
+  }
+  #V01.v01-final .figure-controls {
+    grid-area: 3/1;
+  }
+  #V01.v01-final .figure-readout {
+    grid-area: 3/3;
+  }
+  #V01.v01-final .figure-visual,
+  #V01.v01-final .v01-experience,
+  #V01.v01-final .v01-plot-key {
+    display: contents;
+  }
+  #V01.v01-final .v01-plot-key .v01-actions {
+    grid-area: 1/3/2/4;
+    grid-template-columns: 1fr 1fr;
+    max-width: none;
+    gap: 6px;
+  }
+  #V01.v01-final .v01-plot-key .v01-actions button {
+    font-size: 10px;
+    padding: 5px;
+    white-space: normal;
+  }
+  #V01.v01-final .v01-legend {
+    grid-area: 2/1;
+    gap: 15px;
+    font-size: 11px;
+  }
+  #V01.v01-final .v01-scale-unit {
+    grid-area: 2/2/3/4;
+    justify-self: end;
+    white-space: nowrap;
+  }
+  #V01.v01-final .v01-plot {
+    grid-area: 3/2;
+    min-height: 0;
+    height: 100%;
+  }
+  #V01.v01-final .v01-gesture {
+    grid-area: 4/1/5/4;
+    font-size: 9px;
+    text-align: center;
+  }
+  #V01.v01-final .v01-controls {
+    gap: 7px;
+  }
+  #V01.v01-final .v01-control-label {
+    margin-bottom: 4px;
+  }
+  #V01.v01-final .v01-controls > .control select {
+    font-size: 11px;
+  }
+  #V01.v01-final .v01-controls .slider input {
+    min-height: 34px;
+  }
+  #V01.v01-final .v01-clock .v01-radial-grid text {
+    font-size: 21px;
+  }
+  #V01.v01-final .v01-clock .v01-scale-labels text {
+    font-size: 18px;
+  }
+  #V01.v01-final .is-linear .axis text {
+    font-size: 13px;
+  }
+  #V01.v01-final .v01-selected-hour {
+    flex-wrap: wrap;
+  }
+  #V01.v01-final .v01-selected-hour > strong {
+    font-size: 22px;
+  }
+  #V01.v01-final .v01-values {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  #V01.v01-final .v01-value > strong {
+    font-size: 27px;
+  }
+  #V01.v01-final .v01-insight p {
+    font-size: 12px;
+  }
+  #V01.v01-final .v01-insight > span {
+    font-size: 10px;
+  }
+  #V01.v01-final figcaption {
+    margin-block: 2px;
+  }
+  #V01.v01-final .figure-tools {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 1023px) {
+  .chapter-pulse > .chapter-lead.pulse-opening {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+  .chapter-pulse .pulse-opening-title h2 {
+    font-size: 38px;
+  }
+  .chapter-pulse .pulse-peaks {
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .chapter-pulse .pulse-peaks p {
+    font-size: 11px;
+    white-space: normal;
+  }
+  .chapter-pulse .pulse-peaks strong {
+    display: block;
+    font-size: 31px;
+    margin: 5px 0;
+  }
+  .chapter-pulse .pulse-fixed-context {
+    gap: 8px;
+  }
+  #V01 .v01-measure-help {
+    order: 5;
+  }
+  #V01 .figure-tools > details {
+    padding: 12px 0;
+    border-block: 1px solid var(--rule);
+  }
+  #V01 .figure-tools > details > summary {
+    font-size: 12px;
+    min-height: 32px;
+  }
+}

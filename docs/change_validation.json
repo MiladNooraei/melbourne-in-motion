@@ -1,0 +1,924 @@
+{
+  "status": "passed",
+  "date": "2026-12-26",
+  "chapter": "03",
+  "visualizations": [
+    "V04",
+    "V05"
+  ],
+  "siteStandaloneCount": 14,
+  "focused": {
+    "checks": 934,
+    "layouts": 50,
+    "errors": [],
+    "external": [],
+    "results": [
+      {
+        "width": 1280,
+        "height": 720,
+        "id": "V04",
+        "state": "primary",
+        "top": 75.90625,
+        "bottom": 698.40625,
+        "rail": [
+          495,
+          495
+        ],
+        "visual": [
+          495,
+          495
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "id": "V04",
+        "state": "modern",
+        "top": 75.90625,
+        "bottom": 698.40625,
+        "rail": [
+          495,
+          495
+        ],
+        "visual": [
+          495,
+          495
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "id": "V05",
+        "state": "primary",
+        "top": 76.234375,
+        "bottom": 698.734375,
+        "rail": [
+          495,
+          495
+        ],
+        "visual": [
+          495,
+          495
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "id": "V05",
+        "state": "2025/2021",
+        "top": 76.234375,
+        "bottom": 698.734375,
+        "rail": [
+          495,
+          495
+        ],
+        "visual": [
+          495,
+          495
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "id": "V05",
+        "state": "2026/2021",
+        "top": 76.234375,
+        "bottom": 698.734375,
+        "rail": [
+          495,
+          495
+        ],
+        "visual": [
+          495,
+          495
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "id": "V05",
+        "state": "2026/2023",
+        "top": 76.234375,
+        "bottom": 698.734375,
+        "rail": [
+          495,
+          495
+        ],
+        "visual": [
+          495,
+          495
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "id": "V05",
+        "state": "2026/2025",
+        "top": 76.234375,
+        "bottom": 698.734375,
+        "rail": [
+          495,
+          495
+        ],
+        "visual": [
+          495,
+          495
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "id": "V05",
+        "state": "selected location",
+        "top": 76.234375,
+        "bottom": 698.734375,
+        "rail": [
+          495,
+          495
+        ],
+        "visual": [
+          495,
+          495
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "id": "V05",
+        "state": "clicked location",
+        "top": 76.234375,
+        "bottom": 698.734375,
+        "rail": [
+          495,
+          495
+        ],
+        "visual": [
+          495,
+          495
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "id": "V05",
+        "state": "modern selected location",
+        "top": 76.234375,
+        "bottom": 698.734375,
+        "rail": [
+          495,
+          495
+        ],
+        "visual": [
+          495,
+          495
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "id": "V04",
+        "state": "primary",
+        "top": 75.890625,
+        "bottom": 697.390625,
+        "rail": [
+          494,
+          494
+        ],
+        "visual": [
+          494,
+          494
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "id": "V04",
+        "state": "modern",
+        "top": 75.890625,
+        "bottom": 697.390625,
+        "rail": [
+          494,
+          494
+        ],
+        "visual": [
+          494,
+          494
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "id": "V05",
+        "state": "primary",
+        "top": 75.578125,
+        "bottom": 878.078125,
+        "rail": [
+          675,
+          675
+        ],
+        "visual": [
+          675,
+          675
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "id": "V05",
+        "state": "2025/2021",
+        "top": 75.578125,
+        "bottom": 878.078125,
+        "rail": [
+          675,
+          675
+        ],
+        "visual": [
+          675,
+          675
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "id": "V05",
+        "state": "2026/2021",
+        "top": 75.578125,
+        "bottom": 878.078125,
+        "rail": [
+          675,
+          675
+        ],
+        "visual": [
+          675,
+          675
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "id": "V05",
+        "state": "2026/2023",
+        "top": 75.578125,
+        "bottom": 878.078125,
+        "rail": [
+          675,
+          675
+        ],
+        "visual": [
+          675,
+          675
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "id": "V05",
+        "state": "2026/2025",
+        "top": 75.578125,
+        "bottom": 878.078125,
+        "rail": [
+          675,
+          675
+        ],
+        "visual": [
+          675,
+          675
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "id": "V05",
+        "state": "selected location",
+        "top": 75.578125,
+        "bottom": 878.078125,
+        "rail": [
+          675,
+          675
+        ],
+        "visual": [
+          675,
+          675
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "id": "V05",
+        "state": "clicked location",
+        "top": 75.578125,
+        "bottom": 878.078125,
+        "rail": [
+          675,
+          675
+        ],
+        "visual": [
+          675,
+          675
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "id": "V05",
+        "state": "modern selected location",
+        "top": 75.578125,
+        "bottom": 878.078125,
+        "rail": [
+          675,
+          675
+        ],
+        "visual": [
+          675,
+          675
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "id": "V04",
+        "state": "primary",
+        "top": 75.671875,
+        "bottom": 871.171875,
+        "rail": [
+          668,
+          668
+        ],
+        "visual": [
+          668,
+          668
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "id": "V04",
+        "state": "modern",
+        "top": 75.671875,
+        "bottom": 871.171875,
+        "rail": [
+          668,
+          668
+        ],
+        "visual": [
+          668,
+          668
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "id": "V05",
+        "state": "primary",
+        "top": 76.359375,
+        "bottom": 1058.859375,
+        "rail": [
+          855,
+          855
+        ],
+        "visual": [
+          855,
+          855
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "id": "V05",
+        "state": "2025/2021",
+        "top": 76.359375,
+        "bottom": 1058.859375,
+        "rail": [
+          855,
+          855
+        ],
+        "visual": [
+          855,
+          855
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "id": "V05",
+        "state": "2026/2021",
+        "top": 76.359375,
+        "bottom": 1058.859375,
+        "rail": [
+          855,
+          855
+        ],
+        "visual": [
+          855,
+          855
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "id": "V05",
+        "state": "2026/2023",
+        "top": 76.359375,
+        "bottom": 1058.859375,
+        "rail": [
+          855,
+          855
+        ],
+        "visual": [
+          855,
+          855
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "id": "V05",
+        "state": "2026/2025",
+        "top": 76.359375,
+        "bottom": 1058.859375,
+        "rail": [
+          855,
+          855
+        ],
+        "visual": [
+          855,
+          855
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "id": "V05",
+        "state": "selected location",
+        "top": 76.359375,
+        "bottom": 1058.859375,
+        "rail": [
+          855,
+          855
+        ],
+        "visual": [
+          855,
+          855
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "id": "V05",
+        "state": "clicked location",
+        "top": 76.359375,
+        "bottom": 1058.859375,
+        "rail": [
+          855,
+          855
+        ],
+        "visual": [
+          855,
+          855
+        ],
+        "overflow": false
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "id": "V05",
+        "state": "modern selected location",
+        "top": 76.359375,
+        "bottom": 1058.859375,
+        "rail": [
+          855,
+          855
+        ],
+        "visual": [
+          855,
+          855
+        ],
+        "overflow": false
+      },
+      {
+        "width": 820,
+        "height": 1180,
+        "id": "V04",
+        "state": "primary",
+        "top": 76.234375,
+        "bottom": 1161.25,
+        "rail": [
+          375,
+          375
+        ],
+        "visual": [
+          461,
+          461
+        ],
+        "overflow": false
+      },
+      {
+        "width": 820,
+        "height": 1180,
+        "id": "V04",
+        "state": "modern",
+        "top": 76.234375,
+        "bottom": 1181.59375,
+        "rail": [
+          375,
+          375
+        ],
+        "visual": [
+          461,
+          461
+        ],
+        "overflow": false
+      },
+      {
+        "width": 820,
+        "height": 1180,
+        "id": "V05",
+        "state": "primary",
+        "top": 76.25,
+        "bottom": 1271.96875,
+        "rail": [
+          397,
+          397
+        ],
+        "visual": [
+          550,
+          550
+        ],
+        "overflow": false
+      },
+      {
+        "width": 820,
+        "height": 1180,
+        "id": "V05",
+        "state": "2025/2021",
+        "top": 76.25,
+        "bottom": 1271.96875,
+        "rail": [
+          397,
+          397
+        ],
+        "visual": [
+          550,
+          550
+        ],
+        "overflow": false
+      },
+      {
+        "width": 820,
+        "height": 1180,
+        "id": "V05",
+        "state": "2026/2021",
+        "top": 76.25,
+        "bottom": 1271.96875,
+        "rail": [
+          397,
+          397
+        ],
+        "visual": [
+          550,
+          550
+        ],
+        "overflow": false
+      },
+      {
+        "width": 820,
+        "height": 1180,
+        "id": "V05",
+        "state": "2026/2023",
+        "top": 75.59375,
+        "bottom": 1271.3125,
+        "rail": [
+          397,
+          397
+        ],
+        "visual": [
+          550,
+          550
+        ],
+        "overflow": false
+      },
+      {
+        "width": 820,
+        "height": 1180,
+        "id": "V05",
+        "state": "2026/2025",
+        "top": 76.25,
+        "bottom": 1271.96875,
+        "rail": [
+          397,
+          397
+        ],
+        "visual": [
+          550,
+          550
+        ],
+        "overflow": false
+      },
+      {
+        "width": 820,
+        "height": 1180,
+        "id": "V05",
+        "state": "selected location",
+        "top": 76.25,
+        "bottom": 1312.96875,
+        "rail": [
+          438,
+          438
+        ],
+        "visual": [
+          550,
+          550
+        ],
+        "overflow": false
+      },
+      {
+        "width": 820,
+        "height": 1180,
+        "id": "V05",
+        "state": "clicked location",
+        "top": 76.25,
+        "bottom": 1312.96875,
+        "rail": [
+          438,
+          438
+        ],
+        "visual": [
+          550,
+          550
+        ],
+        "overflow": false
+      },
+      {
+        "width": 820,
+        "height": 1180,
+        "id": "V05",
+        "state": "modern selected location",
+        "top": 75.59375,
+        "bottom": 1312.3125,
+        "rail": [
+          438,
+          438
+        ],
+        "visual": [
+          550,
+          550
+        ],
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "id": "V04",
+        "state": "primary",
+        "top": 75.96875,
+        "bottom": 1203.640625,
+        "rail": [
+          390,
+          390
+        ],
+        "visual": [
+          476,
+          476
+        ],
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "id": "V04",
+        "state": "modern",
+        "top": 75.96875,
+        "bottom": 1207.140625,
+        "rail": [
+          390,
+          390
+        ],
+        "visual": [
+          461,
+          461
+        ],
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "id": "V05",
+        "state": "primary",
+        "top": 75.640625,
+        "bottom": 1546.90625,
+        "rail": [
+          413,
+          413
+        ],
+        "visual": [
+          764,
+          764
+        ],
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "id": "V05",
+        "state": "2025/2021",
+        "top": 75.640625,
+        "bottom": 1530.40625,
+        "rail": [
+          397,
+          397
+        ],
+        "visual": [
+          764,
+          764
+        ],
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "id": "V05",
+        "state": "2026/2021",
+        "top": 75.640625,
+        "bottom": 1530.40625,
+        "rail": [
+          397,
+          397
+        ],
+        "visual": [
+          764,
+          764
+        ],
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "id": "V05",
+        "state": "2026/2023",
+        "top": 76.140625,
+        "bottom": 1795.40625,
+        "rail": [
+          413,
+          413
+        ],
+        "visual": [
+          1012,
+          1012
+        ],
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "id": "V05",
+        "state": "2026/2025",
+        "top": 75.640625,
+        "bottom": 1546.90625,
+        "rail": [
+          413,
+          413
+        ],
+        "visual": [
+          764,
+          764
+        ],
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "id": "V05",
+        "state": "selected location",
+        "top": 75.640625,
+        "bottom": 1587.90625,
+        "rail": [
+          454,
+          454
+        ],
+        "visual": [
+          764,
+          764
+        ],
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "id": "V05",
+        "state": "clicked location",
+        "top": 75.640625,
+        "bottom": 1571.40625,
+        "rail": [
+          438,
+          438
+        ],
+        "visual": [
+          764,
+          764
+        ],
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "id": "V05",
+        "state": "modern selected location",
+        "top": 76.140625,
+        "bottom": 1819.90625,
+        "rail": [
+          438,
+          438
+        ],
+        "visual": [
+          1012,
+          1012
+        ],
+        "overflow": false
+      }
+    ]
+  },
+  "scope": {
+    "status": "passed",
+    "changedExistingSourceFiles": [
+      "src/HistoryDetails.tsx",
+      "src/HistoryCharts.tsx",
+      "src/History.tsx",
+      "src/history.test.tsx",
+      "src/history.css"
+    ],
+    "newPresentationHelper": "src/history-story.ts",
+    "frozenDataAndGeographyAssetsUnchanged": 21,
+    "analyticalSelectionHelpersUnchanged": true,
+    "otherChapterSourcesAndSharedComponentsUnchanged": true,
+    "mainChapterStructureAndTransitionUnchanged": true
+  },
+  "siteLayoutCases": 75,
+  "siteSmokeChecks": 40,
+  "frontendUnitTests": 34,
+  "pythonUnitTests": 13,
+  "frontendEvidenceChecks": 90,
+  "typecheck": "passed",
+  "lint": "passed",
+  "formatting": "passed",
+  "productionBuild": "passed",
+  "viewports": [
+    [
+      1280,
+      720
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      820,
+      1180
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "published": false,
+  "finalStorytellingPolish": {
+    "status": "passed",
+    "narrative": "Saved-step comparison; no new analytical threshold",
+    "fullComparisonAlwaysVisible": true,
+    "defaultContrast": "2026/2025",
+    "defaultSort": "descending estimate",
+    "advancedCollapsedInitially": true,
+    "statisticalCalculationsUnchanged": true
+  }
+}

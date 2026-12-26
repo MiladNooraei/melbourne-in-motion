@@ -1,0 +1,730 @@
+{
+  "results": [
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "2D",
+      "top": 76.34375,
+      "bottom": 711.34375,
+      "rail": [
+        548,
+        548
+      ],
+      "plot": [
+        418,
+        418
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "Busiest hour",
+      "top": 76.34375,
+      "bottom": 711.34375,
+      "rail": [
+        548,
+        548
+      ],
+      "plot": [
+        418,
+        418
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "Quietest hour",
+      "top": 76.34375,
+      "bottom": 711.34375,
+      "rail": [
+        548,
+        548
+      ],
+      "plot": [
+        418,
+        418
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "Morning rush",
+      "top": 76.34375,
+      "bottom": 711.34375,
+      "rail": [
+        548,
+        548
+      ],
+      "plot": [
+        418,
+        418
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "Weekend evenings",
+      "top": 76.34375,
+      "bottom": 711.34375,
+      "rail": [
+        548,
+        548
+      ],
+      "plot": [
+        418,
+        418
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "local Busiest hour",
+      "top": 76.34375,
+      "bottom": 711.34375,
+      "rail": [
+        548,
+        548
+      ],
+      "plot": [
+        418,
+        418
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "local Quietest hour",
+      "top": 76.34375,
+      "bottom": 711.34375,
+      "rail": [
+        548,
+        548
+      ],
+      "plot": [
+        418,
+        418
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "local Morning rush",
+      "top": 76.34375,
+      "bottom": 711.34375,
+      "rail": [
+        548,
+        548
+      ],
+      "plot": [
+        418,
+        418
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "local Weekend evenings",
+      "top": 76.34375,
+      "bottom": 711.34375,
+      "rail": [
+        548,
+        548
+      ],
+      "plot": [
+        418,
+        418
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "3D",
+      "top": 76.34375,
+      "bottom": 711.34375,
+      "rail": [
+        548,
+        548
+      ],
+      "plot": [
+        418,
+        418
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "2D",
+      "top": 75.671875,
+      "bottom": 890.671875,
+      "rail": [
+        728,
+        728
+      ],
+      "plot": [
+        598,
+        598
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "Busiest hour",
+      "top": 75.671875,
+      "bottom": 890.671875,
+      "rail": [
+        728,
+        728
+      ],
+      "plot": [
+        598,
+        598
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "Quietest hour",
+      "top": 75.671875,
+      "bottom": 890.671875,
+      "rail": [
+        728,
+        728
+      ],
+      "plot": [
+        598,
+        598
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "Morning rush",
+      "top": 75.671875,
+      "bottom": 890.671875,
+      "rail": [
+        728,
+        728
+      ],
+      "plot": [
+        598,
+        598
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "Weekend evenings",
+      "top": 75.671875,
+      "bottom": 890.671875,
+      "rail": [
+        728,
+        728
+      ],
+      "plot": [
+        598,
+        598
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "local Busiest hour",
+      "top": 75.671875,
+      "bottom": 890.671875,
+      "rail": [
+        728,
+        728
+      ],
+      "plot": [
+        598,
+        598
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "local Quietest hour",
+      "top": 75.671875,
+      "bottom": 890.671875,
+      "rail": [
+        728,
+        728
+      ],
+      "plot": [
+        598,
+        598
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "local Morning rush",
+      "top": 75.671875,
+      "bottom": 890.671875,
+      "rail": [
+        728,
+        728
+      ],
+      "plot": [
+        598,
+        598
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "local Weekend evenings",
+      "top": 75.671875,
+      "bottom": 890.671875,
+      "rail": [
+        728,
+        728
+      ],
+      "plot": [
+        598,
+        598
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "3D",
+      "top": 75.671875,
+      "bottom": 890.671875,
+      "rail": [
+        728,
+        728
+      ],
+      "plot": [
+        598,
+        598
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "2D",
+      "top": 76.15625,
+      "bottom": 1071.15625,
+      "rail": [
+        908,
+        908
+      ],
+      "plot": [
+        778,
+        778
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "Busiest hour",
+      "top": 76.15625,
+      "bottom": 1071.15625,
+      "rail": [
+        908,
+        908
+      ],
+      "plot": [
+        778,
+        778
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "Quietest hour",
+      "top": 76.15625,
+      "bottom": 1071.15625,
+      "rail": [
+        908,
+        908
+      ],
+      "plot": [
+        778,
+        778
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "Morning rush",
+      "top": 76.15625,
+      "bottom": 1071.15625,
+      "rail": [
+        908,
+        908
+      ],
+      "plot": [
+        778,
+        778
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "Weekend evenings",
+      "top": 76.15625,
+      "bottom": 1071.15625,
+      "rail": [
+        908,
+        908
+      ],
+      "plot": [
+        778,
+        778
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "local Busiest hour",
+      "top": 76.15625,
+      "bottom": 1071.15625,
+      "rail": [
+        908,
+        908
+      ],
+      "plot": [
+        778,
+        778
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "local Quietest hour",
+      "top": 76.15625,
+      "bottom": 1071.15625,
+      "rail": [
+        908,
+        908
+      ],
+      "plot": [
+        778,
+        778
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "local Morning rush",
+      "top": 76.15625,
+      "bottom": 1071.15625,
+      "rail": [
+        908,
+        908
+      ],
+      "plot": [
+        778,
+        778
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "local Weekend evenings",
+      "top": 76.15625,
+      "bottom": 1071.15625,
+      "rail": [
+        908,
+        908
+      ],
+      "plot": [
+        778,
+        778
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "3D",
+      "top": 76.15625,
+      "bottom": 1071.15625,
+      "rail": [
+        908,
+        908
+      ],
+      "plot": [
+        778,
+        778
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "2D",
+      "top": 80.0625,
+      "bottom": 1383.21875,
+      "rail": [
+        545,
+        545
+      ],
+      "plot": [
+        365,
+        365
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "Busiest hour",
+      "top": 80.0625,
+      "bottom": 1444.21875,
+      "rail": [
+        606,
+        606
+      ],
+      "plot": [
+        365,
+        365
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "Quietest hour",
+      "top": 80.0625,
+      "bottom": 1444.21875,
+      "rail": [
+        606,
+        606
+      ],
+      "plot": [
+        365,
+        365
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "Morning rush",
+      "top": 80.0625,
+      "bottom": 1444.21875,
+      "rail": [
+        606,
+        606
+      ],
+      "plot": [
+        365,
+        365
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "Weekend evenings",
+      "top": 80.0625,
+      "bottom": 1444.21875,
+      "rail": [
+        606,
+        606
+      ],
+      "plot": [
+        365,
+        365
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "local Busiest hour",
+      "top": 81.0625,
+      "bottom": 1445.21875,
+      "rail": [
+        606,
+        606
+      ],
+      "plot": [
+        365,
+        365
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "local Quietest hour",
+      "top": 81.0625,
+      "bottom": 1445.21875,
+      "rail": [
+        606,
+        606
+      ],
+      "plot": [
+        365,
+        365
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "local Morning rush",
+      "top": 81.0625,
+      "bottom": 1445.21875,
+      "rail": [
+        606,
+        606
+      ],
+      "plot": [
+        365,
+        365
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "local Weekend evenings",
+      "top": 81.0625,
+      "bottom": 1445.21875,
+      "rail": [
+        606,
+        606
+      ],
+      "plot": [
+        365,
+        365
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "3D",
+      "top": 81.0625,
+      "bottom": 1510.21875,
+      "rail": [
+        606,
+        606
+      ],
+      "plot": [
+        430,
+        430
+      ],
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "webglFallback": true,
+  "scope": {
+    "changed_source_files": [
+      "src/WeeklyDetails.tsx",
+      "src/Weekly.tsx",
+      "src/weekly.css",
+      "src/Plot3D.tsx",
+      "src/plotly.d.ts"
+    ],
+    "weekly_calculations_unchanged": true,
+    "heatmap_encoding_unchanged": true,
+    "all_other_source_files_byte_identical": true
+  },
+  "framing": [
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "before_visible_colored_bounds": [
+        633,
+        313,
+        928,
+        544
+      ],
+      "after_visible_colored_bounds": [
+        582,
+        276,
+        999,
+        489
+      ],
+      "width_growth_percent": 41.2,
+      "bounding_box_area_growth_percent": 30.3
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "before_visible_colored_bounds": [
+        629,
+        369,
+        1083,
+        725
+      ],
+      "after_visible_colored_bounds": [
+        550,
+        313,
+        1191,
+        641
+      ],
+      "width_growth_percent": 41.1,
+      "bounding_box_area_growth_percent": 30.0
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "before_visible_colored_bounds": [
+        786,
+        424,
+        1398,
+        904
+      ],
+      "after_visible_colored_bounds": [
+        679,
+        349,
+        1544,
+        791
+      ],
+      "width_growth_percent": 41.3,
+      "bounding_box_area_growth_percent": 30.1
+    }
+  ],
+  "framing_method": "Approximate visible-column color-mask bounding boxes within the 3D canvas, from same-size before/after screenshots. Rendering measurement, not an analytical result. Camera orientation changes both width and height.",
+  "all_location_small_desktop_check": {
+    "profiles": 27,
+    "viewport": [
+      1280,
+      720
+    ],
+    "rail_overflows": 0
+  },
+  "additional_camera_checks": "Actual rotation persisted through shortcut selection; Top, Reverse and Reset presets retained the 36-point full-column outline."
+}

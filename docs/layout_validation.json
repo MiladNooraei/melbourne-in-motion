@@ -1,0 +1,1073 @@
+{
+  "status": "passed",
+  "cases": 81,
+  "results": [
+    {
+      "id": "V01",
+      "state": "default",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 548,
+      "smallest_svg_label_px": 9.09,
+      "problems": []
+    },
+    {
+      "id": "V02",
+      "state": "default",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 548,
+      "smallest_svg_label_px": 11.6,
+      "problems": []
+    },
+    {
+      "id": "V03",
+      "state": "default",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 548,
+      "smallest_svg_label_px": 11.6,
+      "problems": []
+    },
+    {
+      "id": "V04",
+      "state": "default",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 531,
+      "smallest_svg_label_px": 10.79,
+      "problems": []
+    },
+    {
+      "id": "V05",
+      "state": "default",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 531,
+      "smallest_svg_label_px": null,
+      "problems": []
+    },
+    {
+      "id": "V06",
+      "state": "default",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 548,
+      "smallest_svg_label_px": 11.6,
+      "problems": []
+    },
+    {
+      "id": "V07",
+      "state": "default",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 531,
+      "smallest_svg_label_px": 11.6,
+      "problems": []
+    },
+    {
+      "id": "V08",
+      "state": "default",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 548,
+      "smallest_svg_label_px": 11.6,
+      "problems": []
+    },
+    {
+      "id": "V09",
+      "state": "default",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 548,
+      "smallest_svg_label_px": 11.6,
+      "problems": []
+    },
+    {
+      "id": "V10",
+      "state": "default",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 548,
+      "smallest_svg_label_px": 11.6,
+      "problems": []
+    },
+    {
+      "id": "V11",
+      "state": "default",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 531,
+      "smallest_svg_label_px": 11.6,
+      "problems": []
+    },
+    {
+      "id": "V12",
+      "state": "default",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 548,
+      "smallest_svg_label_px": 11.6,
+      "problems": []
+    },
+    {
+      "id": "V13",
+      "state": "default",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 548,
+      "smallest_svg_label_px": 11.6,
+      "problems": []
+    },
+    {
+      "id": "V14",
+      "state": "default",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 548,
+      "smallest_svg_label_px": 11.6,
+      "problems": []
+    },
+    {
+      "id": "V15",
+      "state": "default",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 548,
+      "smallest_svg_label_px": null,
+      "problems": []
+    },
+    {
+      "id": "V16",
+      "state": "default",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 531,
+      "smallest_svg_label_px": null,
+      "problems": []
+    },
+    {
+      "id": "V03",
+      "state": "2D",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 548,
+      "smallest_svg_label_px": 11.6,
+      "problems": []
+    },
+    {
+      "id": "V03",
+      "state": "3D",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 548,
+      "smallest_svg_label_px": null,
+      "problems": []
+    },
+    {
+      "id": "V04",
+      "state": "2D",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 531,
+      "smallest_svg_label_px": 10.79,
+      "problems": []
+    },
+    {
+      "id": "V04",
+      "state": "3D",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 531,
+      "smallest_svg_label_px": null,
+      "problems": []
+    },
+    {
+      "id": "V06",
+      "state": "sensitivity",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 548,
+      "smallest_svg_label_px": 11.6,
+      "problems": []
+    },
+    {
+      "id": "V07",
+      "state": "fourteen-locations",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 531,
+      "smallest_svg_label_px": 10.73,
+      "problems": []
+    },
+    {
+      "id": "V08",
+      "state": "three-locations",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 548,
+      "smallest_svg_label_px": 11.6,
+      "problems": []
+    },
+    {
+      "id": "V09",
+      "state": "three-locations",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 548,
+      "smallest_svg_label_px": 11.6,
+      "problems": []
+    },
+    {
+      "id": "V13",
+      "state": "individual-codes",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 548,
+      "smallest_svg_label_px": 10.9,
+      "problems": []
+    },
+    {
+      "id": "V15",
+      "state": "inspector-26-locations",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 548,
+      "smallest_svg_label_px": 11.6,
+      "problems": []
+    },
+    {
+      "id": "V16",
+      "state": "six-week-month",
+      "viewport": [
+        1280,
+        720
+      ],
+      "height": 635,
+      "available_height": 636,
+      "stage_height": 531,
+      "smallest_svg_label_px": null,
+      "problems": []
+    },
+    {
+      "id": "V01",
+      "state": "default",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 12.39,
+      "problems": []
+    },
+    {
+      "id": "V02",
+      "state": "default",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V03",
+      "state": "default",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V04",
+      "state": "default",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V05",
+      "state": "default",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 711,
+      "smallest_svg_label_px": null,
+      "problems": []
+    },
+    {
+      "id": "V06",
+      "state": "default",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V07",
+      "state": "default",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V08",
+      "state": "default",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V09",
+      "state": "default",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V10",
+      "state": "default",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V11",
+      "state": "default",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V12",
+      "state": "default",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V13",
+      "state": "default",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V14",
+      "state": "default",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V15",
+      "state": "default",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": null,
+      "problems": []
+    },
+    {
+      "id": "V16",
+      "state": "default",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": null,
+      "problems": []
+    },
+    {
+      "id": "V03",
+      "state": "2D",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V03",
+      "state": "3D",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": null,
+      "problems": []
+    },
+    {
+      "id": "V04",
+      "state": "2D",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V04",
+      "state": "3D",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": null,
+      "problems": []
+    },
+    {
+      "id": "V06",
+      "state": "sensitivity",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V07",
+      "state": "fourteen-locations",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V08",
+      "state": "three-locations",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V09",
+      "state": "three-locations",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V13",
+      "state": "individual-codes",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V15",
+      "state": "inspector-26-locations",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": 13.35,
+      "problems": []
+    },
+    {
+      "id": "V16",
+      "state": "six-week-month",
+      "viewport": [
+        1440,
+        900
+      ],
+      "height": 815,
+      "available_height": 816,
+      "stage_height": 728,
+      "smallest_svg_label_px": null,
+      "problems": []
+    },
+    {
+      "id": "V01",
+      "state": "default",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 15.69,
+      "problems": []
+    },
+    {
+      "id": "V02",
+      "state": "default",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.3,
+      "problems": []
+    },
+    {
+      "id": "V03",
+      "state": "default",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.3,
+      "problems": []
+    },
+    {
+      "id": "V04",
+      "state": "default",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.3,
+      "problems": []
+    },
+    {
+      "id": "V05",
+      "state": "default",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": null,
+      "problems": []
+    },
+    {
+      "id": "V06",
+      "state": "default",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.3,
+      "problems": []
+    },
+    {
+      "id": "V07",
+      "state": "default",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.3,
+      "problems": []
+    },
+    {
+      "id": "V08",
+      "state": "default",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.3,
+      "problems": []
+    },
+    {
+      "id": "V09",
+      "state": "default",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.3,
+      "problems": []
+    },
+    {
+      "id": "V10",
+      "state": "default",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.3,
+      "problems": []
+    },
+    {
+      "id": "V11",
+      "state": "default",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.3,
+      "problems": []
+    },
+    {
+      "id": "V12",
+      "state": "default",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.3,
+      "problems": []
+    },
+    {
+      "id": "V13",
+      "state": "default",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.3,
+      "problems": []
+    },
+    {
+      "id": "V14",
+      "state": "default",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.3,
+      "problems": []
+    },
+    {
+      "id": "V15",
+      "state": "default",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": null,
+      "problems": []
+    },
+    {
+      "id": "V16",
+      "state": "default",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": null,
+      "problems": []
+    },
+    {
+      "id": "V03",
+      "state": "2D",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.3,
+      "problems": []
+    },
+    {
+      "id": "V03",
+      "state": "3D",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": null,
+      "problems": []
+    },
+    {
+      "id": "V04",
+      "state": "2D",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.3,
+      "problems": []
+    },
+    {
+      "id": "V04",
+      "state": "3D",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": null,
+      "problems": []
+    },
+    {
+      "id": "V06",
+      "state": "sensitivity",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.3,
+      "problems": []
+    },
+    {
+      "id": "V07",
+      "state": "fourteen-locations",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 18.46,
+      "problems": []
+    },
+    {
+      "id": "V08",
+      "state": "three-locations",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.3,
+      "problems": []
+    },
+    {
+      "id": "V09",
+      "state": "three-locations",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.3,
+      "problems": []
+    },
+    {
+      "id": "V13",
+      "state": "individual-codes",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.1,
+      "problems": []
+    },
+    {
+      "id": "V15",
+      "state": "inspector-26-locations",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": 19.3,
+      "problems": []
+    },
+    {
+      "id": "V16",
+      "state": "six-week-month",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "height": 995,
+      "available_height": 996,
+      "stage_height": 908,
+      "smallest_svg_label_px": null,
+      "problems": []
+    }
+  ],
+  "errors": [],
+  "mobile": {
+    "natural_height": 1047.875,
+    "stage_height": 857.875,
+    "page_scrollable": true,
+    "no_snap": true,
+    "no_page_horizontal_overflow": true
+  },
+  "scope": "Local production Chrome, actual DOM bounds and optional WebGL canvas at three desktop sizes. Expanded tables/context intentionally extend the document.",
+  "interaction_smoke_checks": 40,
+  "accessibility_scans": 18,
+  "automated_accessibility_violations": 0,
+  "unchanged_data_manifest_sha256": "6958f47a5374cad18a5832b4e6b5a7a65867e3245530208b2d2d96ca86f8730b",
+  "publication_status": "Unpublished; local visual review only."
+}

@@ -1,0 +1,42 @@
+/* Shared chapter-label contract; compact spacing also fits Chapter 01. */
+.chapter .chapter-lead .chapter-label {
+  position: static;
+  top: auto;
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin: 0 0 2px;
+  line-height: 1.4;
+}
+.chapter .chapter-lead .chapter-label > span:first-child {
+  flex: 0 0 auto;
+  font-family: ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--amber);
+}
+.chapter .chapter-lead .chapter-label .eyebrow {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+@media (max-width: 700px) {
+  .chapter .chapter-lead .chapter-label {
+    gap: 18px;
+  }
+  .chapter .chapter-lead .chapter-label .eyebrow {
+    font-size: 8px;
+  }
+}
+
+/* Chapter 01 keeps its shared typography, with extra breathing room above. */
+.chapter-pulse > .chapter-lead.pulse-opening {
+  padding-top: 24px;
+}
+.chapter-pulse .chapter-lead .chapter-label {
+  margin-bottom: 8px;
+}

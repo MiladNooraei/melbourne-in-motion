@@ -103,35 +103,65 @@ export default function Methods() {
         </a>
       </details>
       <Figure
-        id="V16"
+        id="V14"
         title="The observations behind the story"
         data={visible}
         caption={`${year} · ${name(sensor)} · ten-location historical cohort · Jan 1–Dec 23, no Feb 29 · hour completeness/status only, not pedestrian activity. Blue complete; amber incomplete; violet DST excluded; dark no eligible/outside source span.`}
         meta={coverage.data}
+
+        controls={
+          <>
+            <div className="controls">
+              <Select
+                label="Coverage year"
+                value={year}
+                onChange={(v) => {
+                  setYear(+v);
+                  setDate(`${v}-01-01`);
+                }}
+                options={[2021, 2022, 2023, 2024, 2025, 2026]}
+              />
+              <LocationSelect
+                network={false}
+                value={sensor}
+                onChange={setSensor}
+                ids={[2, 3, 9, 24, 41, 54, 58, 62, 67, 72]}
+              />
+              <Select
+                label="Coverage rows"
+                value={filter}
+                onChange={setFilter}
+                options={["all statuses", "eligible only"]}
+              />
+            </div>
+            <label className="control">
+              <span>Inspect coverage date</span>
+              <input
+                type="date"
+                min={`${year}-01-01`}
+                max={`${year}-12-23`}
+                value={date}
+                onChange={(e) => setDate(e.target.value)}
+              />
+            </label>
+          </>
+        }
+        readout={
+          <>
+            <div className="legend">
+              <span>Blue / complete</span>
+              <span>Amber / incomplete</span>
+              <span>Violet / DST excluded</span>
+              <span>Dark / no eligible or outside span</span>
+            </div>
+            <p className="readout" aria-live="polite">
+              {chosen
+                ? `${date} · ${chosen.status} · ${fmt(chosen.completeness_ratio, 3)} completeness · ${chosen.observed_hour_labels} observed hour labels · ${chosen.eligible_primary ? "eligible" : "excluded"}`
+                : "No calendar record for this selection (February 29 is omitted). No activity estimate."}
+            </p>
+          </>
+        }
       >
-        <div className="controls">
-          <Select
-            label="Coverage year"
-            value={year}
-            onChange={(v) => {
-              setYear(+v);
-              setDate(`${v}-01-01`);
-            }}
-            options={[2021, 2022, 2023, 2024, 2025, 2026]}
-          />
-          <LocationSelect
-            network={false}
-            value={sensor}
-            onChange={setSensor}
-            ids={[2, 3, 9, 24, 41, 54, 58, 62, 67, 72]}
-          />
-          <Select
-            label="Coverage rows"
-            value={filter}
-            onChange={setFilter}
-            options={["all statuses", "eligible only"]}
-          />
-        </div>
         {coverage.data ? (
           <>
             <Calendar
@@ -153,27 +183,6 @@ export default function Methods() {
                 return `${d}: ${r.status}; ${fmt(r.completeness_ratio, 3)} completeness, ${r.observed_hour_labels} reported hour labels`;
               }}
             />
-            <div className="legend">
-              <span>Blue / complete</span>
-              <span>Amber / incomplete</span>
-              <span>Violet / DST excluded</span>
-              <span>Dark / no eligible or outside span</span>
-            </div>
-            <label className="control">
-              <span>Inspect coverage date</span>
-              <input
-                type="date"
-                min={`${year}-01-01`}
-                max={`${year}-12-23`}
-                value={date}
-                onChange={(e) => setDate(e.target.value)}
-              />
-            </label>
-            <p className="readout" aria-live="polite">
-              {chosen
-                ? `${date} · ${chosen.status} · ${fmt(chosen.completeness_ratio, 3)} completeness · ${chosen.observed_hour_labels} observed hour labels · ${chosen.eligible_primary ? "eligible" : "excluded"}`
-                : "No calendar record for this selection (February 29 is omitted). No activity estimate."}
-            </p>
           </>
         ) : (
           <Loading error={coverage.error} retry={coverage.retry} />

@@ -1,5 +1,9 @@
 # Melbourne in Motion — Phase 5 implementation review
 
+> Current presentation: the Places refinement merges the former V03/V04 into V03; the site now has 14 standalone figures. See [places_review.md](places_review.md) for current numbering and validation.
+
+> Historical review: this records the implementation at that refinement. The current weekly explorer merges original V02/V03 into V02; later figures are renumbered V03–V15. See [weekly_explorer_review.md](weekly_explorer_review.md) for the current 15-figure presentation and validation.
+
 The complete static application is implemented in `website/` for local visual review. **No website has been published and no deployment workflow has been created.** The intended future URL remains `https://miladnooraei.github.io/melbourne-in-motion/`.
 
 ## Experience and chapters

@@ -1,0 +1,538 @@
+{
+  "status": "passed",
+  "checks": [
+    "1280 Begin has no duplicated clock or chart controls",
+    "1280 complete Begin fits one viewport",
+    "1280 Begin contains 4.20",
+    "1280 Begin contains million",
+    "1280 Begin contains 113",
+    "1280 Begin contains 98,566",
+    "1280 Begin contains 15,752",
+    "1280 Begin contains City of Melbourne municipality",
+    "1280 Begin contains Not Greater Melbourne.",
+    "1280 Begin contains January 2021\u201323 December 2026",
+    "1280 Begin contains 2021\u20132025",
+    "1280 Begin contains official City of Melbourne open data",
+    "1280 chapter hook and heading neither overlap nor hide beneath navigation",
+    "1280\u00d7720 compare: entire V01 frame fits without clipping or scrolling",
+    "1280\u00d7720 compare: hour labels remain at least 12px",
+    "1280 compare mode renders both 24-hour profiles without obstruction",
+    "1280 selected weekday value agrees with the validated profile",
+    "1280 comparative insight follows approved peak times",
+    "1280 Weekdays has exactly 24 hour bars",
+    "1280\u00d7720 Weekdays: entire V01 frame fits without clipping or scrolling",
+    "1280\u00d7720 Weekdays: hour labels remain at least 12px",
+    "1280 Weekends has exactly 24 hour bars",
+    "1280\u00d7720 Weekends: entire V01 frame fits without clipping or scrolling",
+    "1280\u00d7720 Weekends: hour labels remain at least 12px",
+    "1280 local selected value matches the exact saved source row",
+    "1280\u00d7720 location-and-pinned-hour: entire V01 frame fits without clipping or scrolling",
+    "1280\u00d7720 location-and-pinned-hour: hour labels remain at least 12px",
+    "1280\u00d7720 local-hourly-rate: entire V01 frame fits without clipping or scrolling",
+    "1280\u00d7720 local-hourly-rate: hour labels remain at least 12px",
+    "1280 local hourly rate keeps its mean-rate definition",
+    "1280 linear comparison preserves both profiles",
+    "1280\u00d7720 linear: entire V01 frame fits without clipping or scrolling",
+    "1280 hovering previews the selected hour",
+    "1280 clicking holds the hour while other hours are hovered",
+    "1280 arrow/Enter exploration works with a single keyboard entry",
+    "1440 Begin has no duplicated clock or chart controls",
+    "1440 complete Begin fits one viewport",
+    "1440 Begin contains 4.20",
+    "1440 Begin contains million",
+    "1440 Begin contains 113",
+    "1440 Begin contains 98,566",
+    "1440 Begin contains 15,752",
+    "1440 Begin contains City of Melbourne municipality",
+    "1440 Begin contains Not Greater Melbourne.",
+    "1440 Begin contains January 2021\u201323 December 2026",
+    "1440 Begin contains 2021\u20132025",
+    "1440 Begin contains official City of Melbourne open data",
+    "1440 chapter hook and heading neither overlap nor hide beneath navigation",
+    "1440\u00d7900 compare: entire V01 frame fits without clipping or scrolling",
+    "1440\u00d7900 compare: hour labels remain at least 12px",
+    "1440 compare mode renders both 24-hour profiles without obstruction",
+    "1440 selected weekday value agrees with the validated profile",
+    "1440 comparative insight follows approved peak times",
+    "1440 Weekdays has exactly 24 hour bars",
+    "1440\u00d7900 Weekdays: entire V01 frame fits without clipping or scrolling",
+    "1440\u00d7900 Weekdays: hour labels remain at least 12px",
+    "1440 Weekends has exactly 24 hour bars",
+    "1440\u00d7900 Weekends: entire V01 frame fits without clipping or scrolling",
+    "1440\u00d7900 Weekends: hour labels remain at least 12px",
+    "1440 local selected value matches the exact saved source row",
+    "1440\u00d7900 location-and-pinned-hour: entire V01 frame fits without clipping or scrolling",
+    "1440\u00d7900 location-and-pinned-hour: hour labels remain at least 12px",
+    "1440\u00d7900 local-hourly-rate: entire V01 frame fits without clipping or scrolling",
+    "1440\u00d7900 local-hourly-rate: hour labels remain at least 12px",
+    "1440 local hourly rate keeps its mean-rate definition",
+    "1440 linear comparison preserves both profiles",
+    "1440\u00d7900 linear: entire V01 frame fits without clipping or scrolling",
+    "1440 hovering previews the selected hour",
+    "1440 clicking holds the hour while other hours are hovered",
+    "1440 arrow/Enter exploration works with a single keyboard entry",
+    "1920 Begin has no duplicated clock or chart controls",
+    "1920 complete Begin fits one viewport",
+    "1920 Begin contains 4.20",
+    "1920 Begin contains million",
+    "1920 Begin contains 113",
+    "1920 Begin contains 98,566",
+    "1920 Begin contains 15,752",
+    "1920 Begin contains City of Melbourne municipality",
+    "1920 Begin contains Not Greater Melbourne.",
+    "1920 Begin contains January 2021\u201323 December 2026",
+    "1920 Begin contains 2021\u20132025",
+    "1920 Begin contains official City of Melbourne open data",
+    "1920 chapter hook and heading neither overlap nor hide beneath navigation",
+    "1920\u00d71080 compare: entire V01 frame fits without clipping or scrolling",
+    "1920\u00d71080 compare: hour labels remain at least 12px",
+    "1920 compare mode renders both 24-hour profiles without obstruction",
+    "1920 selected weekday value agrees with the validated profile",
+    "1920 comparative insight follows approved peak times",
+    "1920 Weekdays has exactly 24 hour bars",
+    "1920\u00d71080 Weekdays: entire V01 frame fits without clipping or scrolling",
+    "1920\u00d71080 Weekdays: hour labels remain at least 12px",
+    "1920 Weekends has exactly 24 hour bars",
+    "1920\u00d71080 Weekends: entire V01 frame fits without clipping or scrolling",
+    "1920\u00d71080 Weekends: hour labels remain at least 12px",
+    "1920 local selected value matches the exact saved source row",
+    "1920\u00d71080 location-and-pinned-hour: entire V01 frame fits without clipping or scrolling",
+    "1920\u00d71080 location-and-pinned-hour: hour labels remain at least 12px",
+    "1920\u00d71080 local-hourly-rate: entire V01 frame fits without clipping or scrolling",
+    "1920\u00d71080 local-hourly-rate: hour labels remain at least 12px",
+    "1920 local hourly rate keeps its mean-rate definition",
+    "1920 linear comparison preserves both profiles",
+    "1920\u00d71080 linear: entire V01 frame fits without clipping or scrolling",
+    "1920 hovering previews the selected hour",
+    "1920 clicking holds the hour while other hours are hovered",
+    "1920 arrow/Enter exploration works with a single keyboard entry",
+    "Mobile keeps natural vertical flow without page-wide horizontal overflow",
+    "Reduced motion disables smooth scrolling"
+  ],
+  "check_count": 107,
+  "layouts": [
+    {
+      "state": "compare",
+      "viewport": [
+        1280,
+        720
+      ],
+      "top": 76.125,
+      "bottom": 711.125,
+      "height": 635,
+      "rail": [
+        548,
+        548
+      ],
+      "visual": [
+        548,
+        548
+      ],
+      "label_pixels": 14.29453125,
+      "no_page_overflow": true
+    },
+    {
+      "state": "Weekdays",
+      "viewport": [
+        1280,
+        720
+      ],
+      "top": 76.125,
+      "bottom": 711.125,
+      "height": 635,
+      "rail": [
+        548,
+        548
+      ],
+      "visual": [
+        548,
+        548
+      ],
+      "label_pixels": 14.29453125,
+      "no_page_overflow": true
+    },
+    {
+      "state": "Weekends",
+      "viewport": [
+        1280,
+        720
+      ],
+      "top": 76.125,
+      "bottom": 711.125,
+      "height": 635,
+      "rail": [
+        548,
+        548
+      ],
+      "visual": [
+        548,
+        548
+      ],
+      "label_pixels": 14.29453125,
+      "no_page_overflow": true
+    },
+    {
+      "state": "location-and-pinned-hour",
+      "viewport": [
+        1280,
+        720
+      ],
+      "top": 76.125,
+      "bottom": 711.125,
+      "height": 635,
+      "rail": [
+        548,
+        548
+      ],
+      "visual": [
+        548,
+        548
+      ],
+      "label_pixels": 14.29453125,
+      "no_page_overflow": true
+    },
+    {
+      "state": "local-hourly-rate",
+      "viewport": [
+        1280,
+        720
+      ],
+      "top": 76.125,
+      "bottom": 711.125,
+      "height": 635,
+      "rail": [
+        548,
+        548
+      ],
+      "visual": [
+        548,
+        548
+      ],
+      "label_pixels": 14.29453125,
+      "no_page_overflow": true
+    },
+    {
+      "state": "linear",
+      "viewport": [
+        1280,
+        720
+      ],
+      "top": 76.125,
+      "bottom": 711.125,
+      "height": 635,
+      "rail": [
+        548,
+        548
+      ],
+      "visual": [
+        548,
+        548
+      ],
+      "label_pixels": null,
+      "no_page_overflow": true
+    },
+    {
+      "state": "compare",
+      "viewport": [
+        1440,
+        900
+      ],
+      "top": 76.375,
+      "bottom": 891.375,
+      "height": 815,
+      "rail": [
+        728,
+        728
+      ],
+      "visual": [
+        728,
+        728
+      ],
+      "label_pixels": 19.638281250000002,
+      "no_page_overflow": true
+    },
+    {
+      "state": "Weekdays",
+      "viewport": [
+        1440,
+        900
+      ],
+      "top": 76.375,
+      "bottom": 891.375,
+      "height": 815,
+      "rail": [
+        728,
+        728
+      ],
+      "visual": [
+        728,
+        728
+      ],
+      "label_pixels": 19.638281250000002,
+      "no_page_overflow": true
+    },
+    {
+      "state": "Weekends",
+      "viewport": [
+        1440,
+        900
+      ],
+      "top": 76.375,
+      "bottom": 891.375,
+      "height": 815,
+      "rail": [
+        728,
+        728
+      ],
+      "visual": [
+        728,
+        728
+      ],
+      "label_pixels": 19.638281250000002,
+      "no_page_overflow": true
+    },
+    {
+      "state": "location-and-pinned-hour",
+      "viewport": [
+        1440,
+        900
+      ],
+      "top": 76.375,
+      "bottom": 891.375,
+      "height": 815,
+      "rail": [
+        728,
+        728
+      ],
+      "visual": [
+        728,
+        728
+      ],
+      "label_pixels": 19.638281250000002,
+      "no_page_overflow": true
+    },
+    {
+      "state": "local-hourly-rate",
+      "viewport": [
+        1440,
+        900
+      ],
+      "top": 76.375,
+      "bottom": 891.375,
+      "height": 815,
+      "rail": [
+        728,
+        728
+      ],
+      "visual": [
+        728,
+        728
+      ],
+      "label_pixels": 19.638281250000002,
+      "no_page_overflow": true
+    },
+    {
+      "state": "linear",
+      "viewport": [
+        1440,
+        900
+      ],
+      "top": 76.375,
+      "bottom": 891.375,
+      "height": 815,
+      "rail": [
+        728,
+        728
+      ],
+      "visual": [
+        728,
+        728
+      ],
+      "label_pixels": null,
+      "no_page_overflow": true
+    },
+    {
+      "state": "compare",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "top": 76.375,
+      "bottom": 1071.375,
+      "height": 995,
+      "rail": [
+        908,
+        908
+      ],
+      "visual": [
+        908,
+        908
+      ],
+      "label_pixels": 24.982031250000002,
+      "no_page_overflow": true
+    },
+    {
+      "state": "Weekdays",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "top": 76.375,
+      "bottom": 1071.375,
+      "height": 995,
+      "rail": [
+        908,
+        908
+      ],
+      "visual": [
+        908,
+        908
+      ],
+      "label_pixels": 24.982031250000002,
+      "no_page_overflow": true
+    },
+    {
+      "state": "Weekends",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "top": 76.375,
+      "bottom": 1071.375,
+      "height": 995,
+      "rail": [
+        908,
+        908
+      ],
+      "visual": [
+        908,
+        908
+      ],
+      "label_pixels": 24.982031250000002,
+      "no_page_overflow": true
+    },
+    {
+      "state": "location-and-pinned-hour",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "top": 76.375,
+      "bottom": 1071.375,
+      "height": 995,
+      "rail": [
+        908,
+        908
+      ],
+      "visual": [
+        908,
+        908
+      ],
+      "label_pixels": 24.982031250000002,
+      "no_page_overflow": true
+    },
+    {
+      "state": "local-hourly-rate",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "top": 76.375,
+      "bottom": 1071.375,
+      "height": 995,
+      "rail": [
+        908,
+        908
+      ],
+      "visual": [
+        908,
+        908
+      ],
+      "label_pixels": 24.982031250000002,
+      "no_page_overflow": true
+    },
+    {
+      "state": "linear",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "top": 76.375,
+      "bottom": 1071.375,
+      "height": 995,
+      "rail": [
+        908,
+        908
+      ],
+      "visual": [
+        908,
+        908
+      ],
+      "label_pixels": null,
+      "no_page_overflow": true
+    }
+  ],
+  "accessibility": [
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    }
+  ],
+  "console_errors": [],
+  "browser": "159.0.8154.113",
+  "scope": "Begin and V01 only. Desktop viewport, interaction, saved-value agreement, keyboard and reduced-motion checks; mobile uses natural vertical flow.",
+  "scope_verification": {
+    "V02_V03_component_unchanged": true,
+    "shared_chart_and_existing_style_files_unchanged": true,
+    "data_manifest_sha256": "6958f47a5374cad18a5832b4e6b5a7a65867e3245530208b2d2d96ca86f8730b"
+  },
+  "regression": {
+    "layout_cases": 81,
+    "interaction_checks": 40,
+    "accessibility_scans": 18,
+    "automated_violations": 0,
+    "frontend_unit_tests": 11,
+    "existing_python_tests": 13
+  },
+  "publication_status": "Unpublished; local review only."
+}

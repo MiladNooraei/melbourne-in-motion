@@ -127,48 +127,131 @@ export default function Commercial() {
     max(stockRows, (r) =>
       Math.max(num(r, "indoor_value"), num(r, "outdoor_value")),
     ) || 1;
+  const sharedControls = (
+    <>
+      <div className="chapter-controls controls">
+        <Select
+          label="Census year (composition)"
+          value={year}
+          onChange={(v) => setYear(+v)}
+          options={[2021, 2022, 2023, 2024, 2025]}
+        />
+        <Select
+          label="CLUE small area"
+          disabled={detail === "code"}
+          value={area}
+          onChange={setArea}
+          options={["All CLUE areas", ...areas]}
+        />
+        <Select
+          label="Vacant Space records"
+          value={vacant}
+          onChange={setVacant}
+          options={["include", "exclude"]}
+        />
+        <Select
+          label="Industry detail"
+          value={detail}
+          onChange={(v) => {
+            setDetail(v);
+            if (v === "code") setArea("All CLUE areas");
+          }}
+          options={["broad", "code"]}
+        />
+      </div>
+    </>
+  );
   return (
     <>
       <Figure
-        id="V12"
+        id="V10"
         title="Context, not a commercial crystal ball"
         takeaway="The observed associations are modest. Broad spatial uncertainty and a failed held-out prediction limit what they can tell us."
         data={scatter}
         caption={`2025 only · 26 monitored catchments · radius ${radius}m · unique nearest qualifying sensor allocation, ties lowest ID · x: ${variable.replaceAll("_", " ")}; y: movements/hour · bubble area: recorded seats. ${scale === "raw" ? "Raw" : "log1p transformed"} axes.`}
         meta={data}
+
+        controls={
+          <>
+            <div className="controls">
+              <Select
+                label="Catchment radius / m"
+                value={radius}
+                onChange={(v) => setRadius(+v)}
+                options={[150, 250, 400]}
+              />
+              <Select
+                label="Inventory measure"
+                value={variable}
+                onChange={setVariable}
+                options={[
+                  "occupied_density",
+                  "seats_density",
+                  "retail_share",
+                  "food_share",
+                  "vacancy_share",
+                ]}
+              />
+              <Select
+                label="Spatial block / m"
+                value={block}
+                onChange={(v) => setBlock(+v)}
+                options={[500, 1000]}
+              />
+              <Select
+                label="Axis scale"
+                value={scale}
+                onChange={setScale}
+                options={["raw", "log1p"]}
+              />
+            </div>
+          </>
+        }
+        readout={
+          <>
+            <p className="readout" aria-live="polite">
+              {active.location} · {fmt(active[variable], 3)}{" "}
+              {variable.endsWith("density") ? "per km²" : "fraction"} ·{" "}
+              {fmt(active.movements_per_hour)} movements/hour ·{" "}
+              {fmt(active.seats, 0)} seats.
+            </p>
+            {association ? (
+              <p className="notice">
+                Spearman ρ = {fmt(association.spearman_rho, 3)} · n ={" "}
+                {association.n} · {association.spatial_blocks} spatial blocks ·{" "}
+                {association.ci_low === null
+                  ? "95% interval withheld: fewer than six spatial blocks."
+                  : `conditional spatial 95% interval [${fmt(association.ci_low, 3)}, ${fmt(association.ci_high, 3)}]`}
+              </p>
+            ) : (
+              <p className="notice">
+                No association or interval was computed for this predictor.
+                Points remain descriptive.
+              </p>
+            )}
+          </>
+        }
+        context={
+          <>
+            <details>
+              <summary>Why this cannot recommend a business location</summary>
+              <p>
+                Densities use a 10m integration grid of non-overlapping capped
+                nearest-sensor areas, without a municipal boundary clip.
+                Building centroids, provisional sensor coordinates and spatial
+                confounding limit inference. Vacant Space share is not a retail
+                vacancy rate.
+              </p>
+              <p>
+                The spatially held-out log-rate regression scored R² = −0.482
+                (n=25, five groups). Its poor generalization offers no supported
+                prediction tool. More recorded seats do not demonstrate higher
+                revenue or profitability.
+              </p>
+            </details>
+          </>
+        }
       >
-        <div className="controls">
-          <Select
-            label="Catchment radius / m"
-            value={radius}
-            onChange={(v) => setRadius(+v)}
-            options={[150, 250, 400]}
-          />
-          <Select
-            label="Inventory measure"
-            value={variable}
-            onChange={setVariable}
-            options={[
-              "occupied_density",
-              "seats_density",
-              "retail_share",
-              "food_share",
-              "vacancy_share",
-            ]}
-          />
-          <Select
-            label="Spatial block / m"
-            value={block}
-            onChange={(v) => setBlock(+v)}
-            options={[500, 1000]}
-          />
-          <Select
-            label="Axis scale"
-            value={scale}
-            onChange={setScale}
-            options={["raw", "log1p"]}
-          />
-        </div>
         <ChartFrame>
           <svg
             viewBox={`0 0 ${W} ${H}`}
@@ -216,74 +299,11 @@ export default function Commercial() {
               ))}
           </svg>
         </ChartFrame>
-        <p className="readout" aria-live="polite">
-          {active.location} · {fmt(active[variable], 3)}{" "}
-          {variable.endsWith("density") ? "per km²" : "fraction"} ·{" "}
-          {fmt(active.movements_per_hour)} movements/hour ·{" "}
-          {fmt(active.seats, 0)} seats.
-        </p>
-        {association ? (
-          <p className="notice">
-            Spearman ρ = {fmt(association.spearman_rho, 3)} · n ={" "}
-            {association.n} · {association.spatial_blocks} spatial blocks ·{" "}
-            {association.ci_low === null
-              ? "95% interval withheld: fewer than six spatial blocks."
-              : `conditional spatial 95% interval [${fmt(association.ci_low, 3)}, ${fmt(association.ci_high, 3)}]`}
-          </p>
-        ) : (
-          <p className="notice">
-            No association or interval was computed for this predictor. Points
-            remain descriptive.
-          </p>
-        )}
-        <details>
-          <summary>Why this cannot recommend a business location</summary>
-          <p>
-            Densities use a 10m integration grid of non-overlapping capped
-            nearest-sensor areas, without a municipal boundary clip. Building
-            centroids, provisional sensor coordinates and spatial confounding
-            limit inference. Vacant Space share is not a retail vacancy rate.
-          </p>
-          <p>
-            The spatially held-out log-rate regression scored R² = −0.482 (n=25,
-            five groups). Its poor generalization offers no supported prediction
-            tool. More recorded seats do not demonstrate higher revenue or
-            profitability.
-          </p>
-        </details>
       </Figure>
-      <div className="chapter-controls controls">
-        <Select
-          label="Census year (composition)"
-          value={year}
-          onChange={(v) => setYear(+v)}
-          options={[2021, 2022, 2023, 2024, 2025]}
-        />
-        <Select
-          label="CLUE small area"
-          disabled={detail === "code"}
-          value={area}
-          onChange={setArea}
-          options={["All CLUE areas", ...areas]}
-        />
-        <Select
-          label="Vacant Space records"
-          value={vacant}
-          onChange={setVacant}
-          options={["include", "exclude"]}
-        />
-        <Select
-          label="Industry detail"
-          value={detail}
-          onChange={(v) => {
-            setDetail(v);
-            if (v === "code") setArea("All CLUE areas");
-          }}
-          options={["broad", "code"]}
-        />
-      </div>
+
       <Figure
-        id="V13"
+        id="V11"
+        controls={sharedControls}
         title="The recorded commercial mix"
         data={composition}
         caption={`${year} · ${detail === "code" ? "Citywide individual source codes; small-area control disabled" : area + " · source-derived broad groups"} · establishment records · Vacant Space ${vacant === "include" ? "included (not an occupied industry)" : "excluded"}.`}
@@ -336,19 +356,39 @@ export default function Commercial() {
         )}
       </Figure>
       <Figure
-        id="V14"
+        id="V12"
         title="Indoor capacity rose. Outdoor capacity fell."
         takeaway="Citywide recorded seating increased 2.08% from 2021 to 2025: indoor +3.51%, outdoor −4.61%."
         data={stockRows}
         caption={`${area} · annual CLUE hospitality seating stocks, 2021–2025 · ${stockUnit === "count" ? "recorded seats" : "% of that year’s total seats"}. Stocks are never summed across years.`}
         meta={data}
+
+        controls={
+          <>
+            <Select
+              label="CLUE small area"
+              value={area}
+              onChange={setArea}
+              options={["All CLUE areas", ...areas]}
+            />
+            <Select
+              label="Capacity unit"
+              value={stockUnit}
+              onChange={setStockUnit}
+              options={["count", "share"]}
+            />
+          </>
+        }
+        context={
+          <>
+            <p>
+              Annual recorded capacities describe inventory. They do not measure
+              seats occupied, customers, business births or financial
+              performance.
+            </p>
+          </>
+        }
       >
-        <Select
-          label="Capacity unit"
-          value={stockUnit}
-          onChange={setStockUnit}
-          options={["count", "share"]}
-        />
         <div className="legend">
           <span style={{ color: COLORS[0] }}>■ Indoor</span>
           <span style={{ color: COLORS[2] }}>■ Outdoor</span>
@@ -386,10 +426,6 @@ export default function Commercial() {
             ))}
           </svg>
         </ChartFrame>
-        <p>
-          Annual recorded capacities describe inventory. They do not measure
-          seats occupied, customers, business births or financial performance.
-        </p>
       </Figure>
     </>
   );

@@ -1,0 +1,390 @@
+{
+  "results": [
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "2D",
+      "top": 76.34375,
+      "bottom": 711.34375,
+      "rail": [
+        548,
+        548
+      ],
+      "plot": [
+        418,
+        418
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "Busiest hour",
+      "top": 76.34375,
+      "bottom": 711.34375,
+      "rail": [
+        548,
+        548
+      ],
+      "plot": [
+        418,
+        418
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "Quietest hour",
+      "top": 76.34375,
+      "bottom": 711.34375,
+      "rail": [
+        548,
+        548
+      ],
+      "plot": [
+        418,
+        418
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "Morning rush",
+      "top": 76.34375,
+      "bottom": 711.34375,
+      "rail": [
+        548,
+        548
+      ],
+      "plot": [
+        418,
+        418
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "Weekend evenings",
+      "top": 76.34375,
+      "bottom": 711.34375,
+      "rail": [
+        548,
+        548
+      ],
+      "plot": [
+        418,
+        418
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "state": "3D",
+      "top": 76.34375,
+      "bottom": 711.34375,
+      "rail": [
+        548,
+        548
+      ],
+      "plot": [
+        418,
+        418
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "2D",
+      "top": 75.671875,
+      "bottom": 890.671875,
+      "rail": [
+        728,
+        728
+      ],
+      "plot": [
+        598,
+        598
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "Busiest hour",
+      "top": 75.671875,
+      "bottom": 890.671875,
+      "rail": [
+        728,
+        728
+      ],
+      "plot": [
+        598,
+        598
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "Quietest hour",
+      "top": 75.671875,
+      "bottom": 890.671875,
+      "rail": [
+        728,
+        728
+      ],
+      "plot": [
+        598,
+        598
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "Morning rush",
+      "top": 75.671875,
+      "bottom": 890.671875,
+      "rail": [
+        728,
+        728
+      ],
+      "plot": [
+        598,
+        598
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "Weekend evenings",
+      "top": 75.671875,
+      "bottom": 890.671875,
+      "rail": [
+        728,
+        728
+      ],
+      "plot": [
+        598,
+        598
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "3D",
+      "top": 75.671875,
+      "bottom": 890.671875,
+      "rail": [
+        728,
+        728
+      ],
+      "plot": [
+        598,
+        598
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "2D",
+      "top": 76.15625,
+      "bottom": 1071.15625,
+      "rail": [
+        908,
+        908
+      ],
+      "plot": [
+        778,
+        778
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "Busiest hour",
+      "top": 76.15625,
+      "bottom": 1071.15625,
+      "rail": [
+        908,
+        908
+      ],
+      "plot": [
+        778,
+        778
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "Quietest hour",
+      "top": 76.15625,
+      "bottom": 1071.15625,
+      "rail": [
+        908,
+        908
+      ],
+      "plot": [
+        778,
+        778
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "Morning rush",
+      "top": 76.15625,
+      "bottom": 1071.15625,
+      "rail": [
+        908,
+        908
+      ],
+      "plot": [
+        778,
+        778
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "Weekend evenings",
+      "top": 76.15625,
+      "bottom": 1071.15625,
+      "rail": [
+        908,
+        908
+      ],
+      "plot": [
+        778,
+        778
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "3D",
+      "top": 76.15625,
+      "bottom": 1071.15625,
+      "rail": [
+        908,
+        908
+      ],
+      "plot": [
+        778,
+        778
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "2D",
+      "top": 80.0625,
+      "bottom": 1328.015625,
+      "rail": [
+        553,
+        553
+      ],
+      "plot": [
+        365,
+        365
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "Busiest hour",
+      "top": 80.0625,
+      "bottom": 1389.015625,
+      "rail": [
+        614,
+        614
+      ],
+      "plot": [
+        365,
+        365
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "Quietest hour",
+      "top": 80.0625,
+      "bottom": 1389.015625,
+      "rail": [
+        614,
+        614
+      ],
+      "plot": [
+        365,
+        365
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "Morning rush",
+      "top": 80.0625,
+      "bottom": 1389.015625,
+      "rail": [
+        614,
+        614
+      ],
+      "plot": [
+        365,
+        365
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "Weekend evenings",
+      "top": 80.0625,
+      "bottom": 1389.015625,
+      "rail": [
+        614,
+        614
+      ],
+      "plot": [
+        365,
+        365
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "3D",
+      "top": 81.0625,
+      "bottom": 1455.015625,
+      "rail": [
+        614,
+        614
+      ],
+      "plot": [
+        430,
+        430
+      ],
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "webglFallback": true
+}

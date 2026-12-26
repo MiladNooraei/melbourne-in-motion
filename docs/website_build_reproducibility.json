@@ -1,8 +1,8 @@
 {
   "status": "passed",
   "consecutive_builds": 2,
-  "files": 33,
-  "tree_sha256": "31687b754f56a3f4a7b589bd4e436281b09988399bc8f05a6b723b93dc3b105a",
+  "files": 36,
+  "tree_sha256": "52834c330b529905c2b205e84a5544aa475ac970bdf6daa74c11791634a0469e",
   "node": "v24.14.0",
   "scope": "All static dist files, including hashed application chunks, original frontend data and software notices; same locked environment."
 }

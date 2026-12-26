@@ -6,3 +6,6 @@ scikit-learn==1.10.0
 matplotlib==3.11.2
 nbformat==5.11.1
 jsonschema==4.26.0
+
+# Local static basemap preparation only
+shapely==2.1.2

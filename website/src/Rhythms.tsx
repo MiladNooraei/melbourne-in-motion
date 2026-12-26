@@ -72,7 +72,7 @@ export default function Rhythms() {
         frequency === "fraction" ? r.fraction : num(r, "days"),
       ),
     ) || 1;
-  return (
+  const sharedControls = (
     <>
       <div className="chapter-controls">
         <Select
@@ -105,14 +105,19 @@ export default function Rhythms() {
           />
         </div>
       </div>
+    </>
+  );
+  return (
+    <>
       <Figure
-        id="V08"
+        id="V06"
+        controls={sharedControls}
         title="One average, many local rhythms"
         data={selectedRows}
         caption={
           mode === "history"
             ? "Primary ten-location cohort · calendar-standardized annual local indices, 2021 = 100 · Jan 1–Dec 23; partial 2026."
-            : `2025 complete ordinary days · selected locations · ${day} · ${measure === "shape" ? "normalized 24-hour profile (%)" : "mean movements/hour"}. Historical effects are in V07.`
+            : `2025 complete ordinary days · selected locations · ${day} · ${measure === "shape" ? "normalized 24-hour profile (%)" : "mean movements/hour"}. Historical effects are in V05.`
         }
         meta={mode === "history" ? h.data : a.data}
       >
@@ -143,18 +148,39 @@ export default function Rhythms() {
         )}
       </Figure>
       <Figure
-        id="V09"
+        id="V07"
         title="A typical day is a range, not a promise"
         data={frequencies}
         caption={`2025 ${day} complete days · daily mean hourly rate / location annual mean · ${frequency === "fraction" ? "fraction of eligible observed days" : "observed days per bin"} · 40 fixed bins, no fitted density.`}
         meta={dist.data}
+
+        controls={
+          <>
+            <MultiLocations ids={allowed} selected={active} set={setSelected} />
+            <Select
+              label="Clock day"
+              value={day}
+              onChange={setDay}
+              options={["weekday", "weekend"]}
+            />
+            <Select
+              label="Frequency unit"
+              value={frequency}
+              onChange={setFrequency}
+              options={["fraction", "count"]}
+            />
+          </>
+        }
+        context={
+          <>
+            <p>
+              Zero-height bins mean no observed day in that interval. They do
+              not represent unobserved days or a forecast. Empty periods were
+              excluded rather than filled.
+            </p>
+          </>
+        }
       >
-        <Select
-          label="Frequency unit"
-          value={frequency}
-          onChange={setFrequency}
-          options={["fraction", "count"]}
-        />
         <ChartFrame>
           <svg
             viewBox={`0 0 760 ${active.length * 125 + 55}`}
@@ -217,11 +243,6 @@ export default function Rhythms() {
             ))}
           </svg>
         </ChartFrame>
-        <p>
-          Zero-height bins mean no observed day in that interval. They do not
-          represent unobserved days or a forecast. Empty periods were excluded
-          rather than filled.
-        </p>
       </Figure>
     </>
   );

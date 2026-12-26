@@ -45,3 +45,19 @@ website/dist/
 website/test-results/
 website/playwright-report/
 !analysis/tables/*.csv
+
+# Additional local credentials, caches and build/test outputs
+.netrc
+.npmrc
+.pypirc
+.envrc
+*.p12
+*.pfx
+env/
+ENV/
+.cache/
+coverage/
+.coverage
+htmlcov/
+build/
+dist/

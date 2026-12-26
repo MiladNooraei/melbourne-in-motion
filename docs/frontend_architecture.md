@@ -108,3 +108,21 @@ The exporter reads existing validated evidence and approved cleaned aggregates. 
 ### Validated Phase 4 snapshot
 
 The final export has **19 content-hashed data assets plus the manifest**: initial prescribed data **20,060 bytes**, total **2,119,220 bytes**, both uncompressed. The largest year-detail file is **439,018 bytes**. All **90** data/design-contract checks and **13** automated tests pass. Two consecutive exports produced identical filenames, asset hashes and manifest hash in the pinned local environment. Raw, processed and analytical evidence inputs remain unchanged. These results validate the handoff data and specifications; they do not substitute for a future browser performance or accessibility audit.
+
+## Merged weekly presentation
+
+`Weekly.tsx` owns the V02 location, held cell, hover preview and shortcut state. The 2D `WeeklyHeatmap` and lazy Plotly stepped mesh consume the same data, color domain and callbacks. `WeeklyDetails` supplies exactly two collapsed sections. `weekly-data.ts` contains tested shortcut windows, color stops and baseline calculations. The weekly options on `Plot3D` are opt-in; the geographical explorer now has a separate optional `Places3D` renderer, leaving the approved V02 renderer unchanged. Only one WebGL scene is mounted through the existing shared Three provider.
+
+There are 14 current standalone visualization IDs; see the frontend data dictionary for the original-to-current mapping. No asset regeneration, API or database is involved. Mobile uses a horizontally scrollable heatmap to preserve legible hourly labels; the whole page remains naturally vertically scrollable.
+
+## Places — single geographical explorer
+
+`CityOpening` lazily obtains the existing profile asset for the fixed chapter finding. `City` owns shared day type, hour, selected location, preview and playback across all three V03 views. `PlacesMap` renders clipped official vectors locally in SVG, with pan, zoom, keyboard selection and an overlap picker. `PlacesRankings` renders deterministic, fixed-scale animated bars. `Places3D` lazy-loads the already approved Plotly engine and uses the same point references and rates, with real contextual vector/mesh layers underneath. It keeps the camera when hourly values change and returns to 2D when WebGL fails. No map engine, tile endpoint, API key, server or new frontend dependency was added.
+
+The compact opening and figure share a measured viewport budget on desktops at least 800 px high. On 720 px-high laptops the opening is above a complete standalone chart viewport; this preserves legible controls and geography. All three chart modes fit as standalone desktop frames. Mobile uses natural vertical flow, including a single-column all-26 ranking view. A static local geography asset of 468,568 bytes is optional to the initial story. Its source/preprocessing contract is documented separately.
+
+### Chapter 03 presentation components
+
+`HistoryOpening` loads the unchanged history asset near the chapter to derive the fixed matched-change opening. `History` owns the existing shared cohort and comparison state plus year selection, ordering and full-comparison selection highlighting. `history-data` selects saved evidence without refitting or recomputing statistical estimates. `HistoryCharts` draws responsive D3/SVG line and forest views; no chart engine, 3D effect or external dependency is added. `HistoryFrame` budgets controls, chart and collapsed sections within the desktop viewport. `HistoryDetails` consolidates the two supporting sections, three-column guide, membership and exact selection/complete-evidence downloads. All styling is scoped to `#plateau`; shared UI/chart implementations and other chapters remain unchanged. Advanced controls and expanded supporting sections may extend the page normally.
+
+Chapter 03 final polish adds only `history-story`, a presentation helper that compares saved annual steps for the narrative headline and describes saved effect direction/zero-crossing in plain language. It does not change any statistical calculation, threshold or source row. The complete 10/14-location forest remains mounted during selection.

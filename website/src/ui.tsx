@@ -2,6 +2,7 @@ import {
   createContext,
   useContext,
   useEffect,
+  useLayoutEffect,
   useRef,
   useState,
   type ReactNode,
@@ -194,6 +195,10 @@ export function Figure({
   children,
   data,
   meta,
+  controls,
+  readout,
+  context,
+  tools: customTools,
 }: {
   id: string;
   title: string;
@@ -202,36 +207,86 @@ export function Figure({
   children: ReactNode;
   data: Row[];
   meta?: EvidenceAsset;
+  controls?: ReactNode;
+  readout?: ReactNode;
+  context?: ReactNode;
+  tools?: ReactNode;
 }) {
+  const figure = useRef<HTMLElement>(null);
+  const captionElement = useRef<HTMLElement>(null);
+  const tools = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const update = () => {
+      const captionHeight =
+        captionElement.current?.getBoundingClientRect().height ?? 0;
+      const summaries = Array.from(
+        tools.current?.querySelectorAll(":scope > details > summary") ?? [],
+      );
+      const summaryHeight = Math.max(
+        32,
+        ...summaries.map((el) => el.getBoundingClientRect().height),
+      );
+      figure.current?.style.setProperty(
+        "--figure-footer",
+        `${captionHeight + summaryHeight + 24}px`,
+      );
+    };
+    const observer = new ResizeObserver(update);
+    if (captionElement.current) observer.observe(captionElement.current);
+    tools.current
+      ?.querySelectorAll(":scope > details > summary")
+      .forEach((el) => observer.observe(el));
+    update();
+    return () => observer.disconnect();
+  }, []);
   return (
-    <figure id={id} className="figure" aria-labelledby={`${id}-title`}>
-      <div className="figure-heading">
-        <span className="eyebrow">{id} / EXPLORE THE EVIDENCE</span>
-        <h3 id={`${id}-title`}>{title}</h3>
-        {takeaway && <p>{takeaway}</p>}
+    <figure
+      ref={figure}
+      id={id}
+      className="figure"
+      aria-labelledby={`${id}-title`}
+    >
+      <div className="figure-stage">
+        <aside className="figure-rail">
+          <div className="figure-heading">
+            <span className="eyebrow">{id} / EXPLORE THE EVIDENCE</span>
+            <h3 id={`${id}-title`}>{title}</h3>
+            {takeaway && <p>{takeaway}</p>}
+          </div>
+          {controls && <div className="figure-controls">{controls}</div>}
+          {readout && <div className="figure-readout">{readout}</div>}
+        </aside>
+        <div className="figure-visual">{children}</div>
       </div>
-      {children}
-      <figcaption>{caption}</figcaption>
-      <Table data={data} caption={caption} />
-      {meta && (
-        <details className="method-note">
-          <summary>Definitions & limitations</summary>
-          <p>{meta.meta.aggregation}</p>
-          <p>
-            Period: {JSON.stringify(meta.meta.period)} · Time zone:
-            Australia/Melbourne
-          </p>
-          <ul>
-            {meta.meta.limitations.map((l) => (
-              <li key={l}>{l}</li>
-            ))}
-          </ul>
-          <p>
-            Source: City of Melbourne; accessed 26 December 2026. Modified and
-            aggregated; CC BY per source portal.
-          </p>
-        </details>
-      )}
+      <figcaption ref={captionElement}>{caption}</figcaption>
+      <div ref={tools} className="figure-tools">
+        {customTools ?? <Table data={data} caption={caption} />}
+        {context && (
+          <details className="chart-context">
+            <summary>Chart context</summary>
+            {context}
+          </details>
+        )}
+        {meta && (
+          <details className="method-note">
+            <summary>Definitions & limitations</summary>
+            <p>{meta.meta.aggregation}</p>
+            <p>
+              Period: {JSON.stringify(meta.meta.period)} · Time zone:
+              Australia/Melbourne
+            </p>
+            <ul>
+              {meta.meta.limitations.map((l) => (
+                <li key={l}>{l}</li>
+              ))}
+            </ul>
+            <p>
+              Source: City of Melbourne; accessed 26 December 2026. Modified and
+              aggregated; CC BY per source portal.
+            </p>
+          </details>
+        )}
+      </div>
     </figure>
   );
 }

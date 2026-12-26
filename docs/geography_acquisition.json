@@ -1,0 +1,934 @@
+{
+  "acquired": "2026-12-26T18:19:13.917588+11:00",
+  "bbox": [
+    144.922,
+    -37.828,
+    145.002,
+    -37.8
+  ],
+  "source_counts": {
+    "roads": {
+      "downloaded": 6134,
+      "intersecting": 6134
+    },
+    "stations": {
+      "downloaded": 15,
+      "intersecting": 15
+    },
+    "water": {
+      "downloaded": 7,
+      "intersecting": 7
+    },
+    "waterlines": {
+      "downloaded": 17,
+      "intersecting": 17
+    },
+    "parks": {
+      "downloaded": 153,
+      "intersecting": 153
+    },
+    "landmarks": {
+      "downloaded": 499,
+      "intersecting": 499
+    }
+  },
+  "requests": [
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/Vicmap_Transport-license.json",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/9642c88db1284027b41a91b0abd72dfe?f=json",
+      "bytes": 6671,
+      "sha256": "6f441caac69c91d034e3a00b767fd8f822cc284e43c2b5b42d983d213aeb0830"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/Vicmap_Hydro-license.json",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/1e37a8817bc7497da0fbe6abdf5fade5?f=json",
+      "bytes": 8710,
+      "sha256": "b49d522e2d16941d5727738111592828040c238bf261fc26c141c391bc22bf43"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/Vicmap_Features_of_Interest-license.json",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/57b2690423b14af89ae67c6c47606e9f?f=json",
+      "bytes": 6902,
+      "sha256": "7cf5c28198134b858128764c26f4df86b4b91e2115e33b507023198675c74f62"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/roads-metadata.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Transport/FeatureServer/1?f=json",
+      "bytes": 40114,
+      "sha256": "0dc3d399d124be851b87d71e838bd5f8c6b5b9d062a3d057ce92f9423a7074e3"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/roads-count.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Transport/FeatureServer/1/query?where=1%3D1&geometry=%7B%22xmin%22%3A144.922%2C%22ymin%22%3A-37.828%2C%22xmax%22%3A145.002%2C%22ymax%22%3A-37.8%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&f=json&returnCountOnly=true",
+      "bytes": 14,
+      "sha256": "4e0da576bfd88df55931b798eb50d3c64c5d0e39d3bfd6cae2da28fda17330a7"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/roads-00000.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Transport/FeatureServer/1/query?where=1%3D1&geometry=%7B%22xmin%22%3A144.922%2C%22ymin%22%3A-37.828%2C%22xmax%22%3A145.002%2C%22ymax%22%3A-37.8%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&f=geojson&outFields=OBJECTID%2Cufi%2Cfeature_type_code%2Cezi_road_name_label%2Cclass_code&returnGeometry=true&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=1000",
+      "bytes": 301323,
+      "sha256": "0c1444439b37233c782bc08e2082b98062b122e1147d5f540730241a6066c78f"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/roads-01000.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Transport/FeatureServer/1/query?where=1%3D1&geometry=%7B%22xmin%22%3A144.922%2C%22ymin%22%3A-37.828%2C%22xmax%22%3A145.002%2C%22ymax%22%3A-37.8%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&f=geojson&outFields=OBJECTID%2Cufi%2Cfeature_type_code%2Cezi_road_name_label%2Cclass_code&returnGeometry=true&orderByFields=OBJECTID&resultOffset=1000&resultRecordCount=1000",
+      "bytes": 332112,
+      "sha256": "ca597788fe5bd5a8cd86c889e58e9cfe61d462f632e08310c4ed4e725df2ca83"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/roads-02000.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Transport/FeatureServer/1/query?where=1%3D1&geometry=%7B%22xmin%22%3A144.922%2C%22ymin%22%3A-37.828%2C%22xmax%22%3A145.002%2C%22ymax%22%3A-37.8%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&f=geojson&outFields=OBJECTID%2Cufi%2Cfeature_type_code%2Cezi_road_name_label%2Cclass_code&returnGeometry=true&orderByFields=OBJECTID&resultOffset=2000&resultRecordCount=1000",
+      "bytes": 305207,
+      "sha256": "e98b409068c34e456819ba5f971eccced0e131ee1a3f96553f2875dd09033604"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/roads-03000.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Transport/FeatureServer/1/query?where=1%3D1&geometry=%7B%22xmin%22%3A144.922%2C%22ymin%22%3A-37.828%2C%22xmax%22%3A145.002%2C%22ymax%22%3A-37.8%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&f=geojson&outFields=OBJECTID%2Cufi%2Cfeature_type_code%2Cezi_road_name_label%2Cclass_code&returnGeometry=true&orderByFields=OBJECTID&resultOffset=3000&resultRecordCount=1000",
+      "bytes": 317765,
+      "sha256": "bc62120d303606baaf145cb83decd1512ea0abfdff18a07b3e2ca7b74e171633"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/roads-04000.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Transport/FeatureServer/1/query?where=1%3D1&geometry=%7B%22xmin%22%3A144.922%2C%22ymin%22%3A-37.828%2C%22xmax%22%3A145.002%2C%22ymax%22%3A-37.8%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&f=geojson&outFields=OBJECTID%2Cufi%2Cfeature_type_code%2Cezi_road_name_label%2Cclass_code&returnGeometry=true&orderByFields=OBJECTID&resultOffset=4000&resultRecordCount=1000",
+      "bytes": 327665,
+      "sha256": "dd878f881b0786ea95421f64e4d44d397817c43c4e4cc9d3c50058e239e0ddf8"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/roads-05000.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Transport/FeatureServer/1/query?where=1%3D1&geometry=%7B%22xmin%22%3A144.922%2C%22ymin%22%3A-37.828%2C%22xmax%22%3A145.002%2C%22ymax%22%3A-37.8%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&f=geojson&outFields=OBJECTID%2Cufi%2Cfeature_type_code%2Cezi_road_name_label%2Cclass_code&returnGeometry=true&orderByFields=OBJECTID&resultOffset=5000&resultRecordCount=1000",
+      "bytes": 333344,
+      "sha256": "a566e4ff86a9d0983fc14a809b113bea590d9e7dfd0653f4614b339ca768ed70"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/roads-06000.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Transport/FeatureServer/1/query?where=1%3D1&geometry=%7B%22xmin%22%3A144.922%2C%22ymin%22%3A-37.828%2C%22xmax%22%3A145.002%2C%22ymax%22%3A-37.8%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&f=geojson&outFields=OBJECTID%2Cufi%2Cfeature_type_code%2Cezi_road_name_label%2Cclass_code&returnGeometry=true&orderByFields=OBJECTID&resultOffset=6000&resultRecordCount=1000",
+      "bytes": 46176,
+      "sha256": "768e6cd814f08691538253a062024e8bf1be90ed882b6d96ce43146905596bbd"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/stations-metadata.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Transport/FeatureServer/2?f=json",
+      "bytes": 13342,
+      "sha256": "a4250856f78f77680cf5976a5c1c660f8f66787cb4bdb77a671085e9b9ceb574"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/stations-rail-v2-count.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Transport/FeatureServer/2/query?where=feature_type_code+%3D+%27rail_station%27&geometry=%7B%22xmin%22%3A144.922%2C%22ymin%22%3A-37.828%2C%22xmax%22%3A145.002%2C%22ymax%22%3A-37.8%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&f=json&returnCountOnly=true",
+      "bytes": 12,
+      "sha256": "6ee8a36b3a4c997cf095a065def85314b843303c136e2a9b281fe6e130575905"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/stations-rail-v2-00000.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Transport/FeatureServer/2/query?where=feature_type_code+%3D+%27rail_station%27&geometry=%7B%22xmin%22%3A144.922%2C%22ymin%22%3A-37.828%2C%22xmax%22%3A145.002%2C%22ymax%22%3A-37.8%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&f=geojson&outFields=OBJECTID%2Cufi%2Cfeature_type_code%2Cname&returnGeometry=true&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=1000",
+      "bytes": 3238,
+      "sha256": "477212362f61c3c8847715c4d9824e9fcbadf73b73dea2bb7812f53d253cd880"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/water-metadata.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Hydro/FeatureServer/1?f=json",
+      "bytes": 11838,
+      "sha256": "27f209bc18c5aa471ba7b6d03be63fcaa851216a4973e401966ff97ff9fe63f0"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/water-count.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Hydro/FeatureServer/1/query?where=1%3D1&geometry=%7B%22xmin%22%3A144.922%2C%22ymin%22%3A-37.828%2C%22xmax%22%3A145.002%2C%22ymax%22%3A-37.8%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&f=json&returnCountOnly=true",
+      "bytes": 11,
+      "sha256": "b0beaf5a3dbe82ae841ac88bdc3b1174d7e4dec57454b6539e556e58eaadc600"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/water-00000.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Hydro/FeatureServer/1/query?where=1%3D1&geometry=%7B%22xmin%22%3A144.922%2C%22ymin%22%3A-37.828%2C%22xmax%22%3A145.002%2C%22ymax%22%3A-37.8%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&f=geojson&outFields=OBJECTID%2Cufi%2Cfeature_type_code%2Cname&returnGeometry=true&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=1000",
+      "bytes": 1407251,
+      "sha256": "b87f5e9b649f55986f36c0b6fdfa4dccb8db73f0507c1fa1149efdfa72b573e5"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/waterlines-metadata.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Hydro/FeatureServer/4?f=json",
+      "bytes": 11577,
+      "sha256": "bfbaadb631ca1c27060ecaec4f5824a911493e08e3511bf2bce14e835f82a66b"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/waterlines-count.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Hydro/FeatureServer/4/query?where=1%3D1&geometry=%7B%22xmin%22%3A144.922%2C%22ymin%22%3A-37.828%2C%22xmax%22%3A145.002%2C%22ymax%22%3A-37.8%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&f=json&returnCountOnly=true",
+      "bytes": 12,
+      "sha256": "99bdb4d58607c55e945abefcf209c438ac86954b026f8c933df7d412ac1ca91c"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/waterlines-00000.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Hydro/FeatureServer/4/query?where=1%3D1&geometry=%7B%22xmin%22%3A144.922%2C%22ymin%22%3A-37.828%2C%22xmax%22%3A145.002%2C%22ymax%22%3A-37.8%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&f=geojson&outFields=OBJECTID%2Cufi%2Cfeature_type_code%2Cname&returnGeometry=true&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=1000",
+      "bytes": 59257,
+      "sha256": "c6fa961515e2813e7393aa9b951a887b1edb8cecd3a48e67c55cc665920c7bd4"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/parks-metadata.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Features_of_Interest/FeatureServer/3?f=json",
+      "bytes": 13175,
+      "sha256": "55a895fc73181ebce293a2022fb530b880249d345f4c37995f0177a640d19f8f"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/parks-count.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Features_of_Interest/FeatureServer/3/query?where=feature_type+%3D+%27reserve%27&geometry=%7B%22xmin%22%3A144.922%2C%22ymin%22%3A-37.828%2C%22xmax%22%3A145.002%2C%22ymax%22%3A-37.8%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&f=json&returnCountOnly=true",
+      "bytes": 13,
+      "sha256": "983f061cf1eca1c28d4381a8d1293211b3159ce9a389716cec37edf7d68a5cf3"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/parks-00000.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Features_of_Interest/FeatureServer/3/query?where=feature_type+%3D+%27reserve%27&geometry=%7B%22xmin%22%3A144.922%2C%22ymin%22%3A-37.828%2C%22xmax%22%3A145.002%2C%22ymax%22%3A-37.8%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&f=geojson&outFields=OBJECTID%2Cufi%2Cfeature_type%2Cfeature_subtype%2Cname%2Cname_label&returnGeometry=true&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=1000",
+      "bytes": 989490,
+      "sha256": "d7b71d64f14342ad6b8ed6a3e75eb6ca8c0f32ba070a3af65ae7acd34dc7df37"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/landmarks-metadata.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Features_of_Interest/FeatureServer/1?f=json",
+      "bytes": 12247,
+      "sha256": "967b1024c53ad78f8ff3f7301382fb70af2e52037976999a31dc58e84b86c083"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/landmarks-count.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Features_of_Interest/FeatureServer/1/query?where=name+IS+NOT+NULL&geometry=%7B%22xmin%22%3A144.922%2C%22ymin%22%3A-37.828%2C%22xmax%22%3A145.002%2C%22ymax%22%3A-37.8%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&f=json&returnCountOnly=true",
+      "bytes": 13,
+      "sha256": "18ebcc44a4220b73a269e0c94ba9b192067f2354230634f85d5b24a77ff77fb3"
+    },
+    {
+      "file": "data/raw/geography_vicmap/central_context_v2/landmarks-00000.json",
+      "url": "https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Features_of_Interest/FeatureServer/1/query?where=name+IS+NOT+NULL&geometry=%7B%22xmin%22%3A144.922%2C%22ymin%22%3A-37.828%2C%22xmax%22%3A145.002%2C%22ymax%22%3A-37.8%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&f=geojson&outFields=OBJECTID%2Cufi%2Cfeature_type%2Cfeature_subtype%2Cname%2Cname_label&returnGeometry=true&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=1000",
+      "bytes": 146346,
+      "sha256": "e2315371bc803b2c87d6d5e78c036fd751e80fdd2fad1fcffd197bfab1345bee"
+    }
+  ],
+  "asset_bytes": 468568,
+  "asset_sha256": "126c17a3aeafd7d583d3f9aba33b3b3d98851f5f7526b443abc169f1582d0956",
+  "road_groups": 1323,
+  "polygon_parts": 248,
+  "labels": [
+    {
+      "name": "University Square",
+      "kind": "park",
+      "point": [
+        30.5,
+        961.3
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 7744
+    },
+    {
+      "name": "Royal Botanic Gardens",
+      "kind": "park",
+      "point": [
+        1662.1,
+        -1857.9
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 7780
+    },
+    {
+      "name": "Docklands Park",
+      "kind": "park",
+      "point": [
+        -1142.5,
+        -1311.9
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 7785
+    },
+    {
+      "name": "Flagstaff Gardens",
+      "kind": "park",
+      "point": [
+        -487.4,
+        -59.8
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 7988
+    },
+    {
+      "name": "Kings Domain South",
+      "kind": "park",
+      "point": [
+        1085.1,
+        -1871.7
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 8032
+    },
+    {
+      "name": "Kings Domain",
+      "kind": "park",
+      "point": [
+        1311.1,
+        -1652.9
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 8098
+    },
+    {
+      "name": "Carlton Gardens South",
+      "kind": "park",
+      "point": [
+        987.1,
+        413.0
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 8236
+    },
+    {
+      "name": "Birrarung Marr",
+      "kind": "park",
+      "point": [
+        1331.0,
+        -1073.8
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 8243
+    },
+    {
+      "name": "Queen Victoria Gardens",
+      "kind": "park",
+      "point": [
+        1016.9,
+        -1339.4
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 8248
+    },
+    {
+      "name": "Treasury Gardens",
+      "kind": "park",
+      "point": [
+        1405.6,
+        -483.7
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 8316
+    },
+    {
+      "name": "Powlett Reserve",
+      "kind": "park",
+      "point": [
+        2404.5,
+        -157.8
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 8414
+    },
+    {
+      "name": "Alexandra Gardens",
+      "kind": "park",
+      "point": [
+        1106.9,
+        -1210.7
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 8505
+    },
+    {
+      "name": "Alexandra Park",
+      "kind": "park",
+      "point": [
+        1652.4,
+        -1739.4
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 8525
+    },
+    {
+      "name": "Carlton Gardens North",
+      "kind": "park",
+      "point": [
+        1052.9,
+        901.2
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 8559
+    },
+    {
+      "name": "Stapely Parade Reserve",
+      "kind": "park",
+      "point": [
+        1787.0,
+        -1748.2
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 8594
+    },
+    {
+      "name": "Fitzroy Gardens",
+      "kind": "park",
+      "point": [
+        1797.7,
+        -328.0
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 8604
+    },
+    {
+      "name": "Ron Barassi Senior Park",
+      "kind": "park",
+      "point": [
+        -2226.8,
+        -729.5
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 8659
+    },
+    {
+      "name": "Yarra Park",
+      "kind": "park",
+      "point": [
+        2396.9,
+        -1086.9
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 8665
+    },
+    {
+      "name": "Lincoln Square",
+      "kind": "park",
+      "point": [
+        254.2,
+        844.9
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 8719
+    },
+    {
+      "name": "Goschs Paddock",
+      "kind": "park",
+      "point": [
+        2354.5,
+        -1769.6
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 8839
+    },
+    {
+      "name": "Victoria Parade Reserve",
+      "kind": "park",
+      "point": [
+        2489.7,
+        42.0
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 9099
+    },
+    {
+      "name": "Enterprize Park",
+      "kind": "park",
+      "point": [
+        -129.3,
+        -1176.1
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 9380
+    },
+    {
+      "name": "Yarra Bend Park",
+      "kind": "park",
+      "point": [
+        3538.7,
+        474.7
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 16183
+    },
+    {
+      "name": "Railway Canal Reserve",
+      "kind": "park",
+      "point": [
+        -2180.1,
+        -213.4
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 21635
+    },
+    {
+      "name": "Citizens Park",
+      "kind": "park",
+      "point": [
+        3573.4,
+        -750.8
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 22497
+    },
+    {
+      "name": "Studley Park",
+      "kind": "park",
+      "point": [
+        3538.6,
+        474.7
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 30602
+    },
+    {
+      "name": "Parliament Reserve",
+      "kind": "park",
+      "point": [
+        1230.2,
+        -212.2
+      ],
+      "priority": 2,
+      "angle": 0,
+      "source_id": 33187
+    },
+    {
+      "name": "Swanston Street",
+      "kind": "street",
+      "point": [
+        282.3,
+        572.4
+      ],
+      "priority": 3,
+      "angle": -82.2,
+      "source_id": null
+    },
+    {
+      "name": "Elizabeth Street",
+      "kind": "street",
+      "point": [
+        -71.7,
+        447.3
+      ],
+      "priority": 3,
+      "angle": 62.9,
+      "source_id": null
+    },
+    {
+      "name": "Collins Street",
+      "kind": "street",
+      "point": [
+        357.4,
+        -690.1
+      ],
+      "priority": 3,
+      "angle": -20.2,
+      "source_id": null
+    },
+    {
+      "name": "Bourke Street",
+      "kind": "street",
+      "point": [
+        -158.0,
+        -628.0
+      ],
+      "priority": 3,
+      "angle": -20.1,
+      "source_id": null
+    },
+    {
+      "name": "La Trobe Street",
+      "kind": "street",
+      "point": [
+        43.3,
+        -62.1
+      ],
+      "priority": 3,
+      "angle": -20.3,
+      "source_id": null
+    },
+    {
+      "name": "Flinders Street",
+      "kind": "street",
+      "point": [
+        295.9,
+        -959.1
+      ],
+      "priority": 3,
+      "angle": -20.2,
+      "source_id": null
+    },
+    {
+      "name": "Spencer Street",
+      "kind": "street",
+      "point": [
+        -764.4,
+        -317.1
+      ],
+      "priority": 3,
+      "angle": 69.6,
+      "source_id": null
+    },
+    {
+      "name": "William Street",
+      "kind": "street",
+      "point": [
+        -201.6,
+        -504.7
+      ],
+      "priority": 3,
+      "angle": 70.5,
+      "source_id": null
+    },
+    {
+      "name": "Lonsdale Street",
+      "kind": "street",
+      "point": [
+        233.9,
+        -239.3
+      ],
+      "priority": 3,
+      "angle": -20.2,
+      "source_id": null
+    },
+    {
+      "name": "Russell Street",
+      "kind": "street",
+      "point": [
+        674.6,
+        -206.5
+      ],
+      "priority": 3,
+      "angle": 70.1,
+      "source_id": null
+    },
+    {
+      "name": "Exhibition Street",
+      "kind": "street",
+      "point": [
+        927.0,
+        -226.5
+      ],
+      "priority": 3,
+      "angle": 69.9,
+      "source_id": null
+    },
+    {
+      "name": "King Street",
+      "kind": "street",
+      "point": [
+        -547.3,
+        -235.4
+      ],
+      "priority": 3,
+      "angle": 69.7,
+      "source_id": null
+    },
+    {
+      "name": "Flagstaff Station",
+      "kind": "station",
+      "point": [
+        -381.3,
+        -218.5
+      ],
+      "priority": 0,
+      "angle": 0,
+      "source_id": 146
+    },
+    {
+      "name": "Jolimont Station",
+      "kind": "station",
+      "point": [
+        2117.3,
+        -724.6
+      ],
+      "priority": 0,
+      "angle": 0,
+      "source_id": 417
+    },
+    {
+      "name": "Melbourne Central Station",
+      "kind": "station",
+      "point": [
+        228.8,
+        8.5
+      ],
+      "priority": 0,
+      "angle": 0,
+      "source_id": 420
+    },
+    {
+      "name": "Collingwood Station",
+      "kind": "station",
+      "point": [
+        2965.0,
+        610.4
+      ],
+      "priority": 0,
+      "angle": 0,
+      "source_id": 469
+    },
+    {
+      "name": "Richmond Station",
+      "kind": "station",
+      "point": [
+        2601.2,
+        -1545.7
+      ],
+      "priority": 0,
+      "angle": 0,
+      "source_id": 882
+    },
+    {
+      "name": "West Richmond Station",
+      "kind": "station",
+      "point": [
+        2760.6,
+        -548.5
+      ],
+      "priority": 0,
+      "angle": 0,
+      "source_id": 1105
+    },
+    {
+      "name": "Flinders Street Station",
+      "kind": "station",
+      "point": [
+        612.6,
+        -922.4
+      ],
+      "priority": 0,
+      "angle": 0,
+      "source_id": 1126
+    },
+    {
+      "name": "East Richmond Station",
+      "kind": "station",
+      "point": [
+        3257.1,
+        -1822.6
+      ],
+      "priority": 0,
+      "angle": 0,
+      "source_id": 1516
+    },
+    {
+      "name": "State Library Station",
+      "kind": "station",
+      "point": [
+        301.1,
+        147.3
+      ],
+      "priority": 0,
+      "angle": 0,
+      "source_id": 2114
+    },
+    {
+      "name": "Southern Cross Station",
+      "kind": "station",
+      "point": [
+        -666.1,
+        -931.4
+      ],
+      "priority": 0,
+      "angle": 0,
+      "source_id": 2309
+    },
+    {
+      "name": "Town Hall Station",
+      "kind": "station",
+      "point": [
+        625.9,
+        -746.5
+      ],
+      "priority": 0,
+      "angle": 0,
+      "source_id": 2621
+    },
+    {
+      "name": "Arden Station",
+      "kind": "station",
+      "point": [
+        -1647.8,
+        973.2
+      ],
+      "priority": 0,
+      "angle": 0,
+      "source_id": 2665
+    },
+    {
+      "name": "North Richmond Station",
+      "kind": "station",
+      "point": [
+        2855.7,
+        -42.6
+      ],
+      "priority": 0,
+      "angle": 0,
+      "source_id": 2722
+    },
+    {
+      "name": "Parliament Station",
+      "kind": "station",
+      "point": [
+        1134.4,
+        -115.9
+      ],
+      "priority": 0,
+      "angle": 0,
+      "source_id": 2742
+    },
+    {
+      "name": "North Melbourne Station",
+      "kind": "station",
+      "point": [
+        -1623.8,
+        411.8
+      ],
+      "priority": 0,
+      "angle": 0,
+      "source_id": 3163
+    },
+    {
+      "name": "State Library Of Victoria",
+      "kind": "landmark",
+      "point": [
+        455.8,
+        24.3
+      ],
+      "priority": 1,
+      "angle": 0,
+      "source_id": 1527
+    },
+    {
+      "name": "Royal Exhibition Building",
+      "kind": "landmark",
+      "point": [
+        1015.5,
+        587.1
+      ],
+      "priority": 1,
+      "angle": 0,
+      "source_id": 30371
+    },
+    {
+      "name": "Collingwood Town Hall",
+      "kind": "landmark",
+      "point": [
+        2886.0,
+        671.9
+      ],
+      "priority": 1,
+      "angle": 0,
+      "source_id": 32404
+    },
+    {
+      "name": "Richmond Town Hall",
+      "kind": "landmark",
+      "point": [
+        3590.7,
+        -929.9
+      ],
+      "priority": 1,
+      "angle": 0,
+      "source_id": 34106
+    },
+    {
+      "name": "St Pauls Cathedral",
+      "kind": "landmark",
+      "point": [
+        673.7,
+        -761.6
+      ],
+      "priority": 1,
+      "angle": 0,
+      "source_id": 34680
+    },
+    {
+      "name": "Fitzroy Town Hall",
+      "kind": "landmark",
+      "point": [
+        1735.3,
+        876.4
+      ],
+      "priority": 1,
+      "angle": 0,
+      "source_id": 34807
+    },
+    {
+      "name": "Melbourne Museum",
+      "kind": "landmark",
+      "point": [
+        1032.9,
+        724.8
+      ],
+      "priority": 1,
+      "angle": 0,
+      "source_id": 39747
+    },
+    {
+      "name": "North Melbourne Town Hall",
+      "kind": "landmark",
+      "point": [
+        -879.9,
+        751.4
+      ],
+      "priority": 1,
+      "angle": 0,
+      "source_id": 43043
+    },
+    {
+      "name": "Melbourne Town Hall",
+      "kind": "landmark",
+      "point": [
+        613.4,
+        -551.2
+      ],
+      "priority": 1,
+      "angle": 0,
+      "source_id": 50590
+    },
+    {
+      "name": "Yarra River",
+      "kind": "water",
+      "point": [
+        -2796.8,
+        -1024.9
+      ],
+      "priority": 1,
+      "angle": 0,
+      "source_id": 1715873
+    },
+    {
+      "name": "Dynon Rd Tidal Canal",
+      "kind": "water",
+      "point": [
+        -2751.3,
+        746.9
+      ],
+      "priority": 1,
+      "angle": 0,
+      "source_id": 808479
+    },
+    {
+      "name": "Moonee Ponds Creek",
+      "kind": "water",
+      "point": [
+        -2275.3,
+        -352.1
+      ],
+      "priority": 1,
+      "angle": 0,
+      "source_id": 1768431
+    }
+  ],
+  "simplification_metres": 1.5,
+  "coordinate_rounding_metres": 0.1,
+  "raw_preserved": true
+}

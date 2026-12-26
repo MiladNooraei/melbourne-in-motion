@@ -1,0 +1,421 @@
+/* Chapter 03 only. Statistical values and shared chart components are unchanged. */
+#plateau {
+  scroll-margin-top: 76px;
+  padding-top: 8px;
+}
+#plateau > .history-opening {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.65fr);
+  gap: 10px 48px;
+  padding-top: 28px;
+}
+#plateau .history-opening .chapter-label {
+  margin-bottom: 10px;
+}
+#plateau .history-opening h2 {
+  font-size: clamp(30px, 2.5vw, 42px);
+  line-height: 1.08;
+  margin: 0 0 10px;
+  letter-spacing: -0.035em;
+}
+#plateau .history-opening > div > p {
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0;
+  max-width: 670px;
+}
+#plateau .history-opening-finding {
+  text-align: right;
+  align-self: center;
+}
+#plateau .history-opening-finding > span {
+  font-size: 10px;
+  color: var(--muted);
+}
+#plateau .history-opening-finding > strong {
+  display: block;
+  font:
+    400 38px/1.2 Georgia,
+    serif;
+  color: var(--violet);
+  letter-spacing: -0.035em;
+  margin: 3px 0;
+}
+#plateau .history-opening-finding p {
+  margin: 4px 0 0;
+  font-size: 11px;
+  line-height: 1.5;
+}
+#plateau .history-opening > small {
+  grid-column: 1/-1;
+  font-size: 10px;
+  color: var(--muted);
+}
+#plateau > .chapter-body {
+  margin-top: 14px;
+}
+#plateau .history-connection {
+  font:
+    400 clamp(20px, 2vw, 28px)/1.4 Georgia,
+    serif;
+  margin: 24px 0 32px;
+  max-width: none;
+}
+#plateau .history-heading h3 {
+  font-size: 26px;
+  line-height: 1.2;
+  margin: 0;
+}
+#plateau .history-heading .eyebrow {
+  font-size: 9px;
+  white-space: nowrap;
+}
+#plateau .history-controls {
+  display: grid;
+  gap: 8px;
+}
+#plateau .history-controls .control {
+  display: flex;
+  gap: 4px;
+  font-size: 11px;
+}
+#plateau .history-controls select {
+  min-height: 34px;
+  font-size: 11px;
+  padding: 5px 7px;
+}
+#plateau .history-controls button {
+  min-height: 32px;
+  font-size: 11px;
+  padding: 5px 8px;
+}
+#plateau .history-primary-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 10px;
+  color: var(--muted);
+}
+#plateau .history-advanced {
+  font-size: 11px;
+  border-block: 1px solid var(--rule);
+}
+#plateau .history-advanced > summary {
+  min-height: 32px;
+  align-content: center;
+  cursor: pointer;
+}
+#plateau .history-advanced > div {
+  display: grid;
+  gap: 8px;
+  padding: 8px 0;
+}
+#plateau .history-advanced p {
+  font-size: 10px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+#plateau .history-insight {
+  border-top: 1px solid var(--rule);
+  padding-top: 10px;
+}
+#plateau .history-insight > span,
+#plateau .history-insight > small {
+  display: block;
+  font-size: 10px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+#plateau .history-insight > h4 {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 5px 0;
+}
+#plateau .history-insight > .history-big-number {
+  display: block;
+  font:
+    400 40px/1.1 Georgia,
+    serif;
+  color: var(--blue);
+  letter-spacing: -0.035em;
+  margin: 6px 0 3px;
+}
+#plateau .history-insight > p {
+  font-size: 11px;
+  line-height: 1.5;
+  padding: 0;
+  margin: 9px 0;
+}
+#plateau .history-insight .history-ci {
+  color: var(--text);
+}
+#plateau .history-cohort-comparison {
+  padding-top: 8px;
+  border-top: 1px solid var(--rule);
+}
+#plateau .history-direction-summary {
+  color: var(--muted);
+}
+#plateau .history-direction-summary b {
+  color: var(--text);
+  font-weight: 500;
+}
+#plateau .history-trend-headline {
+  flex: 0 0 auto;
+}
+#plateau .history-trend-headline strong {
+  display: block;
+  font:
+    400 18px/1.3 Georgia,
+    serif;
+}
+#plateau .history-trend-headline span {
+  font-size: 10px;
+  color: var(--muted);
+}
+#plateau .history-trend-legend,
+#plateau .history-forest-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 16px;
+  font-size: 10px;
+  flex: 0 0 auto;
+  align-items: center;
+  line-height: 1.5;
+}
+#plateau .legacy-key {
+  color: var(--blue);
+}
+#plateau .modern-key,
+#plateau .sensitivity-key {
+  color: var(--violet);
+}
+#plateau .history-trend-canvas,
+#plateau .history-forest-canvas {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}
+#plateau .history-trend-canvas svg,
+#plateau .history-forest-canvas svg {
+  display: block;
+  min-width: 0;
+}
+#plateau .history-axis line {
+  stroke: #273145;
+  stroke-width: 1;
+}
+#plateau .history-axis text,
+#plateau .history-axis-title,
+#plateau .history-axis-label {
+  fill: var(--muted);
+  font-size: 11px;
+}
+#plateau .history-year-label {
+  fill: var(--text);
+  font-size: 12px;
+}
+#plateau .history-baseline {
+  stroke: var(--muted);
+  stroke-dasharray: 5 5;
+  opacity: 0.65;
+}
+#plateau .history-annotation {
+  font-size: 12px;
+  fill: var(--amber);
+  paint-order: stroke;
+  stroke: var(--background);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+#plateau [data-year],
+#plateau [data-effect-id] {
+  cursor: pointer;
+}
+#plateau [data-year]:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+}
+#plateau [data-effect-id]:focus-visible {
+  outline: none;
+}
+#plateau [data-effect-id]:focus-visible .history-effect-hit {
+  stroke: var(--amber);
+  stroke-width: 1;
+}
+#plateau .history-forest-legend i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  margin-right: 4px;
+}
+#plateau .positive {
+  background: var(--blue);
+}
+#plateau .negative {
+  background: #d39a98;
+}
+#plateau .neutral {
+  background: var(--muted);
+}
+#plateau .history-location-label {
+  font-size: 12px;
+}
+#plateau .history-effect-value {
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+#plateau .history-chart-note {
+  font-size: 10px;
+  line-height: 1.5;
+  margin: 0;
+  color: var(--muted);
+  flex: 0 0 auto;
+}
+#plateau .figure-tools {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+#plateau .history-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  padding: 12px 0;
+}
+#plateau .history-guide-grid h4 {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 6px 0 12px;
+}
+#plateau .history-guide-grid p,
+#plateau .history-data p {
+  font-size: 12px;
+  line-height: 1.75;
+}
+#plateau .history-download-controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+#plateau .history-data .table-scroll {
+  max-height: none;
+}
+@media (min-width: 1024px) {
+  #plateau .history-figure {
+    padding-top: 0;
+  }
+  #plateau .figure-stage {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    grid-template-rows: 42px minmax(0, 1fr);
+    gap: 10px 28px;
+  }
+  #plateau .history-heading {
+    grid-area: 1/1/2/3;
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+  }
+  #plateau .figure-rail {
+    grid-area: 2/1;
+    gap: 12px;
+  }
+  #plateau .figure-visual {
+    grid-area: 2/2;
+    gap: 8px;
+    justify-content: stretch;
+  }
+  #plateau #V04:has(.history-advanced[open]) .figure-stage {
+    height: auto;
+    min-height: 620px;
+  }
+  #plateau #V04:has(.history-advanced[open]) .figure-visual {
+    min-height: 500px;
+  }
+}
+@media (min-width: 1024px) and (min-height: 850px) {
+  #plateau #V04 .figure-stage {
+    height: calc(
+      100dvh - 68px - 20px - var(--history-opening-space, 190px) -
+        var(--figure-footer, 85px)
+    );
+  }
+}
+@media (max-width: 1023px) {
+  #plateau > .history-opening {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding-top: 24px;
+  }
+  #plateau .history-opening-finding {
+    text-align: left;
+  }
+  #plateau .history-heading {
+    margin-bottom: 18px;
+  }
+  #plateau .history-heading h3 {
+    font-size: 27px;
+    margin-top: 6px;
+  }
+  #plateau .history-insight {
+    margin-top: 16px;
+  }
+  #plateau .figure-visual {
+    margin-top: 20px;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+  }
+  #plateau .history-trend-canvas {
+    height: 360px;
+    flex: none;
+  }
+  #plateau .history-forest-canvas {
+    height: 500px;
+    flex: none;
+  }
+  #plateau .history-guide-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  #plateau .figure-tools {
+    display: block;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #plateau * {
+    scroll-behavior: auto;
+  }
+}
+
+#plateau .figure svg text {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+#plateau #V05 .history-insight > p {
+  margin: 7px 0;
+}
+#plateau #V05 .history-insight > .history-big-number {
+  font-size: 36px;
+}
+
+#plateau .history-figure {
+  scroll-margin-top: 76px;
+}
+
+#plateau .history-cohort-note {
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.5;
+}
+#plateau #V05 .history-controls {
+  gap: 6px;
+}
+#plateau #V05 .history-insight {
+  padding-top: 8px;
+}

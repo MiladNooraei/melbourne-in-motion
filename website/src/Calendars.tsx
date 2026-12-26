@@ -156,7 +156,8 @@ export default function Anomalies() {
     [threshold, setThreshold] = useState(4),
     [direction, setDirection] = useState("negative"),
     [date, setDate] = useState("2026-10-25"),
-    [sensor, setSensor] = useState(0);
+    [sensor, setSensor] = useState(0),
+    [panel, setPanel] = useState("calendar");
   const shard = useAsset(`anomalies-${year}`);
   const name = useName();
   if (!network.data || !shard.data)
@@ -219,167 +220,208 @@ export default function Anomalies() {
   const top = Math.max(...selectedValues, 1);
   return (
     <Figure
-      id="V15"
+      id="V13"
       title="Observation is not explanation"
       takeaway="On 25 October 2026, 23 of 26 scored locations were unusually low. No event or weather cause has been established."
       data={summary}
       caption={`${year === 2026 ? "Partial 2026, through 23 Dec" : "2025"} · up to 26 monitored locations · retrospective log-scale robust residuals, not calibrated p-values · candidate threshold |score| > ${threshold}. Network median requires at least 10 scores.`}
       meta={network.data}
-    >
-      <div className="controls">
-        <Select
-          label="Scored year"
-          value={year}
-          onChange={(v) => {
-            setYear(+v);
-            setDate(`${v}-01-01`);
-            setSensor(0);
-          }}
-          options={[2025, 2026]}
-        />
-        <Select
-          label="Screening threshold"
-          value={threshold}
-          onChange={(v) => setThreshold(+v)}
-          options={[4, 5]}
-        />
-        <Select
-          label="Candidate direction"
-          value={direction}
-          onChange={setDirection}
-          options={["negative", "positive"]}
-        />
-      </div>
-      <Calendar
-        dates={calendar.map((r) => str(r, "observation_date"))}
-        selected={date}
-        onSelect={setDate}
-        value={(d) => {
-          const r = calendar.find((r) => r.observation_date === d);
-          return r && r.median_z !== null ? num(r, "median_z") : null;
-        }}
-        label={(d) => {
-          const r = summary.find((r) => r.observation_date === d)!;
-          return `${d}: median residual ${fmt(r.median_z, 2)}, ${r.candidates}/${r.scored_sensors} ${direction} candidates above threshold ${threshold}`;
-        }}
-      />
-      <p className="legend">
-        <span style={{ color: "#6EAAFF" }}>■ Below local reference</span>
-        <span style={{ color: "#F5B85A" }}>■ Above local reference</span>
-        <span>▨ Unsupported</span>
-      </p>
-      <div className="controls">
-        <label className="control">
-          <span>Inspect local date</span>
-          <input
-            type="date"
-            min={`${year}-01-01`}
-            max={year === 2026 ? "2026-12-23" : `${year}-12-31`}
-            value={date}
-            onChange={(e) => setDate(e.target.value)}
+
+      controls={
+        <>
+          <div className="controls panel-switch" aria-label="Anomaly view">
+            <button
+              aria-pressed={panel === "calendar"}
+              onClick={() => setPanel("calendar")}
+            >
+              Calendar
+            </button>
+            <button
+              aria-pressed={panel === "inspector"}
+              onClick={() => setPanel("inspector")}
+            >
+              Date inspector
+            </button>
+          </div>
+          <div className="controls">
+            <Select
+              label="Scored year"
+              value={year}
+              onChange={(v) => {
+                setYear(+v);
+                setDate(`${v}-01-01`);
+                setSensor(0);
+              }}
+              options={[2025, 2026]}
+            />
+            <Select
+              label="Screening threshold"
+              value={threshold}
+              onChange={(v) => setThreshold(+v)}
+              options={[4, 5]}
+            />
+            <Select
+              label="Candidate direction"
+              value={direction}
+              onChange={setDirection}
+              options={["negative", "positive"]}
+            />
+          </div>
+          <div className="controls">
+            <label className="control">
+              <span>Inspect local date</span>
+              <input
+                type="date"
+                min={`${year}-01-01`}
+                max={year === 2026 ? "2026-12-23" : `${year}-12-31`}
+                value={date}
+                onChange={(e) => setDate(e.target.value)}
+              />
+            </label>
+            <LocationSelect
+              value={sensor}
+              onChange={setSensor}
+              ids={[
+                ...new Set(
+                  inspect.length
+                    ? scores
+                        .filter((r) => r.observation_date === date)
+                        .map((r) => num(r, "sensor_id"))
+                    : scores.map((r) => num(r, "sensor_id")),
+                ),
+              ]}
+            />
+          </div>
+        </>
+      }
+      readout={
+        <>
+          <p className="readout" aria-live="polite">
+            {date} ·{" "}
+            {selectedDay?.median_z === null
+              ? "Network median unavailable (fewer than 10 scored locations)."
+              : `${fmt(selectedDay?.median_z, 2)} median residual.`}{" "}
+            {selectedDay
+              ? `${selectedDay.candidates} / ${selectedDay.scored_sensors} ${direction} candidates at threshold ${threshold}.`
+              : "No supported network estimate."}
+          </p>
+
+          {panel === "calendar" && (
+            <p className="legend">
+              <span style={{ color: "#6EAAFF" }}>■ Below local reference</span>
+              <span style={{ color: "#F5B85A" }}>■ Above local reference</span>
+              <span>▨ Unsupported</span>
+            </p>
+          )}
+          {panel === "inspector" && (
+            <div className="legend">
+              <span>○ Local reference median</span>
+              <span style={{ color: "var(--amber)" }}>
+                ● Observed hourly rate
+              </span>
+            </div>
+          )}
+        </>
+      }
+      context={
+        <>
+          <p>
+            Concurrence is computed from the complete loaded year shard,
+            including threshold 5. Calendar colours always represent median
+            residual, rather than changing with the candidate threshold.
+          </p>
+          <details>
+            <summary>Limited unusual-hour evidence</summary>
+            <p>
+              The following is the preselected top 40 absolute hourly residuals
+              across 2025–2026, not a complete hourly inspector.
+            </p>
+            <FigureTable
+              data={rows(network.data, "top_sensor_hours")}
+              caption="Truncated 40 greatest absolute hourly residuals · not event attribution"
+            />
+          </details>
+          <FigureTable
+            data={inspect}
+            caption={`${date} observed / local reference movements per hour · reference same weekday ±84 days excluding ±7; ≥8 references. Complete 24-hour ordinary days. Scores use log1p/MAD, not linear-count z-scores.`}
           />
-        </label>
-        <LocationSelect
-          value={sensor}
-          onChange={setSensor}
-          ids={[
-            ...new Set(
-              inspect.length
-                ? scores
-                    .filter((r) => r.observation_date === date)
-                    .map((r) => num(r, "sensor_id"))
-                : scores.map((r) => num(r, "sensor_id")),
-            ),
-          ]}
+          <p className="notice">
+            This retrospective baseline includes future reference days. Weather,
+            holidays, calendar effects and silent device faults remain
+            unresolved. A candidate is a prompt for investigation.
+          </p>
+        </>
+      }
+    >
+      {panel === "calendar" && (
+        <Calendar
+          dates={calendar.map((r) => str(r, "observation_date"))}
+          selected={date}
+          onSelect={setDate}
+          value={(d) => {
+            const r = calendar.find((r) => r.observation_date === d);
+            return r && r.median_z !== null ? num(r, "median_z") : null;
+          }}
+          label={(d) => {
+            const r = summary.find((r) => r.observation_date === d)!;
+            return `${d}: median residual ${fmt(r.median_z, 2)}, ${r.candidates}/${r.scored_sensors} ${direction} candidates above threshold ${threshold}`;
+          }}
         />
-      </div>
-      <p className="readout" aria-live="polite">
-        {date} ·{" "}
-        {selectedDay?.median_z === null
-          ? "Network median unavailable (fewer than 10 scored locations)."
-          : `${fmt(selectedDay?.median_z, 2)} median residual.`}{" "}
-        {selectedDay
-          ? `${selectedDay.candidates} / ${selectedDay.scored_sensors} ${direction} candidates at threshold ${threshold}.`
-          : "No supported network estimate."}
-      </p>
-      <div className="legend">
-        <span>○ Local reference median</span>
-        <span style={{ color: "var(--amber)" }}>● Observed hourly rate</span>
-      </div>
-      {inspect.length ? (
-        <ChartFrame>
-          <svg
-            viewBox={`0 0 760 ${inspect.length * 32 + 45}`}
-            role="img"
-            aria-label="Observed rates versus local reference medians"
-          >
-            {inspect.map((r, i) => (
-              <g
-                key={num(r, "sensor_id")}
-                transform={`translate(0 ${i * 32 + 20})`}
-              >
-                <text x="0">{str(r, "location").slice(0, 34)}</text>
-                <line
-                  x1={285 + (num(r, "reference_median") / top) * 400}
-                  x2={285 + (num(r, "observed_hourly_rate") / top) * 400}
-                  stroke="var(--muted)"
-                />
-                <circle
-                  cx={285 + (num(r, "reference_median") / top) * 400}
-                  r="5"
-                  fill="none"
-                  stroke="var(--text)"
-                />
-                <circle
-                  cx={285 + (num(r, "observed_hourly_rate") / top) * 400}
-                  r="4"
-                  fill="var(--amber)"
-                >
-                  <title>
-                    {r.location}: observed {fmt(r.observed_hourly_rate)}{" "}
-                    movements/hour; reference {fmt(r.reference_median)}; robust
-                    residual {fmt(r.robust_z, 2)}; n references{" "}
-                    {r.reference_count}
-                  </title>
-                </circle>
-              </g>
-            ))}
-            <text x="285" y={inspect.length * 32 + 35}>
-              0 → {fmt(top, 0)} movements/hour · common linear rate scale
-            </text>
-          </svg>
-        </ChartFrame>
-      ) : (
-        <p>
-          No supported sensor-day scores for this selection. This is not zero
-          movement.
-        </p>
       )}
-      <FigureTable
-        data={inspect}
-        caption={`${date} observed / local reference movements per hour · reference same weekday ±84 days excluding ±7; ≥8 references. Complete 24-hour ordinary days. Scores use log1p/MAD, not linear-count z-scores.`}
-      />
-      <p>
-        Concurrence is computed from the complete loaded year shard, including
-        threshold 5. Calendar colours always represent median residual, rather
-        than changing with the candidate threshold.
-      </p>
-      <details>
-        <summary>Limited unusual-hour evidence</summary>
-        <p>
-          The following is the preselected top 40 absolute hourly residuals
-          across 2025–2026, not a complete hourly inspector.
-        </p>
-        <FigureTable
-          data={rows(network.data, "top_sensor_hours")}
-          caption="Truncated 40 greatest absolute hourly residuals · not event attribution"
-        />
-      </details>
-      <p className="notice">
-        This retrospective baseline includes future reference days. Weather,
-        holidays, calendar effects and silent device faults remain unresolved. A
-        candidate is a prompt for investigation.
-      </p>
+
+      {panel === "inspector" &&
+        (inspect.length ? (
+          <ChartFrame>
+            <svg
+              viewBox={`0 0 760 ${Math.max(240, Math.ceil(inspect.length / 2) * 32 + 45)}`}
+              role="img"
+              aria-label="Observed rates versus local reference medians"
+            >
+              {inspect.map((r, i) => (
+                <g
+                  key={num(r, "sensor_id")}
+                  transform={`translate(${Math.floor(i / Math.ceil(inspect.length / 2)) * 380} ${(i % Math.ceil(inspect.length / 2)) * 32 + 20})`}
+                >
+                  <text x="0">{str(r, "location").slice(0, 26)}</text>
+                  <line
+                    x1={175 + (num(r, "reference_median") / top) * 175}
+                    x2={175 + (num(r, "observed_hourly_rate") / top) * 175}
+                    stroke="var(--muted)"
+                  />
+                  <circle
+                    cx={285 + (num(r, "reference_median") / top) * 400}
+                    r="5"
+                    fill="none"
+                    stroke="var(--text)"
+                  />
+                  <circle
+                    cx={285 + (num(r, "observed_hourly_rate") / top) * 400}
+                    r="4"
+                    fill="var(--amber)"
+                  >
+                    <title>
+                      {r.location}: observed {fmt(r.observed_hourly_rate)}{" "}
+                      movements/hour; reference {fmt(r.reference_median)};
+                      robust residual {fmt(r.robust_z, 2)}; n references{" "}
+                      {r.reference_count}
+                    </title>
+                  </circle>
+                </g>
+              ))}
+              <text
+                x="175"
+                y={Math.max(240, Math.ceil(inspect.length / 2) * 32 + 45) - 10}
+              >
+                0 → {fmt(top, 0)} movements/hour · common linear rate scale
+              </text>
+            </svg>
+          </ChartFrame>
+        ) : (
+          <p>
+            No supported sensor-day scores for this selection. This is not zero
+            movement.
+          </p>
+        ))}
     </Figure>
   );
 }

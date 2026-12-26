@@ -14,7 +14,7 @@ try {
     });
     const page = await context.newPage();
     await page.goto("http://127.0.0.1:4173/melbourne-in-motion/");
-    await page.locator(".hero-clock svg").waitFor();
+    await page.locator("#intro-heading").waitFor();
     for (const id of [
       "intro",
       "pulse",
