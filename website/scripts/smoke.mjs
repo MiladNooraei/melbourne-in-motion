@@ -201,11 +201,16 @@ try {
     ),
     "Full year shard reproduces selected unusual-day concurrence",
   );
-  await page.locator("#V13 select").nth(1).selectOption("5");
+  await page.locator("#V13 .anomaly-advanced>summary").click();
+  await page
+    .locator("#V13")
+    .getByLabel("Screening threshold", { exact: true })
+    .selectOption("5");
+  await page.locator("#V13 .anomaly-advanced>summary").click();
   assert(
-    (await page.locator("#V13 .readout").first().textContent()).includes(
-      "threshold 5",
-    ),
+    (await page
+      .locator("#V13 [data-active-threshold]")
+      .getAttribute("data-active-threshold")) === "5",
     "Candidate threshold uses full loaded score shard",
   );
   await page.locator("#methods").scrollIntoViewIfNeeded();

@@ -17,6 +17,7 @@ import HistoryOpening from "./HistoryOpening";
 import RhythmsOpening from "./RhythmsOpening";
 import NightOpening from "./NightOpening";
 import CommercialOpening from "./CommercialOpening";
+import AnomalyOpening from "./AnomalyOpening";
 import ChapterLabel from "./ChapterLabel";
 import "./styles.css";
 import "./layout.css";
@@ -28,7 +29,7 @@ const City = lazy(() => import("./City")),
   Rhythms = lazy(() => import("./Rhythms")),
   Night = lazy(() => import("./Night")),
   Commercial = lazy(() => import("./Commercial")),
-  Anomalies = lazy(() => import("./Calendars")),
+  Anomalies = lazy(() => import("./Anomalies")),
   Methods = lazy(() => import("./Methods"));
 const chapters = [
   { id: "intro", number: "00", title: "Introduction", short: "Begin" },
@@ -378,6 +379,8 @@ function App() {
                 <NightOpening />
               ) : c.id === "commercial" ? (
                 <CommercialOpening />
+              ) : c.id === "extraordinary" ? (
+                <AnomalyOpening />
               ) : (
                 <div className="chapter-lead">
                   <ChapterLabel number={c.number} question={c.question ?? ""} />

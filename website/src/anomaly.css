@@ -1,0 +1,783 @@
+/* Chapter 07 only. Chapter 08 retains its original shared Calendar and styles. */
+#extraordinary {
+  padding-top: 8px;
+  scroll-margin-top: 76px;
+}
+#extraordinary > .anomaly-opening {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.6fr);
+  gap: 10px 48px;
+  padding-top: 28px;
+}
+#extraordinary .anomaly-opening .chapter-label {
+  margin-bottom: 10px;
+}
+#extraordinary .anomaly-opening h2 {
+  font-size: clamp(30px, 2.5vw, 42px);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  margin: 0 0 10px;
+}
+#extraordinary .anomaly-opening > div > p {
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0;
+  max-width: 650px;
+}
+#extraordinary .anomaly-opening aside {
+  text-align: right;
+  align-self: center;
+}
+#extraordinary .anomaly-opening aside > span,
+#extraordinary .anomaly-opening > small {
+  font-size: 10px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+#extraordinary .anomaly-opening aside > strong {
+  display: block;
+  font:
+    400 40px/1.2 Georgia,
+    serif;
+  letter-spacing: -0.035em;
+  color: var(--blue);
+  margin: 4px 0;
+}
+#extraordinary .anomaly-opening aside > p {
+  font-size: 11px;
+  line-height: 1.5;
+  margin: 4px 0;
+}
+#extraordinary .anomaly-opening > small {
+  grid-column: 1/-1;
+}
+#extraordinary > .chapter-body {
+  margin-top: 14px;
+}
+#extraordinary .anomaly-figure {
+  padding-top: 0;
+  scroll-margin-top: 76px;
+}
+#extraordinary .anomaly-heading h3 {
+  font-size: 26px;
+  line-height: 1.2;
+  margin: 0;
+}
+#extraordinary .anomaly-heading .eyebrow {
+  font-size: 9px;
+  white-space: nowrap;
+}
+#extraordinary .anomaly-controls {
+  display: grid;
+  gap: 6px;
+}
+#extraordinary .anomaly-controls label {
+  display: grid;
+  gap: 3px;
+  font-size: 10px;
+  line-height: 1.4;
+  color: var(--muted);
+  min-width: 0;
+}
+#extraordinary .anomaly-controls select,
+#extraordinary .anomaly-controls input {
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  min-height: 33px;
+  padding: 5px 7px;
+  font-size: 11px;
+}
+#extraordinary .anomaly-control-pair {
+  display: grid;
+  grid-template-columns: 95px minmax(0, 1fr);
+  gap: 8px;
+}
+#extraordinary .anomaly-segment {
+  display: flex;
+  gap: 5px;
+}
+#extraordinary .anomaly-segment > button {
+  flex: 1;
+  min-width: 0;
+  min-height: 32px;
+  font-size: 11px;
+  padding: 5px 7px;
+  line-height: 1.4;
+}
+#extraordinary button[aria-pressed="true"] {
+  border-color: var(--amber);
+}
+#extraordinary .anomaly-segment > button[aria-pressed="true"] {
+  background: #252b3b;
+}
+#extraordinary .anomaly-controls > button {
+  min-height: 30px;
+  padding: 5px 8px;
+  font-size: 11px;
+}
+#extraordinary .anomaly-active-screen {
+  font-size: 10px;
+  color: var(--amber);
+  line-height: 1.4;
+}
+#extraordinary .anomaly-advanced {
+  border-block: 1px solid var(--rule);
+  padding: 4px 0;
+}
+#extraordinary .anomaly-advanced > summary {
+  font-size: 11px;
+  min-height: 23px;
+  cursor: pointer;
+}
+#extraordinary .anomaly-advanced label {
+  margin: 6px 0;
+}
+#extraordinary .anomaly-advanced > p {
+  font-size: 10px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+#extraordinary .anomaly-select-field {
+  display: grid;
+  position: relative;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+}
+#extraordinary .anomaly-select-field select {
+  grid-area: 1/1;
+  color: transparent;
+  background: transparent;
+  border: 0;
+  appearance: none;
+  width: 100%;
+  height: 100%;
+}
+#extraordinary .anomaly-select-field option {
+  color: var(--text);
+  background: var(--surface);
+}
+#extraordinary .anomaly-select-field > span {
+  grid-area: 1/1;
+  pointer-events: none;
+  align-self: center;
+  font-size: 11px;
+  line-height: 1.35;
+  padding: 7px 25px 7px 9px;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+#extraordinary .anomaly-select-field:after {
+  content: "⌄";
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+#extraordinary .anomaly-select-field:focus-within {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+}
+#extraordinary .anomaly-insight {
+  border-top: 1px solid var(--rule);
+  padding-top: 9px;
+}
+#extraordinary .anomaly-insight > span,
+#extraordinary .anomaly-local-insight > span {
+  font-size: 10px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+#extraordinary .anomaly-insight h4 {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 4px 0 6px;
+}
+#extraordinary .anomaly-date-metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+#extraordinary .anomaly-date-metrics strong {
+  display: block;
+  font-size: 27px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--blue);
+}
+#extraordinary .anomaly-date-metrics .readout {
+  font-size: 27px;
+  margin: 0;
+  padding: 0;
+  color: var(--amber);
+}
+#extraordinary .anomaly-date-metrics span,
+#extraordinary .anomaly-insight small {
+  display: block;
+  font-size: 10px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+#extraordinary .figure-readout .anomaly-insight p {
+  font-size: 10px;
+  line-height: 1.45;
+  margin: 5px 0;
+  padding: 0;
+}
+#extraordinary .anomaly-local-insight {
+  padding-top: 7px;
+  margin-top: 7px;
+  border-top: 1px solid var(--rule);
+}
+#extraordinary .anomaly-local-insight h4 {
+  font-size: 12px;
+  color: var(--amber);
+  margin-bottom: 4px;
+}
+#extraordinary .anomaly-local-values {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+#extraordinary .anomaly-local-values span {
+  font-size: 9px;
+  line-height: 1.3;
+  color: var(--muted);
+}
+#extraordinary .anomaly-local-values b {
+  display: block;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--text);
+}
+#extraordinary .anomaly-color-legend {
+  flex: none;
+  display: grid;
+  gap: 3px;
+  font-size: 10px;
+  line-height: 1.3;
+  color: var(--muted);
+}
+#extraordinary .anomaly-color-legend > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+#extraordinary .anomaly-unsupported-key {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+#extraordinary .anomaly-unsupported-key i {
+  display: inline-block;
+  width: 18px;
+  height: 10px;
+  background: repeating-linear-gradient(135deg, #1a2231 0 3px, #8993a8 3px 4px);
+}
+#extraordinary .anomaly-gradient {
+  height: 7px;
+}
+#extraordinary .anomaly-legend-values,
+#extraordinary .anomaly-legend-ends {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+}
+#extraordinary .anomaly-legend-ends {
+  font-size: 9px;
+}
+#extraordinary .anomaly-annual-wrap {
+  flex: none;
+  width: 100%;
+  height: 170px;
+}
+#extraordinary .anomaly-annual-calendar {
+  display: block;
+  max-width: 100%;
+  overflow: visible;
+}
+#extraordinary .anomaly-month-label,
+#extraordinary .anomaly-weekday-label {
+  fill: var(--muted);
+  font:
+    10px Inter,
+    ui-sans-serif,
+    system-ui,
+    sans-serif;
+}
+#extraordinary [data-calendar-date]:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 1px;
+}
+#extraordinary .anomaly-calendar-lower {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 24px;
+  flex: 1;
+  min-height: 0;
+}
+#extraordinary .anomaly-month-inspector {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  min-height: 0;
+}
+#extraordinary .anomaly-month-inspector > label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 11px;
+  color: var(--muted);
+}
+#extraordinary .anomaly-month-inspector select {
+  min-height: 29px;
+  font-size: 11px;
+  padding: 4px 8px;
+  max-width: 140px;
+}
+#extraordinary .anomaly-month-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 3px;
+  text-align: center;
+  font-size: 10px;
+  line-height: 1.2;
+  color: var(--muted);
+}
+#extraordinary .anomaly-month-grid.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-template-rows: repeat(6, minmax(0, 1fr));
+  gap: 3px;
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+}
+#extraordinary .anomaly-month-grid > button {
+  font-size: 11px;
+  line-height: 1;
+  padding: 3px 0;
+  min-height: 0;
+  height: 100%;
+  border: 1px solid var(--rule);
+  border-bottom: 3px solid;
+  background: var(--surface);
+  border-radius: 0;
+}
+#extraordinary .anomaly-month-grid > button[aria-pressed="true"] {
+  outline: 1px solid var(--amber);
+  outline-offset: -1px;
+  background: #252b3b;
+}
+#extraordinary .anomaly-month-grid > button.unsupported {
+  background: repeating-linear-gradient(135deg, #151b28 0 5px, #293448 5px 6px);
+}
+#extraordinary .anomaly-investigate {
+  min-width: 0;
+}
+#extraordinary .anomaly-investigate .eyebrow {
+  font-size: 9px;
+}
+#extraordinary .anomaly-investigate h4 {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 4px 0;
+}
+#extraordinary .anomaly-investigate p {
+  font-size: 10px;
+  color: var(--muted);
+  line-height: 1.4;
+  margin: 4px 0 6px;
+}
+#extraordinary .anomaly-investigate > button {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  min-height: 29px;
+  padding: 4px 0;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  font-size: 10px;
+  line-height: 1.3;
+  background: none;
+}
+#extraordinary .anomaly-investigate > button b {
+  color: var(--blue);
+  font-weight: 500;
+  white-space: nowrap;
+}
+#extraordinary .anomaly-investigate > .anomaly-inspect-date {
+  color: var(--amber);
+  font-size: 11px;
+  margin-top: 4px;
+  min-height: 28px;
+}
+#extraordinary .anomaly-investigate > small {
+  font-size: 9px;
+  line-height: 1.3;
+  color: var(--muted);
+}
+#extraordinary .anomaly-chart-note {
+  font-size: 10px;
+  line-height: 1.4;
+  color: var(--muted);
+  margin: 0;
+  flex: none;
+}
+#extraordinary .anomaly-inspector-heading {
+  flex: none;
+}
+#extraordinary .anomaly-inspector-heading h4 {
+  font:
+    400 21px/1.2 Georgia,
+    serif;
+  margin: 0 0 4px;
+}
+#extraordinary .anomaly-inspector-heading > span,
+#extraordinary .anomaly-inspector-heading > small {
+  display: block;
+  font-size: 10px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+#extraordinary .anomaly-inspector-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  flex: none;
+  font-size: 10px;
+  color: var(--muted);
+}
+#extraordinary .anomaly-inspector-key > span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+#extraordinary .anomaly-inspector-key i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  display: inline-block;
+}
+#extraordinary .anomaly-inspector-key .observed {
+  background: linear-gradient(90deg, #6eaaff 50%, #f5b85a 50%);
+}
+#extraordinary .anomaly-inspector-key .reference {
+  border: 1px solid var(--text);
+}
+#extraordinary .anomaly-inspector-axis {
+  font-size: 9px;
+  line-height: 1.3;
+  color: var(--muted);
+  flex: none;
+}
+#extraordinary .anomaly-location-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: minmax(0, 1fr);
+  gap: 2px 16px;
+  flex: 1;
+  min-height: 0;
+}
+#extraordinary .anomaly-location-row {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0;
+  text-align: left;
+  border: 0;
+  border-left: 2px solid;
+  min-width: 0;
+  min-height: 0;
+  padding: 2px 6px;
+  border-radius: 0;
+  background: transparent;
+}
+#extraordinary .anomaly-location-row[aria-pressed="true"] {
+  outline: 1px solid var(--amber);
+  outline-offset: -1px;
+}
+#extraordinary .anomaly-row-name {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 10px;
+  line-height: 12px;
+}
+#extraordinary .anomaly-row-plot {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  height: 12px;
+}
+#extraordinary .anomaly-row-plot svg {
+  min-width: 0;
+  flex: 1;
+}
+#extraordinary .anomaly-row-plot strong {
+  font-size: 10px;
+  line-height: 12px;
+  font-weight: 500;
+  min-width: 45px;
+  text-align: right;
+}
+#extraordinary .anomaly-row-exact {
+  display: none;
+}
+#extraordinary .anomaly-location-grid.single {
+  grid-template-columns: 1fr;
+  align-content: start;
+  grid-auto-rows: minmax(100px, 160px);
+}
+#extraordinary .single .anomaly-row-name {
+  font-size: 14px;
+  line-height: 1.5;
+  white-space: normal;
+}
+#extraordinary .single .anomaly-row-plot {
+  height: 36px;
+}
+#extraordinary .single .anomaly-row-plot svg {
+  height: 32px;
+}
+#extraordinary .single .anomaly-row-plot strong {
+  font-size: 16px;
+}
+#extraordinary .single .anomaly-row-exact {
+  display: block;
+  font-size: 12px;
+  line-height: 1.5;
+}
+#extraordinary .anomaly-empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+#extraordinary .anomaly-guide {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  padding: 20px 0;
+}
+#extraordinary .anomaly-guide h4 {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 6px 0 12px;
+}
+#extraordinary .anomaly-guide p,
+#extraordinary .figure-tools > details > p {
+  font-size: 12px;
+  line-height: 1.75;
+}
+#extraordinary .anomaly-downloads {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+#extraordinary .table-scroll {
+  max-height: none;
+}
+@media (min-width: 1024px) {
+  #extraordinary .figure-stage {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    grid-template-rows: 42px minmax(0, 1fr);
+    gap: 10px 28px;
+  }
+  #extraordinary .anomaly-heading {
+    grid-area: 1/1/2/3;
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+  }
+  #extraordinary .figure-rail {
+    grid-area: 2/1;
+    gap: 9px;
+  }
+  #extraordinary .figure-visual {
+    grid-area: 2/2;
+    gap: 7px;
+    justify-content: stretch;
+  }
+  #extraordinary .figure-tools {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #extraordinary #V13:has(.anomaly-advanced[open]) .figure-stage {
+    height: auto;
+    grid-template-rows: 42px minmax(650px, auto);
+  }
+}
+@media (min-width: 1024px) and (min-height: 850px) {
+  #extraordinary #V13:not(:has(.anomaly-advanced[open])) .figure-stage {
+    height: calc(
+      100dvh - 68px - 20px - var(--anomaly-opening-space, 190px) -
+        var(--figure-footer, 85px)
+    );
+  }
+}
+@media (max-width: 1023px) {
+  #extraordinary > .anomaly-opening {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding-top: 24px;
+  }
+  #extraordinary .anomaly-opening aside {
+    text-align: left;
+  }
+  #extraordinary .anomaly-heading {
+    margin-bottom: 18px;
+  }
+  #extraordinary .anomaly-heading h3 {
+    font-size: 27px;
+    margin-top: 6px;
+  }
+  #extraordinary .anomaly-controls select,
+  #extraordinary .anomaly-controls input {
+    min-height: 44px;
+    font-size: 12px;
+  }
+  #extraordinary .anomaly-controls label {
+    font-size: 12px;
+  }
+  #extraordinary .anomaly-select-field > span {
+    font-size: 12px;
+    padding-block: 10px;
+  }
+  #extraordinary .anomaly-segment > button,
+  #extraordinary .anomaly-controls > button {
+    min-height: 42px;
+    font-size: 12px;
+  }
+  #extraordinary .anomaly-control-pair {
+    grid-template-columns: 1fr 1.5fr;
+  }
+  #extraordinary .figure-readout {
+    margin-top: 16px;
+  }
+  #extraordinary .figure-visual {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+  }
+  #extraordinary .anomaly-color-legend {
+    font-size: 10px;
+  }
+  #extraordinary .anomaly-legend-ends {
+    font-size: 9px;
+  }
+  #extraordinary .anomaly-calendar-lower {
+    grid-template-columns: 1fr;
+    flex: none;
+    gap: 24px;
+  }
+  #extraordinary .anomaly-month-inspector > label select {
+    min-height: 42px;
+    font-size: 12px;
+  }
+  #extraordinary .anomaly-month-grid.calendar {
+    grid-template-rows: repeat(6, 44px);
+    flex: none;
+  }
+  #extraordinary .anomaly-month-grid > button {
+    font-size: 13px;
+  }
+  #extraordinary .anomaly-investigate > button {
+    min-height: 42px;
+    font-size: 12px;
+  }
+  #extraordinary .anomaly-investigate p {
+    font-size: 12px;
+  }
+  #extraordinary .anomaly-location-grid {
+    grid-template-columns: 1fr;
+    flex: none;
+    grid-auto-rows: auto;
+    gap: 8px;
+  }
+  #extraordinary .anomaly-location-row {
+    min-height: 60px;
+    padding: 7px;
+  }
+  #extraordinary .anomaly-row-name {
+    font-size: 12px;
+    line-height: 1.4;
+    white-space: normal;
+    overflow: visible;
+  }
+  #extraordinary .anomaly-row-plot {
+    height: 17px;
+  }
+  #extraordinary .anomaly-row-exact {
+    display: block;
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.4;
+  }
+  #extraordinary .anomaly-row-plot strong {
+    font-size: 12px;
+  }
+  #extraordinary .anomaly-guide {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  #extraordinary .figure-tools {
+    display: block;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #extraordinary * {
+    scroll-behavior: auto;
+  }
+}
+#extraordinary .anomaly-inspector-median {
+  display: block;
+  font-size: 27px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--blue);
+  margin: 3px 0;
+}
+/* Final Chapter 07 refinements: full labels and explicit semantic/focus cues. */
+#extraordinary .anomaly-control-pair {
+  grid-template-columns: 128px minmax(0, 1fr);
+}
+#extraordinary .anomaly-color-limit {
+  font-size: 9px;
+  line-height: 1.35;
+  color: var(--muted);
+}
+#extraordinary .anomaly-evidence-location:focus-visible,
+#extraordinary .anomaly-location-row:focus-visible,
+#extraordinary .anomaly-inspector-heading:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+}
+#extraordinary .anomaly-location-row,
+#extraordinary .anomaly-inspector-heading {
+  scroll-margin-top: 84px;
+  scroll-margin-bottom: 20px;
+}
+@media (max-width: 1023px) {
+  #extraordinary .anomaly-control-pair {
+    grid-template-columns: minmax(132px, 1fr) minmax(0, 1.25fr);
+  }
+}

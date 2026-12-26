@@ -108,13 +108,17 @@ The refined V10 uses readable predictor labels, radius and full-name location co
 
 ## 7. Days Outside the Usual Rhythm — `#extraordinary`
 
-- **Question:** Which reported days depart from their local pattern after observation completeness is respected?
+- **Question:** When does Melbourne break its usual rhythm?
 - **Evidence:** 18,091 complete sensor-days scored in 2025–2026; 603 candidates at |robust residual|>4, 361 at >5. On 25 October 2026, 23 of 26 scored locations are unusually low under this baseline; no cause is assigned.
 - **Narrative:** show the calendar as scores, not raw volume → select an unusual date → compare location rate with its nearby same-weekday reference → show how many sites concur and how the threshold changes candidates → end with the distinction between observation and explanation.
 - **Primary/support:** V13 calendar and linked daily inspector. A top-40 unusual-hour list can be an explicit limited evidence table, not a claim that every hour has been exported.
 - **Controls:** year 2025/partial 2026; threshold 4 or 5; positive/negative; date; qualifying location; observation/reference table. Selecting a year loads only that score shard. Whole-network threshold-5 concurrence is derived from the loaded full year scores, never from the truncated top-40 list.
 - **Limits:** residual scores are not calibrated p-values. Unsupported dates are null/hatched; they are not quiet days. Retrospective baselines use future references. Weather, holidays, events and silent device issues are unresolved. No invented event labels, “most successful day” rankings or causal annotations.
-- **Transition:** “These are measured rhythms, with known limits. The methods make them interpretable.”
+- **Transition:** “The story is only as strong as the observations and decisions behind it.”
+
+The compact opening preserves the fixed **23 of 26** finding, **25 October 2026**, score < −4. V13 is **“When the city breaks its pattern.”** A larger annual median-residual heatmap and linked month use a fixed quantitative blue/neutral/amber score legend; unsupported dates are hatched, never treated as zero activity. Frequent controls remain visible, screening threshold is under collapsed Advanced screening and the active screen is always shown. Candidate classification changes with threshold/direction; median values and colors do not.
+
+Date inspector corrects the former inconsistent marker coordinates and uses a common bounded linear rate scale. Its observed mean hourly rates, local references, residuals, reference counts and screening flags come directly from the original shards. Filtering a location never changes the network denominator. Two full-width disclosures preserve source precision, readable metadata, full loaded-year evidence and the explicitly truncated top-40 hourly extract. No exact daily totals are inferred from rounded mean rates. Chapter 08's Calendar/Methods source and the closing transition remain unchanged. See [anomaly_review.md](anomaly_review.md).
 
 ## Methodology and data sources — `#methods`, `#sources`
 
