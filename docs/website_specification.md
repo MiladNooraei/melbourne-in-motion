@@ -93,13 +93,18 @@ The reader should see one central question and one primary visual at a time. Sup
 
 ## 6. Movement and Commercial Context — `#commercial`
 
-- **Question:** How do commercial stock and movement relate, and how uncertain is that relationship?
+- **Question:** Does a busier street mean more business?
 - **Evidence:** occupied CLUE records 14,511→14,318 from 2021 to 2025 (−1.33%); indoor seats +3.51%, outdoor −4.61%, total +2.08%. In the 26-point 2025 cross-section, primary 250m Spearman rho is approximately 0.34 for occupied-establishment density and 0.36 for seating density. Spatial uncertainty is broad; five 1km blocks are insufficient for the CI rule. Spatially held-out log-rate model R²≈−0.48.
 - **Narrative:** introduce annual stocks and source categories → reveal indoor/outdoor changes → place inventory beside measured movement → change radius to demonstrate spatial assumptions → show what the model failed to predict. This is context and an honest inconclusive relationship, not a location recommendation tool.
 - **Primary/support:** V10 scatter/bubble and uncertainty panel; V11 source industry composition; V12 annual seating stock comparison. Unique nearest-sensor allocation is explained by a small schematic/legend, not a new geographic claim.
 - **Controls:** 150/250/400m radius; predictor; 500m/1km uncertainty view (1km CI shows “withheld: insufficient blocks”); movement axis fixed to 2025. Independently, broad stocks/composition allow 2021–2025 and supplied CLUE small area. Source codes are a lazily loaded citywide detail mode; its area selector is disabled because code-by-area counts were not exported.
 - **Limits:** no profitable-site ranking, revenue proxy, causal slider, speculative stock-to-footfall forecast or business birth/death inference. No cross-year scatter with 2021 stock and 2025 movement. Building-centroid positions, provisional sensor references, missing boundary clipping and spatial confounding constrain density. “Vacant Space records” is not “retail shop vacancy.” Stocks are not summed across years as one city's capacity.
 - **Transition:** “Not every deviation has an explanation. The final view asks what deserves further investigation.”
+
+
+The compact opening derives **+2.08% recorded seating** and **−1.33% occupied establishment records** from the 2021/2025 city stock endpoints, explicitly scoped to the entire CLUE reporting area. These stock changes are not openings/closures, seating use or financial outcomes.
+
+The refined V10 uses readable predictor labels, radius and full-name location controls, preview/hold/keyboard selection, an area-proportional seating legend and an initially collapsed Advanced analysis section for the original block/axis choices. V11 uses four stable source-group colors, a linked interactive composition strip, counts and display-denominator percentages; detailed codes retain the fixed twelve plus vacancy mode, all-code selection and complete downloads. V12 uses a numbered capacity axis, exact selected-year indoor/outdoor/total stocks and area-dependent 2021–2025 changes with sign-aware headlines. V11/V12 share area while retaining separate year/unit/display controls; detailed industry scope stays explicitly citywide. Both full-width supporting sections and three-column guides accompany each visualization. See [commercial_review.md](commercial_review.md).
 
 ## 7. Days Outside the Usual Rhythm — `#extraordinary`
 

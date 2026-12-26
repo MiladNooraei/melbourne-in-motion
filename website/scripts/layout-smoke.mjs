@@ -163,9 +163,9 @@ try {
     await inspect(page, "V07", "three-locations");
     await page
       .locator("#V11")
-      .getByLabel("Industry detail")
-      .selectOption("code");
-    await page.locator("#V11 .chart-scroll").waitFor();
+      .getByRole("button", { name: "Detailed industries", exact: true })
+      .click();
+    await page.locator("#V11 .commercial-mix-bars.detail").waitFor();
     await inspect(page, "V11", "individual-codes");
     await page
       .locator("#V13")

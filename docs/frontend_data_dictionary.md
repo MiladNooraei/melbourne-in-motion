@@ -786,3 +786,11 @@ The supplement contains `schema_version`, `id`, `meta`, `columns`, and 52 `rows`
 | `minimum`, `maximum` | Observed unbinned daily relative-rate extremes |
 
 Quantiles use DuckDB `quantile_cont` and NumPy linear interpolation verification on original daily rates, not histogram bin interpolation. The same annual normalizer spans both day types. All 52 exposure counts, original normalizers and 2,080 frozen bins are verified by `scripts/export_rhythms_summary.py`; `--check` reproduces the exact output without writing. These fields describe observed-day spread, never calibrated future probabilities or confidence intervals.
+
+## Chapter 06 browser presentation contracts
+
+No browser evidence asset or data schema changed. V10 joins `catchments_2025` to `locations.locations` by original sensor ID, with missing predictor values left null and excluded from the scatter. Counts/rates and saved association rows remain full precision. Raw share-axis ticks display 100×proportion; log1p axes retain log(1+original proportion), exactly as before. Displayed density units are records or seats per km².
+
+V11 sums the four original source groups by selected year/area; the stock summary reports total/occupied/vacant before display filtering. Bar percentages use the explicitly selected displayed denominator. Detailed mode retains all source descriptions/codes in downloads, plus original fixed twelve 2025-leading occupied codes and optional 0000. A selected code outside this set is appended; a code unavailable in another year remains selected with an unavailable message, never an invented zero row.
+
+V12 uses the original annual seat counts, indoor/total and outdoor/total for share display, and (2025/2021 − 1)×100 for each endpoint change where the starting value is positive. Zero baselines yield an unavailable change. Selected-year counts and endpoint changes have separate meanings. All three figures download full-precision selection and complete original evidence; V10 additionally retains reference-location evidence and detailed V11 retains the complete industry asset.

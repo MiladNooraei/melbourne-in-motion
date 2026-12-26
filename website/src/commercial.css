@@ -1,0 +1,696 @@
+/* Chapter 06 only. Frozen evidence, estimands and source stock definitions stay intact. */
+#commercial {
+  padding-top: 8px;
+  scroll-margin-top: 76px;
+}
+#commercial > .commercial-opening {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.6fr);
+  gap: 10px 48px;
+  padding-top: 28px;
+}
+#commercial .commercial-opening .chapter-label {
+  margin-bottom: 10px;
+}
+#commercial .commercial-opening h2 {
+  font-size: clamp(30px, 2.5vw, 42px);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  margin: 0 0 10px;
+}
+#commercial .commercial-opening > div > p {
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0;
+  max-width: 650px;
+}
+#commercial .commercial-opening aside {
+  text-align: right;
+  align-self: center;
+}
+#commercial .commercial-opening aside > span,
+#commercial .commercial-opening > small {
+  font-size: 10px;
+  color: var(--muted);
+}
+#commercial .commercial-opening aside > strong {
+  display: block;
+  font:
+    400 38px/1.2 Georgia,
+    serif;
+  letter-spacing: -0.035em;
+  color: var(--amber);
+  margin: 4px 0;
+}
+#commercial .commercial-opening aside > p {
+  font-size: 11px;
+  line-height: 1.5;
+  margin: 4px 0;
+}
+#commercial .commercial-opening > small {
+  grid-column: 1/-1;
+}
+#commercial > .chapter-body {
+  margin-top: 14px;
+}
+#commercial .commercial-figure {
+  padding-top: 0;
+  scroll-margin-top: 76px;
+}
+#commercial .commercial-heading h3 {
+  font-size: 26px;
+  line-height: 1.2;
+  margin: 0;
+}
+#commercial .commercial-heading .eyebrow {
+  font-size: 9px;
+  white-space: nowrap;
+}
+#commercial .commercial-controls {
+  display: grid;
+  gap: 7px;
+}
+#commercial .commercial-controls label {
+  display: grid;
+  gap: 4px;
+  font-size: 10px;
+  color: var(--muted);
+  min-width: 0;
+}
+#commercial .commercial-controls select {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  min-height: 33px;
+  padding: 6px 8px;
+  font-size: 11px;
+}
+#commercial .commercial-controls > button {
+  min-height: 30px;
+  font-size: 11px;
+  padding: 5px 8px;
+}
+#commercial .commercial-controls small {
+  font-size: 10px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+#commercial .commercial-select-field {
+  display: grid;
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  min-width: 0;
+}
+#commercial .commercial-select-field select {
+  grid-area: 1/1;
+  height: 100%;
+  width: 100%;
+  color: transparent;
+  background: transparent;
+  border: 0;
+  appearance: none;
+  cursor: pointer;
+}
+#commercial .commercial-select-field select:disabled {
+  cursor: default;
+}
+#commercial .commercial-select-field option {
+  color: var(--text);
+  background: var(--surface);
+}
+#commercial .commercial-select-field > span {
+  grid-area: 1/1;
+  align-self: center;
+  pointer-events: none;
+  line-height: 1.4;
+  color: var(--text);
+  font-size: 11px;
+  padding: 8px 25px 8px 9px;
+  overflow-wrap: anywhere;
+}
+#commercial .commercial-select-field:after {
+  content: "⌄";
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+#commercial .commercial-select-field:focus-within {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+}
+#commercial .commercial-segment {
+  display: flex;
+  gap: 5px;
+}
+#commercial .commercial-segment > button {
+  flex: 1;
+  min-width: 0;
+  min-height: 32px;
+  font-size: 11px;
+  padding: 5px 6px;
+  line-height: 1.4;
+}
+#commercial button[aria-pressed="true"] {
+  border-color: var(--amber);
+}
+#commercial .commercial-segment > button[aria-pressed="true"] {
+  background: #252b3b;
+}
+#commercial .commercial-advanced {
+  border-block: 1px solid var(--rule);
+  padding: 5px 0;
+}
+#commercial .commercial-advanced > summary {
+  font-size: 11px;
+  min-height: 24px;
+  cursor: pointer;
+}
+#commercial .commercial-advanced label {
+  margin: 8px 0;
+}
+#commercial .commercial-insight {
+  border-top: 1px solid var(--rule);
+  padding-top: 10px;
+}
+#commercial .commercial-insight > span {
+  font-size: 10px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+#commercial .commercial-insight h4 {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--amber);
+  margin: 6px 0;
+  line-height: 1.4;
+}
+#commercial .commercial-insight > strong {
+  display: block;
+  font-size: 31px;
+  line-height: 1.2;
+  font-weight: 500;
+  margin: 4px 0;
+}
+#commercial .commercial-insight small {
+  font-size: 10px;
+  line-height: 1.45;
+  color: var(--muted);
+  display: block;
+}
+#commercial .figure-readout .commercial-insight > p {
+  font-size: 11px;
+  line-height: 1.5;
+  margin: 7px 0;
+  padding: 0;
+}
+#commercial .commercial-association {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 20px;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 10px;
+  flex: none;
+}
+#commercial .commercial-association > div > span,
+#commercial .commercial-association small {
+  display: block;
+  font-size: 10px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+#commercial .commercial-association strong {
+  display: block;
+  font:
+    400 28px/1.2 Georgia,
+    serif;
+  color: var(--blue);
+  margin: 3px 0;
+}
+#commercial .commercial-association .notice {
+  padding: 0;
+  margin: 0;
+  background: none;
+  border: 0;
+}
+#commercial .commercial-association .notice > strong {
+  font:
+    500 16px/1.4 Inter,
+    ui-sans-serif,
+    system-ui,
+    sans-serif;
+  color: var(--text);
+}
+#commercial .commercial-bubble-key {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 10px;
+  color: var(--muted);
+  flex: none;
+}
+#commercial .commercial-bubble-key > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+#commercial .commercial-bubble-key small {
+  font-size: 9px;
+}
+#commercial .commercial-chart {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}
+#commercial svg {
+  display: block;
+  min-width: 0;
+  overflow: visible;
+}
+#commercial svg text {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+#commercial .commercial-axis text,
+#commercial .commercial-axis-title {
+  fill: var(--muted);
+  font-size: 11px;
+}
+#commercial .commercial-axis line {
+  stroke: #273145;
+  stroke-width: 1;
+}
+#commercial [data-site]:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 3px;
+}
+#commercial [data-seat-year]:focus-visible {
+  outline: none;
+}
+#commercial [data-seat-year]:focus-visible > rect:first-child {
+  stroke: var(--amber);
+  stroke-width: 1.5;
+}
+#commercial .commercial-year-label {
+  font-size: 12px;
+  fill: var(--muted);
+}
+#commercial .commercial-chart-note {
+  font-size: 10px;
+  line-height: 1.45;
+  color: var(--muted);
+  margin: 0;
+  flex: none;
+}
+#commercial .commercial-stock-summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  margin: 10px 0 13px;
+}
+#commercial .commercial-stock-summary.two {
+  grid-template-columns: 1fr 1fr;
+}
+#commercial .commercial-stock-summary dt {
+  font-size: 10px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+#commercial .commercial-stock-summary dd {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 0;
+}
+#commercial .commercial-composition {
+  display: flex;
+  gap: 2px;
+  height: 25px;
+  flex: none;
+}
+#commercial .commercial-composition > button {
+  border: 0;
+  padding: 0;
+  border-radius: 0;
+  min-width: 8px;
+}
+#commercial .commercial-composition > button[aria-pressed="true"] {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+}
+#commercial .commercial-category-legend,
+#commercial .commercial-seat-legend {
+  display: flex;
+  gap: 6px 16px;
+  flex-wrap: wrap;
+  font-size: 10px;
+  line-height: 1.4;
+  flex: none;
+}
+#commercial .commercial-category-legend > span,
+#commercial .commercial-seat-legend > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+#commercial .commercial-category-legend i,
+#commercial .commercial-seat-legend i {
+  width: 9px;
+  height: 3px;
+  display: inline-block;
+}
+#commercial .commercial-mix-bars {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  gap: 7px;
+  align-content: start;
+}
+#commercial .commercial-count-axis {
+  font-size: 10px;
+  color: var(--muted);
+  grid-column: 1/-1;
+}
+#commercial .commercial-mix-bars.broad {
+  grid-template-rows: 20px repeat(4, minmax(0, 1fr));
+}
+#commercial .commercial-mix-bars.detail {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px 16px;
+}
+#commercial .commercial-mix-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 5px 12px;
+  text-align: left;
+  align-items: start;
+  padding: 7px 9px;
+  border: 0;
+  border-left: 2px solid;
+  border-bottom: 1px solid var(--rule);
+  border-radius: 0;
+  background: transparent;
+  min-width: 0;
+  min-height: 0;
+}
+#commercial .commercial-mix-row[aria-pressed="true"] {
+  outline: 1px solid var(--amber);
+  outline-offset: -1px;
+}
+#commercial .commercial-mix-label {
+  font-size: 13px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+#commercial .commercial-mix-value {
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: right;
+}
+#commercial .commercial-mix-value small {
+  display: block;
+  font-size: 10px;
+  color: var(--muted);
+}
+#commercial .commercial-mix-track {
+  grid-column: 1/-1;
+  display: block;
+  height: 7px;
+  background: #151b28;
+}
+#commercial .commercial-mix-track i {
+  display: block;
+  height: 100%;
+}
+#commercial .detail .commercial-mix-label,
+#commercial .detail .commercial-mix-value {
+  font-size: 10px;
+  line-height: 1.3;
+}
+#commercial .detail .commercial-mix-row {
+  padding: 5px 7px;
+  gap: 3px 7px;
+}
+#commercial .detail .commercial-mix-value small {
+  font-size: 9px;
+}
+#commercial .detail .commercial-mix-track {
+  height: 4px;
+}
+#commercial .commercial-capacity-story {
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 12px;
+  flex: none;
+}
+#commercial .commercial-capacity-story h4 {
+  font:
+    400 24px/1.25 Georgia,
+    serif;
+  margin: 0 0 10px;
+  letter-spacing: -0.02em;
+}
+#commercial .commercial-capacity-story > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+#commercial .commercial-capacity-story span {
+  font-size: 10px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+#commercial .commercial-capacity-story b {
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.4;
+  display: block;
+  color: var(--text);
+}
+#commercial .commercial-connection {
+  font:
+    400 clamp(19px, 2vw, 26px)/1.5 Georgia,
+    serif;
+  margin: 6px 0 28px;
+  max-width: 900px;
+}
+#commercial .commercial-guide {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  padding: 20px 0;
+}
+#commercial .commercial-guide h4 {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 6px 0 12px;
+}
+#commercial .commercial-guide p,
+#commercial .figure-tools > details > p {
+  font-size: 12px;
+  line-height: 1.75;
+}
+#commercial .commercial-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 12px 0;
+}
+#commercial .table-scroll {
+  max-height: none;
+}
+#commercial .commercial-controls .slider {
+  margin: 5px 0;
+  padding: 0;
+}
+#commercial .commercial-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+@media (min-width: 1024px) {
+  #commercial .figure-stage {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    grid-template-rows: 42px minmax(0, 1fr);
+    gap: 10px 28px;
+  }
+  #commercial .commercial-heading {
+    grid-area: 1/1/2/3;
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+  }
+  #commercial .figure-rail {
+    grid-area: 2/1;
+    gap: 10px;
+  }
+  #commercial .figure-visual {
+    grid-area: 2/2;
+    gap: 8px;
+    justify-content: stretch;
+  }
+  #commercial .figure-tools {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #commercial #V10:has(.commercial-advanced[open]) .figure-stage {
+    height: auto;
+    grid-template-rows: 42px minmax(560px, auto);
+  }
+}
+@media (min-width: 1024px) and (min-height: 850px) {
+  #commercial #V10:not(:has(.commercial-advanced[open])) .figure-stage {
+    height: calc(
+      100dvh - 68px - 20px - var(--commercial-opening-space, 190px) -
+        var(--figure-footer, 85px)
+    );
+  }
+}
+@media (max-width: 1023px) {
+  #commercial > .commercial-opening {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding-top: 24px;
+  }
+  #commercial .commercial-opening aside {
+    text-align: left;
+  }
+  #commercial .commercial-heading {
+    margin-bottom: 18px;
+  }
+  #commercial .commercial-heading h3 {
+    font-size: 27px;
+    margin-top: 6px;
+  }
+  #commercial .commercial-controls > button,
+  #commercial .commercial-segment > button {
+    min-height: 42px;
+    font-size: 12px;
+  }
+  #commercial .commercial-controls label {
+    font-size: 12px;
+  }
+  #commercial .commercial-controls select {
+    min-height: 44px;
+    font-size: 12px;
+  }
+  #commercial .commercial-select-field > span {
+    font-size: 12px;
+    padding-block: 10px;
+  }
+  #commercial .figure-readout {
+    margin-top: 16px;
+  }
+  #commercial .figure-visual {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+  }
+  #commercial .commercial-chart {
+    height: 360px;
+    flex: none;
+  }
+  #commercial .commercial-association {
+    gap: 16px;
+  }
+  #commercial .commercial-association strong {
+    font-size: 25px;
+  }
+  #commercial .commercial-bubble-key {
+    gap: 3px 8px;
+  }
+  #commercial .commercial-mix-bars.broad {
+    grid-template-rows: 20px repeat(4, minmax(70px, auto));
+    flex: none;
+  }
+  #commercial .commercial-mix-bars.detail {
+    grid-template-columns: 1fr;
+    flex: none;
+    gap: 9px;
+  }
+  #commercial .detail .commercial-mix-row {
+    min-height: 52px;
+    padding: 8px;
+  }
+  #commercial .detail .commercial-mix-label,
+  #commercial .detail .commercial-mix-value {
+    font-size: 12px;
+  }
+  #commercial .commercial-capacity-story b {
+    font-size: 21px;
+  }
+  #commercial .commercial-guide {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  #commercial .figure-tools {
+    display: block;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #commercial * {
+    scroll-behavior: auto;
+  }
+}
+
+/* Strip segments inherit no global button target height; mobile users also have the linked full-size bars. */
+#commercial .commercial-composition > button {
+  min-height: 0;
+  height: 100%;
+}
+@media (min-width: 1024px) {
+  #commercial #V11 .commercial-controls {
+    gap: 5px;
+  }
+}
+
+@media (min-width: 1024px) {
+  #commercial .commercial-mix-bars.detail {
+    grid-template-rows: 18px;
+    grid-auto-rows: minmax(0, 1fr);
+    align-content: stretch;
+  }
+  #commercial .detail .commercial-mix-label,
+  #commercial .detail .commercial-mix-value {
+    font-size: 11px;
+  }
+}
+
+/* Final Chapter 06 clarity pass. Geometry, counts and estimands are unchanged. */
+#commercial .commercial-interpretation {
+  grid-column: 1/-1;
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+#commercial .commercial-association {
+  row-gap: 7px;
+}
+#commercial .commercial-area-link {
+  font-size: 10px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+#commercial .commercial-mix-bars.broad {
+  grid-template-rows: 18px;
+  grid-auto-rows: min-content;
+  gap: 5px;
+}
+#commercial .broad .commercial-mix-row {
+  padding-block: 5px;
+}
+@media (min-width: 1024px) {
+  #commercial .commercial-mix-bars.detail {
+    grid-auto-rows: min-content;
+    align-content: start;
+  }
+}

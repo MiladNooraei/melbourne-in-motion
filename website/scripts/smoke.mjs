@@ -171,20 +171,25 @@ try {
   );
   await page.locator("#commercial").scrollIntoViewIfNeeded();
   await page.locator("#V12").waitFor();
-  await page.locator("#V10 select").nth(2).selectOption("1000");
+  await page.locator("#V10 .commercial-advanced>summary").click();
+  await page
+    .locator("#V10")
+    .getByLabel("Spatial block size", { exact: true })
+    .selectOption("1000");
+  await page.locator("#V10 .commercial-advanced>summary").click();
   assert(
     (await page.locator("#V10 .notice").textContent()).includes("withheld"),
     "Insufficient spatial blocks visibly withhold CI",
   );
   await page
-    .locator("#commercial .chapter-controls select")
-    .nth(3)
-    .selectOption("code");
-  await page.locator("#V11 .table-access").waitFor();
+    .locator("#V11")
+    .getByRole("button", { name: "Detailed industries", exact: true })
+    .click();
+  await page.locator("#V11 .commercial-mix-bars.detail").waitFor();
   assert(
     await page
-      .locator("#commercial .chapter-controls select")
-      .nth(1)
+      .locator("#V11")
+      .getByLabel("V11 CLUE area", { exact: true })
       .isDisabled(),
     "Industry-code detail locks citywide scope",
   );

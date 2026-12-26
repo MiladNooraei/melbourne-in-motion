@@ -25,7 +25,8 @@
     "test:places": "node scripts/places-smoke.mjs",
     "test:history": "node scripts/history-smoke.mjs",
     "test:rhythms": "node scripts/rhythms-smoke.mjs",
-    "test:night": "node scripts/night-smoke.mjs"
+    "test:night": "node scripts/night-smoke.mjs",
+    "test:commercial": "node scripts/commercial-smoke.mjs"
   },
   "dependencies": {
     "d3-array": "3.2.4",
