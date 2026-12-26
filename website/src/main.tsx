@@ -15,6 +15,7 @@ import { PulseOpening } from "./V01";
 import CityOpening from "./CityOpening";
 import HistoryOpening from "./HistoryOpening";
 import RhythmsOpening from "./RhythmsOpening";
+import NightOpening from "./NightOpening";
 import ChapterLabel from "./ChapterLabel";
 import "./styles.css";
 import "./layout.css";
@@ -372,6 +373,8 @@ function App() {
                 <HistoryOpening />
               ) : c.id === "rhythms" ? (
                 <RhythmsOpening />
+              ) : c.id === "night" ? (
+                <NightOpening />
               ) : (
                 <div className="chapter-lead">
                   <ChapterLabel number={c.number} question={c.question ?? ""} />

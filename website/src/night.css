@@ -1,0 +1,539 @@
+/* Chapter 05 only: unchanged frozen evidence; evening rates and clock-day shares stay distinct. */
+#night {
+  padding-top: 8px;
+  scroll-margin-top: 76px;
+}
+#night > .night-opening {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 0.6fr);
+  gap: 10px 48px;
+  padding-top: 28px;
+}
+#night .night-opening .chapter-label {
+  margin-bottom: 10px;
+}
+#night .night-opening h2 {
+  font-size: clamp(30px, 2.5vw, 42px);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  margin: 0 0 10px;
+}
+#night .night-opening > div > p {
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0;
+  max-width: 650px;
+}
+#night .night-opening aside {
+  text-align: right;
+  align-self: center;
+}
+#night .night-opening aside > span,
+#night .night-opening > small {
+  font-size: 10px;
+  color: var(--muted);
+}
+#night .night-opening aside > strong {
+  display: block;
+  font:
+    400 42px/1.2 Georgia,
+    serif;
+  letter-spacing: -0.035em;
+  color: var(--violet);
+  margin: 4px 0;
+}
+#night .night-opening aside > p {
+  font-size: 11px;
+  line-height: 1.5;
+  margin: 4px 0;
+}
+#night .night-opening > small {
+  grid-column: 1/-1;
+}
+#night > .chapter-body {
+  margin-top: 14px;
+}
+#night .night-figure {
+  padding-top: 0;
+  scroll-margin-top: 76px;
+}
+#night .night-heading h3 {
+  font-size: 26px;
+  line-height: 1.2;
+  margin: 0;
+}
+#night .night-heading .eyebrow {
+  font-size: 9px;
+  white-space: nowrap;
+}
+#night .night-controls {
+  display: grid;
+  gap: 7px;
+}
+#night .night-control-label {
+  font-size: 10px;
+  color: var(--muted);
+}
+#night .night-window-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+}
+#night .night-window-buttons button {
+  min-width: 0;
+  min-height: 32px;
+  font-size: 10px;
+  padding: 5px 4px;
+  line-height: 1.4;
+}
+#night .night-window-buttons button:first-child:nth-last-child(4) {
+  grid-column: 1/-1;
+}
+#night button[aria-pressed="true"] {
+  border-color: var(--violet);
+  background: #252438;
+}
+#night .night-control-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+#night .night-controls label {
+  display: grid;
+  gap: 4px;
+  font-size: 10px;
+  color: var(--muted);
+  min-width: 0;
+}
+#night .night-controls label select {
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  padding: 6px 8px;
+  font-size: 11px;
+  min-height: 34px;
+}
+#night .night-controls > button {
+  min-height: 30px;
+  font-size: 11px;
+  padding: 5px 8px;
+}
+#night .night-location-field {
+  display: grid;
+  position: relative;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  min-width: 0;
+}
+#night .night-location-field select {
+  grid-area: 1/1;
+  color: transparent;
+  background: transparent;
+  appearance: none;
+  border: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+#night .night-location-field option {
+  color: var(--text);
+  background: var(--surface);
+}
+#night .night-location-field > span {
+  grid-area: 1/1;
+  pointer-events: none;
+  padding: 8px 26px 8px 9px;
+  line-height: 1.4;
+  color: var(--text);
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+#night .night-location-field:after {
+  content: "⌄";
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--muted);
+}
+#night .night-location-field:focus-within {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+}
+#night .night-insight {
+  border-top: 1px solid var(--rule);
+  padding-top: 10px;
+}
+#night .night-insight > span {
+  font-size: 10px;
+  color: var(--muted);
+}
+#night .night-insight h4 {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--violet);
+  margin: 5px 0;
+}
+#night .night-insight > strong {
+  display: block;
+  font-size: 34px;
+  line-height: 1.1;
+  font-weight: 500;
+  color: var(--text);
+  margin: 4px 0;
+}
+#night .night-insight small {
+  font-size: 10px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+#night .figure-readout .night-insight > p {
+  font-size: 10px;
+  line-height: 1.5;
+  margin: 6px 0;
+  padding: 0;
+}
+#night .night-insight .night-scope {
+  color: var(--violet);
+}
+#night .night-timeline {
+  margin-top: 12px;
+  padding-top: 9px;
+  border-top: 1px solid var(--rule);
+}
+#night .night-timeline > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 10px;
+}
+#night .night-timeline-track {
+  position: relative;
+  height: 37px;
+  font-size: 10px;
+  margin-top: 5px;
+}
+#night .night-timeline-track:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 9px;
+  height: 2px;
+  background: linear-gradient(90deg, #8293ad, #bba5ff);
+}
+#night .night-timeline-track b {
+  position: absolute;
+  top: 18px;
+  font-weight: 500;
+}
+#night .night-timeline-track b:last-child {
+  right: 0;
+}
+#night .night-timeline-track > span {
+  position: absolute;
+  left: 40%;
+  transform: translateX(-50%);
+  top: 18px;
+  color: var(--violet);
+}
+#night .night-timeline-track > span:before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -12px;
+  width: 5px;
+  height: 5px;
+  background: var(--violet);
+  border-radius: 50%;
+}
+#night .night-discovery {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 18px;
+  flex: none;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--rule);
+}
+#night .night-discovery > div > span {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+#night .night-discovery strong {
+  display: block;
+  color: var(--violet);
+  font:
+    400 30px/1.2 Georgia,
+    serif;
+  letter-spacing: -0.025em;
+  margin: 4px 0;
+}
+#night .night-discovery small {
+  font-size: 10px;
+  line-height: 1.4;
+  color: var(--muted);
+  display: block;
+}
+#night .night-chart {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}
+#night svg {
+  display: block;
+  min-width: 0;
+  overflow: visible;
+}
+#night svg text {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+#night .night-axis text,
+#night .night-axis-title {
+  fill: var(--muted);
+  font-size: 11px;
+}
+#night .night-axis line {
+  stroke: #273145;
+  stroke-width: 1;
+}
+#night .night-day-label {
+  font-size: 12px;
+}
+#night .night-value {
+  fill: var(--text);
+  font-size: 11px;
+}
+#night [data-night]:focus-visible {
+  outline: none;
+}
+#night [data-night]:focus-visible > rect:first-of-type {
+  stroke: var(--amber);
+  stroke-width: 1;
+}
+#night .night-share-chart svg:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 3px;
+}
+#night .night-chart-note {
+  font-size: 10px;
+  line-height: 1.5;
+  color: var(--muted);
+  margin: 0;
+  flex: none;
+}
+#night .night-era-key {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 10px;
+  color: var(--muted);
+  flex: none;
+}
+#night .night-era-key span:first-child {
+  padding-left: 8px;
+  border-left: 2px dashed #8293ad;
+}
+#night .night-era-key span:last-child {
+  padding-left: 8px;
+  border-left: 2px solid var(--violet);
+}
+#night .night-share-legend {
+  display: flex;
+  gap: 8px 20px;
+  flex-wrap: wrap;
+  font-size: 11px;
+  flex: none;
+}
+#night .night-share-legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+#night .night-share-legend i {
+  width: 14px;
+  height: 3px;
+}
+#night .night-axis .night-partial-label {
+  fill: var(--violet);
+  font-size: 10px;
+}
+#night .night-share-summary {
+  border-left: 2px solid;
+  padding-left: 12px;
+  margin: 8px 0;
+}
+#night .night-share-summary span {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+}
+#night .night-share-summary strong {
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--text);
+  display: block;
+}
+#night .night-share-summary em {
+  font-style: normal;
+  font-size: 16px;
+  color: var(--muted);
+  margin-left: 4px;
+}
+#night .night-connection {
+  font:
+    400 clamp(19px, 2vw, 26px)/1.5 Georgia,
+    serif;
+  margin: 6px 0 28px;
+  max-width: 800px;
+}
+#night .night-guide {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 30px;
+  padding: 20px 0;
+}
+#night .night-guide h4 {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 6px 0 12px;
+}
+#night .night-guide p,
+#night .figure-tools > details > p {
+  font-size: 12px;
+  line-height: 1.75;
+}
+#night .night-downloads {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+#night .table-scroll {
+  max-height: none;
+}
+@media (min-width: 1024px) {
+  #night .figure-stage {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    grid-template-rows: 42px minmax(0, 1fr);
+    gap: 10px 28px;
+  }
+  #night .night-heading {
+    grid-area: 1/1/2/3;
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+  }
+  #night .figure-rail {
+    grid-area: 2/1;
+    gap: 10px;
+  }
+  #night .figure-visual {
+    grid-area: 2/2;
+    gap: 10px;
+    justify-content: stretch;
+  }
+}
+@media (min-width: 1024px) and (min-height: 850px) {
+  #night #V08 .figure-stage {
+    height: calc(
+      100dvh - 68px - 20px - var(--night-opening-space, 190px) -
+        var(--figure-footer, 85px)
+    );
+  }
+}
+@media (max-width: 1023px) {
+  #night > .night-opening {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding-top: 24px;
+  }
+  #night .night-opening aside {
+    text-align: left;
+  }
+  #night .night-heading {
+    margin-bottom: 18px;
+  }
+  #night .night-heading h3 {
+    font-size: 27px;
+    margin-top: 6px;
+  }
+  #night .night-window-buttons button,
+  #night .night-controls > button {
+    min-height: 42px;
+    font-size: 12px;
+  }
+  #night .night-controls label {
+    font-size: 12px;
+  }
+  #night .night-controls label select {
+    min-height: 44px;
+    font-size: 12px;
+  }
+  #night .night-location-field > span {
+    font-size: 12px;
+    padding-block: 10px;
+  }
+  #night .figure-readout {
+    margin-top: 16px;
+  }
+  #night .figure-visual {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+  }
+  #night .night-chart {
+    height: 370px;
+    flex: none;
+  }
+  #night .night-share-chart {
+    height: 330px;
+  }
+  #night .night-discovery {
+    gap: 16px;
+    grid-template-columns: 1fr 1fr;
+  }
+  #night .night-discovery strong {
+    font-size: 27px;
+  }
+  #night .night-guide {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  #night .figure-tools {
+    display: block;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #night * {
+    scroll-behavior: auto;
+  }
+}
+
+#night .night-controls .slider {
+  margin: 4px 0;
+  padding: 0;
+}
+
+/* Final Chapter 05 polish only: aggregation explanation and two-column disclosures. */
+#night .night-ratio-explainer {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 10px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+#night .night-discovery {
+  row-gap: 6px;
+}
+@media (min-width: 1024px) {
+  #night .figure-tools {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

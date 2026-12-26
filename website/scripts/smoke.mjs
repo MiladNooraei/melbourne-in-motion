@@ -161,7 +161,10 @@ try {
   );
   await page.locator("#night").scrollIntoViewIfNeeded();
   await page.locator("#V09").waitFor();
-  await page.locator("#V08 select").first().selectOption("22–04");
+  await page
+    .locator("#V08")
+    .getByRole("button", { name: "10 PM – 4 AM", exact: true })
+    .click();
   assert(
     (await page.locator("#V08 figcaption").textContent()).includes("22–04"),
     "Night window control updates definition",
