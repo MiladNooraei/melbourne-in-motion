@@ -27,7 +27,8 @@
     "test:rhythms": "node scripts/rhythms-smoke.mjs",
     "test:night": "node scripts/night-smoke.mjs",
     "test:commercial": "node scripts/commercial-smoke.mjs",
-    "test:anomaly": "node scripts/anomaly-smoke.mjs"
+    "test:anomaly": "node scripts/anomaly-smoke.mjs",
+    "test:methods": "node scripts/methods-smoke.mjs"
   },
   "dependencies": {
     "d3-array": "3.2.4",

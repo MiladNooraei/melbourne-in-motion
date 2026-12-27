@@ -1,0 +1,66 @@
+#closing.publication-footer {
+  padding: 42px 6vw 28px;
+}
+#closing > .eyebrow {
+  font-size: 10px;
+  line-height: 1.6;
+  display: block;
+  margin-bottom: 20px;
+}
+#closing .footer-title {
+  font-size: clamp(36px, 6.4vw, 104px);
+  line-height: 1.05;
+  gap: 20px;
+}
+#closing > p {
+  margin: 14px 0;
+}
+#closing .closing-editorial {
+  font-family: Georgia, serif;
+  font-size: clamp(18px, 1.8vw, 25px);
+  color: var(--text);
+  max-width: 760px;
+  margin: 30px 0;
+  line-height: 1.5;
+}
+#closing .closing-credits {
+  border-top: 1px solid var(--rule);
+  padding-top: 14px;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  font-size: 12px;
+}
+#closing .closing-credits > div {
+  display: grid;
+  gap: 5px;
+}
+#closing nav {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+#closing nav a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+#closing a:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 5px;
+}
+@media (max-width: 600px) {
+  #closing .closing-credits {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  #closing .footer-title {
+    font-size: clamp(30px, 8vw, 48px);
+  }
+  #closing nav {
+    gap: 20px;
+  }
+}

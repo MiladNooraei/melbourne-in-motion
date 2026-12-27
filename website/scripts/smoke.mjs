@@ -214,23 +214,23 @@ try {
     "Candidate threshold uses full loaded score shard",
   );
   await page.locator("#methods").scrollIntoViewIfNeeded();
-  await page.locator("#V14 .calendar").waitFor();
+  await page.locator("#V14 .coverage-month-grid").waitFor();
   assert(
     (await page.locator("figure[id^=V]").count()) === 14,
     "All fourteen standalone visualizations mounted",
   );
   await page.locator("#V14 select").first().selectOption("2021");
-  await page.locator("#V14 .calendar").waitFor();
+  await page.locator("#V14 .coverage-month-grid").waitFor();
   assert(
     (await page.locator("#V14 figcaption").textContent()).includes("2021"),
     "Coverage year changes independently",
   );
-  await page.locator("#V14 .table-access summary").click();
+  await page.locator("#V14 .figure-tools>details:first-child>summary").click();
   assert(
     await page.locator("#V14 table").isVisible(),
     "Semantic table alternative opens",
   );
-  await page.locator("#V14 .table-access summary").click();
+  await page.locator("#V14 .figure-tools>details:first-child>summary").click();
   await page.screenshot({ path: "test-results/desktop-methods.png" });
   assert(
     external.length === 0,

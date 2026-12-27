@@ -18,6 +18,7 @@ import RhythmsOpening from "./RhythmsOpening";
 import NightOpening from "./NightOpening";
 import CommercialOpening from "./CommercialOpening";
 import AnomalyOpening from "./AnomalyOpening";
+import PublicationFooter from "./PublicationFooter";
 import ChapterLabel from "./ChapterLabel";
 import "./styles.css";
 import "./layout.css";
@@ -119,7 +120,7 @@ const chapters = [
     id: "methods",
     number: "08",
     title: "How This Was Measured",
-    short: "Methods",
+    short: "Conclusion",
     question: "What makes these comparisons credible?",
     intro:
       "The network is not the city. Cohorts, missingness, source boundaries and uncertainty are part of every finding—not an afterthought.",
@@ -170,7 +171,13 @@ function App() {
     if (id)
       requestAnimationFrame(() =>
         document
-          .getElementById(id === "sources" ? "methods" : id)
+          .getElementById(
+            ["sources", "conclusion", "methodology", "V14", "closing"].includes(
+              id,
+            )
+              ? "methods"
+              : id,
+          )
           ?.scrollIntoView({ behavior: "instant", block: "start" }),
       );
   }, []);
@@ -381,7 +388,7 @@ function App() {
                 <CommercialOpening />
               ) : c.id === "extraordinary" ? (
                 <AnomalyOpening />
-              ) : (
+              ) : c.id === "methods" ? null : (
                 <div className="chapter-lead">
                   <ChapterLabel number={c.number} question={c.question ?? ""} />
                   <div className="chapter-title">
@@ -443,21 +450,7 @@ function App() {
             </section>
           ))}
         </main>
-        <footer>
-          <a className="footer-title" href="#intro">
-            Melbourne in Motion<span>↑</span>
-          </a>
-          <p>Discovering the Hidden Rhythm of a City</p>
-          <div>
-            <span>
-              Independent portfolio publication · frozen 26 December 2026
-              snapshot
-            </span>
-            <a href="https://github.com/MiladNooraei/melbourne-in-motion">
-              Methods & code ↗
-            </a>
-          </div>
-        </footer>
+        <PublicationFooter />
       </Three.Provider>
     </Names.Provider>
   );
