@@ -538,3 +538,21 @@
     text-align: center;
   }
 }
+
+/* At 320px the 76px headline's min-content width exceeded the padded grid.
+   Constrain the actual tracks and scale the word to fit; do not mask overflow. */
+@media (max-width: 360px) {
+  #intro.intro-editorial {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #intro .hero-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #intro .hero-copy,
+  #intro .intro-story {
+    min-width: 0;
+  }
+  #intro h1 {
+    font-size: clamp(58px, 20vw, 72px);
+  }
+}

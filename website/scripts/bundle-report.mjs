@@ -14,8 +14,9 @@ for (const name of files.sort()) {
 }
 const html = await readFile("dist/index.html");
 const main = assets.find((a) => /^index-.*\.js$/.test(a.name));
-const engine = assets.find((a) => /^Plot3D-.*\.js$/.test(a.name));
-const css = assets.find((a) => a.name.endsWith(".css"));
+const engine = assets.find((a) => /^mesh-.*\.js$/.test(a.name));
+const adapter = assets.find((a) => /^Plot3D-.*\.js$/.test(a.name));
+const css = assets.find((a) => /^index-.*\.css$/.test(a.name));
 const manifest = JSON.parse(await readFile("public/data/v1/manifest.json"));
 if (
   main.gzip_bytes > 200000 ||
@@ -28,6 +29,7 @@ const report = {
   application: {
     initial_js: main,
     optional_3d: engine,
+    optional_3d_adapter: adapter,
     css,
     html: {
       bytes: html.length,
