@@ -34,7 +34,7 @@ The challenge: separate urban change from sensor expansion, gaps and reporting s
 
 Nine sections connect daily rhythms, geography, historical change, location profiles, nighttime activity, commercial context and unusual days, ending with conclusions and methodology.
 
-**Live website: [Link pending deployment]. Not yet published.**
+**Live website: [Explore Melbourne in Motion](https://miladnooraei.github.io/melbourne-in-motion/).**
 
 ![Weekday and weekend activity clock](docs/images/activity-clock.webp)
 *2025 · 26 qualifying locations.*

@@ -204,8 +204,18 @@ def validate():
             value=contrast(tokens[color],tokens[surface]); assert value>=4.5
             contrasts.append({'foreground':color,'background':surface,'contrast':round(value,3)})
     check('specified text / accent colors meet 4.5:1 on both dark surfaces')
-    # Phase 5 authorizes an application; the immutable data/evidence checks above remain intact.
-    check('no deployment workflow was created',not (ROOT/'.github/workflows/deploy.yml').exists() and not (ROOT/'.github/workflows/pages.yml').exists())
+    # Publication is now authorized. Keep the immutable evidence checks above and
+    # validate the deployment boundary instead of rejecting any Pages workflow.
+    pages_workflow=ROOT/'.github/workflows/pages.yml'
+    workflow=pages_workflow.read_text() if pages_workflow.exists() else ''
+    check('Pages deployment retains the locked static build boundary',
+          (not workflow or all(fragment in workflow for fragment in [
+              'branches: [main]', 'node-version-file: website/.nvmrc',
+              'cache-dependency-path: website/package-lock.json', 'run: npm ci',
+              'run: npm run build', 'path: website/dist',
+              'uses: actions/configure-pages@', 'uses: actions/upload-pages-artifact@',
+              'uses: actions/deploy-pages@']))
+          and 'base: "/melbourne-in-motion/"' in (ROOT/'website/vite.config.ts').read_text())
     report={'status':'passed','checks':CHECKS,'check_count':len(CHECKS),'budgets':manifest['budgets'],
             'manifest_sha256':hashlib.sha256((OUT/'manifest.json').read_bytes()).hexdigest(),
             'contrast_checks':contrasts,'implementation_status':'Data and design contracts validated independently of runtime; Phase 5 browser/build results are in docs/implementation_review.md'}
